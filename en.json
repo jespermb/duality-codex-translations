@@ -1,0 +1,2496 @@
+{
+  "app": {
+    "title": "Duality codex",
+    "subtitle": "Character Manager"
+  },
+  "home": {
+    "welcome": {
+      "title": "Welcome to Duality Codex",
+      "description": "Create, manage, and track your Daggerheart RPG characters with this intuitive digital tool.",
+      "get_started": "Get Started"
+    },
+    "features": {
+      "character_creation": {
+        "title": "Character Creation",
+        "description": "Create your character with an intuitive step-by-step wizard that guides you through every choice."
+      },
+      "character_management": {
+        "title": "Character Management",
+        "description": "Track your character's progress, inventory, and abilities with our easy-to-use digital sheets."
+      },
+      "secure_private": {
+        "title": "Secure & Private",
+        "description": "Your character data is securely stored and accessible only to you."
+      }
+    },
+    "cta": {
+      "title": "Ready to Begin Your Adventure?",
+      "description": "Join our community of adventurers and start creating your unique Daggerheart characters today.",
+      "button": "Create Your Character"
+    },
+    "dashboard": {
+      "welcome": "Welcome, {name}!",
+      "adventurer": "Adventurer",
+      "subtitle": "Manage your characters and embark on new adventures",
+      "loading": "Loading your characters...",
+      "error_title": "Failed to load characters",
+      "no_characters": "No Characters Yet",
+      "no_characters_description": "Create your first character to begin your journey! You can have up to {max} characters.",
+      "limit_reached": "Character Limit Reached",
+      "limit_description": "You've reached the maximum of {max} characters. Consider retiring an existing character to create a new one."
+    }
+  },
+  "templates": {
+    "empty_states": {
+      "no_items": "No {type} available",
+      "no_content": "No {content} provided",
+      "add_first": "Add your first {item}",
+      "empty_list": "No {items} yet"
+    },
+    "confirmations": {
+      "delete": "Are you sure you want to delete {item}? This action cannot be undone.",
+      "last_use": "This is the last use of this item"
+    },
+    "form_states": {
+      "required": "Required",
+      "optional": "Optional",
+      "loading": "Loading...",
+      "saving": "Saving...",
+      "saved": "Saved"
+    }
+  },
+  "common": {
+    "all": "All",
+    "cancel": "Cancel",
+    "creating": "Creating",
+    "modifiers": "Modifiers",
+    "unknown": "Unknown",
+    "new": "New",
+    "in": "In",
+    "out": "Out",
+    "switch": "Switch",
+    "to": "to",
+    "loadout": "Loadout",
+    "vault": "Vault",
+    "name": "Name",
+    "thresholds": "Thresholds",
+    "score": "Score",
+    "type": "Type",
+    "features": "Features",
+    "armor_modifiers": "Armor Modifiers",
+    "not_set": "Not Set",
+    "hp": "HP",
+    "stress": "Stress",
+    "evasion": "Evasion",
+    "armor": "Armor",
+    "defense": "Defense",
+    "navigation": {
+      "menu": "Menu",
+      "home": "Home",
+      "characters": "Characters",
+      "create_character": "Create Character",
+      "weapons": "Weapons",
+      "my_campaigns": "My Campaigns",
+      "workshop": "Workshop",
+      "notifications": "Notifications",
+      "my_shares": "My Shares",
+      "integrations": "Integrations",
+      "account": "Account"
+    },
+    "errors": {
+      "failed_to_load_character": "Failed to load character",
+      "character_load_error_description": "There was a problem loading this character. Please check the character ID and try again.",
+      "try_again": "Try Again",
+      "back_to_characters": "Back to Characters",
+      "failed_to_add_weapon": "Failed to add weapon to inventory. Please try again.",
+      "failed_to_remove_weapon": "Failed to remove weapon from inventory. Please try again.",
+      "failed_to_equip_weapon": "Failed to equip weapon. Please try again.",
+      "failed_to_unequip_weapon": "Failed to unequip weapon. Please try again.",
+      "two_handed_secondary_error": "Two-handed secondary weapons cannot be equipped.",
+      "secondary_weapon_blocked": "Cannot equip secondary weapons while wielding a two-handed weapon (unless you have Combat Training)."
+    },
+    "actions": {
+      "show_details": "Show details",
+      "save": "Save",
+      "cancel": "Cancel",
+      "delete": "Delete",
+      "deleting": "Deleting",
+      "edit": "Edit",
+      "add": "Add",
+      "remove": "Remove",
+      "use": "Use",
+      "equip": "Equip",
+      "unequip": "Unequip",
+      "create": "Create",
+      "manage": "Manage",
+      "select": "Select",
+      "accept": "Accept",
+      "confirm": "Confirm",
+      "close": "Close",
+      "reset": "Reset",
+      "back": "Back",
+      "next": "Next",
+      "previous": "Previous",
+      "continue": "Continue",
+      "finish": "Finish",
+      "sign_in": "Sign In",
+      "level_up": "Level Up",
+      "sign_up": "Sign Up",
+      "sign_out": "Sign Out",
+      "try_again": "Try Again",
+      "create_character": "Create Character",
+      "change": "Change",
+      "click_to_add": "Click to add",
+      "create_new_character": "Create New Character"
+    },
+    "states": {
+      "loading": "Loading...",
+      "saving": "Saving...",
+      "saved": "Saved",
+      "deleting": "Deleting...",
+      "creating": "Creating...",
+      "updating": "Updating...",
+      "error": "An unexpected error occurred",
+      "success": "Success",
+      "beta": "Beta"
+    },
+    "fields": {
+      "physical_description": {
+        "label": "Physical Description",
+        "placeholder": "Describe your character's appearance, mannerisms, and notable features..."
+      },
+      "character_name": {
+        "label": "Character Name",
+        "placeholder": "Enter character name"
+      },
+      "pronouns": {
+        "label": "Pronouns",
+        "placeholder": "e.g., they/them, she/her, he/him"
+      }
+    },
+    "equipment": {
+      "damage": "Damage",
+      "range": "Range",
+      "trait": "Trait",
+      "score": "Score",
+      "two_handed": "Two-handed",
+      "one_handed": "One-handed",
+      "tier": "Tier {tier}",
+      "primary": "Primary",
+      "secondary": "Secondary",
+      "proficiency": "Proficiency",
+      "minor_threshold": "Major Threshold",
+      "major_threshold": "Severe Threshold",
+      "level_bonus": "{level} (base + level)",
+      "mobility": "Mobility",
+      "no_features": "No features"
+    },
+    "sections": {
+      "basic_info": "Basic Information",
+      "background": "Background",
+      "personality": "Personality & Traits",
+      "experiences": "Experiences",
+      "connections": "Character Connections",
+      "equipment": "Equipment",
+      "inventory": "Inventory",
+      "attributes": "Attributes",
+      "class_features": "Class Features"
+    },
+    "placeholders": {
+      "enter_text": "Enter text...",
+      "select_option": "Select an option..."
+    },
+    "search": {
+      "label": "Search",
+      "placeholder": "Enter your search..."
+    },
+    "wizard_header": {
+      "step_progress": "Step {current} of {total}",
+      "completion": "{percentage}% Complete"
+    },
+    "beta": "BETA",
+    "betaContent": "Beta Content",
+    "betaContentWarning": "This content is currently in beta testing and may be subject to changes.",
+    "disableBetaContent": "Disable Beta Content",
+    "enableBetaContent": "Enable Beta Content",
+    "betaContentToggle": "Show Beta Content",
+    "voidContentWarning": "This content is from The Void expansion and may have different balance or mechanics.",
+    "voidContentToggle": "Show Void Content",
+    "theVoid": "The Void"
+  },
+  "auth": {
+    "logged_in": "Logged in",
+    "logged_out": "Logged out",
+    "email_label": "Email",
+    "email_placeholder": "Enter your email",
+    "password_label": "Password",
+    "password_placeholder": "Enter your password",
+    "create_password_placeholder": "Create a password",
+    "confirm_password_label": "Confirm Password",
+    "confirm_password_placeholder": "Confirm your password",
+    "password_hint": "Password must be at least 6 characters",
+    "forgot_password": "Forgot Password?",
+    "no_account": "Don't have an account?",
+    "have_account": "Already have an account?",
+    "signing_in": "Signing in...",
+    "creating_account": "Creating account...",
+    "signup_success": "Account created successfully! Check your email to verify your account.",
+    "sign_in": {
+      "title": "Sign In",
+      "button": "Sign In",
+      "link": "Sign In"
+    },
+    "sign_up": {
+      "title": "Create Account",
+      "button": "Create Account",
+      "link": "Sign Up"
+    },
+    "forgot_password_modal": {
+      "title": "Reset Password",
+      "description": "Enter your email address and we'll send you a link to reset your password.",
+      "email_label": "Email",
+      "email_placeholder": "Enter your email",
+      "sending": "Sending...",
+      "send_button": "Send Reset Link",
+      "back_to_login": "Back to Login",
+      "success_message": "Password reset link has been sent to your email",
+      "unexpected_error": "An unexpected error occurred",
+      "validation": {
+        "email_required": "Email is required",
+        "email_invalid": "Please enter a valid email"
+      }
+    },
+    "password_reset": {
+      "title": "Set New Password",
+      "description": "Enter your new password below.",
+      "new_password_label": "New Password",
+      "new_password_placeholder": "Enter your new password",
+      "confirm_password_label": "Confirm Password",
+      "confirm_password_placeholder": "Confirm your new password",
+      "updating": "Updating...",
+      "update_button": "Update Password",
+      "success_message": "Password has been updated successfully",
+      "unexpected_error": "An unexpected error occurred",
+      "validation": {
+        "password_required": "Password is required",
+        "password_min_length": "Password must be at least 6 characters",
+        "confirm_required": "Please confirm your password",
+        "passwords_no_match": "Passwords do not match"
+      }
+    }
+  },
+  "campaigns": {
+    "page": {
+      "meta_title": "Campaigns",
+      "title": "My Campaigns",
+      "subtitle": "Manage your Daggerheart campaigns, create new adventures, and join others."
+    },
+    "roles": {
+      "game_master": "Game Master",
+      "player": "Player"
+    },
+    "list": {
+      "loading": "Loading campaigns...",
+      "error_title": "Something went wrong",
+      "no_campaigns_title": "No campaigns found",
+      "no_campaigns_description": "Get started by creating your first campaign or joining an existing one.",
+      "create_first": "Create Your First Campaign",
+      "owned_title": "My Campaigns ({count})",
+      "create_button": "Create Campaign",
+      "no_description": "No description available",
+      "joined_title": "Joined Campaigns ({count})",
+      "delete_campaign_confirm": "Are you sure you want to delete '{name}'? This action cannot be undone and will remove all campaign data, characters, and notes.",
+      "delete_confirm_text": "Delete Campaign",
+      "delete_cancel_text": "Cancel",
+      "delete_loading_text": "Deleting..."
+    },
+    "detail": {
+      "loading": "Loading campaign...",
+      "not_found_title": "Campaign Not Found",
+      "header_alt": "{name} header",
+      "edit_title": "Edit Campaign",
+      "header_image_label": "Header Image",
+      "title_label": "Title",
+      "title_placeholder": "Campaign title",
+      "description_placeholder": "Describe your campaign",
+      "invite_player": "Invite Player",
+      "leave_campaign": "Leave Campaign",
+      "show_details": "Show Details",
+      "hide_details": "Hide Details",
+      "created_at": "Created {date}",
+      "updated_at": "Last updated {date}",
+      "fear": "Fear",
+      "playing_as": "Playing as",
+      "select_character_placeholder": "Select a character",
+      "delete_campaign": "Delete Campaign",
+      "delete_campaign_confirm": "Are you sure you want to delete '{name}'? This action cannot be undone and will remove all campaign data, characters, and notes.",
+      "notes_title": "Campaign Notes",
+      "add_note": "Add Note",
+      "view_character": "View",
+      "add_display_name": "Add a display name",
+      "delete_confirm_text": "Delete Campaign",
+      "delete_cancel_text": "Cancel",
+      "delete_loading_text": "Deleting...",
+      "leave_confirm": "Are you sure you want to leave this campaign? This action cannot be undone.",
+      "session_expired": "Your session has expired. Please sign in again and try again.",
+      "upload_image_failed": "Failed to upload image",
+      "authentication_required": "Authentication required",
+      "equipment_removed_success": "Equipment removed from campaign successfully",
+      "equipment_remove_failed": "Failed to remove equipment from campaign",
+      "equipment_added_success": "{type} added to character successfully!",
+      "equipment_add_failed": "Failed to add equipment to character",
+      "shared_equipment": {
+        "title": "Shared Equipment",
+        "loading": "Loading equipment...",
+        "empty": "No equipment shared yet",
+        "empty_description": "Share custom equipment from your Workshop",
+        "weapons": "Weapons",
+        "armor": "Armor",
+        "items": "Items",
+        "remove_from_campaign": "Remove from campaign",
+        "add": "Add",
+        "adding": "Adding...",
+        "add_to_character": "Add {name} to character",
+        "remove_weapon": "Remove weapon from campaign",
+        "remove_armor": "Remove armor from campaign",
+        "remove_item": "Remove item from campaign",
+        "auth_required": "Authentication required",
+        "load_failed": "Failed to load equipment"
+      }
+    },
+    "invitations": {
+      "title": "Campaign Invitations",
+      "pending_banner": "You have {count} pending campaign invitation | You have {count} pending campaign invitations",
+      "view_invitations": "View Invitations",
+      "hide_invitations": "Hide Invitations",
+      "invited_by": "Invited by {name}",
+      "accept": "Accept",
+      "decline": "Decline",
+      "processing": "Processing invitation...",
+      "invalid_title": "Invalid Invitation",
+      "view_my_campaigns": "View My Campaigns",
+      "go_home": "Go Home",
+      "accepted_title": "Welcome to the Campaign!",
+      "accepted_message": "You have successfully joined \"{name}\"",
+      "view_campaign": "View Campaign",
+      "campaign_invitation_title": "Campaign Invitation",
+      "invited_subtitle": "You've been invited to join a campaign!",
+      "game_master_label": "Game Master:",
+      "expires_label": "Expires:",
+      "sign_in_required": "You need to be signed in to accept this invitation.",
+      "sign_in_to_accept": "Sign In to Accept",
+      "join_question": "Would you like to join this campaign?",
+      "accepting": "Accepting...",
+      "declining": "Declining...",
+      "loading": "Loading invitations...",
+      "subtitle": "Manage your campaign invitations and join new adventures.",
+      "pending_section_title": "Pending Invitations ({count})",
+      "accept_all": "Accept All",
+      "decline_all": "Decline All",
+      "personal_message_label": "Personal message:",
+      "sent_section_title": "Sent Invitations ({count})",
+      "table": {
+        "campaign": "Campaign",
+        "invited_player": "Invited Player",
+        "status": "Status",
+        "sent": "Sent",
+        "actions": "Actions"
+      },
+      "empty_title": "No invitations",
+      "empty_description": "You don't have any pending invitations or sent invitations at the moment.",
+      "browse_campaigns": "Browse Campaigns",
+      "relative": {
+        "1_day_ago": "1 day ago",
+        "n_days_ago": "{count} days ago"
+      },
+      "errors": {
+        "no_token": "No invitation token provided",
+        "expired": "This invitation has expired",
+        "already_handled": "This invitation has already been {status}",
+        "invalid_token": "Invalid invitation token",
+        "load_failed": "Failed to load invitation",
+        "no_auth": "No auth token",
+        "accept_failed": "Failed to accept invitation",
+        "decline_failed": "Failed to decline invitation"
+      },
+      "confirm": {
+        "cancel_one": "Are you sure you want to cancel this invitation?",
+        "accept_all": "Are you sure you want to accept all {count} pending invitations?",
+        "decline_all": "Are you sure you want to decline all {count} pending invitations?"
+      }
+    }
+  },
+  "character": {
+    "class": "Class",
+    "subclass": "Subclass",
+    "level": "Level",
+    "heritage": "Heritage",
+    "created": "Created",
+    "ancestry": "Ancestry",
+    "ancestry_empty": "No ancestry information available",
+    "community": "Community",
+    "community_empty": "No community selected",
+    "orderborne": {
+      "tenets": {
+        "title": "Principles",
+        "placeholder": "Tenet {number}"
+      }
+    },
+    "compact": {
+      "toggle_to_compact": "Switch to Compact View",
+      "toggle_to_regular": "Switch to Regular View"
+    },
+    "mixed": "Mixed",
+    "transformation": "Transformation",
+    "transformation_beta": "Beta",
+    "transformation_empty": "No transformation selected",
+    "transformation_heritage_description": "Transformations are optional character changes that add both benefits and drawbacks. Like ancestry and community features, they don't count against your domain card limit.",
+    "no_transformation": "No Transformation",
+    "no_transformation_description": "Continue without a transformation (recommended for new players).",
+    "no_transformations_available": "No transformations available",
+    "transformation_beta_hint": "Enable beta content in your account settings to access transformation cards.",
+    "attributes": "Attributes",
+    "equipment": "Equipment",
+    "experience": "Experience",
+    "experiences": "Experiences",
+    "domains": "Domains",
+    "connections": "Connections",
+    "character_info": "Character Info",
+    "review": "Review",
+    "image": {
+      "label": "Character Image",
+      "preview_alt": "Character image preview",
+      "upload_instruction": "Click or drag to upload an image",
+      "file_requirements": "JPG, PNG, WebP up to 5MB",
+      "uploading": "Uploading...",
+      "error": {
+        "invalid_type": "Please select a valid image file (JPG, PNG, WebP)",
+        "too_large": "File size must be less than {max}MB",
+        "load_failed": "Failed to load image",
+        "upload_failed": "Failed to upload image"
+      }
+    },
+    "background": {
+      "title": "Background",
+      "subtitle": "Develop your character's background by answering the questions below. Your background has no explicit mechanical effect, but it greatly affects the character you'll play and the prep the GM will do.",
+      "questions_title": "Background Questions",
+      "origin_label": "Where did your character come from?",
+      "origin_placeholder": "Describe your character's homeland, community, or place of origin. What was their early life like?",
+      "motivation_label": "What drives your character?",
+      "motivation_placeholder": "What are their goals, dreams, or motivations? What brought them to this adventure?",
+      "relationships_label": "Who are the important people in your character's life?",
+      "relationships_placeholder": "Family, friends, mentors, rivals, or enemies. How do these relationships shape your character?",
+      "secrets_label": "What secrets or mysteries surround your character?",
+      "secrets_placeholder": "Hidden past, family secrets, unfinished business, or personal struggles.",
+      "personality_traits_title": "Personality & Traits",
+      "personality_label": "How does your character act and speak?",
+      "personality_placeholder": "Personality traits, mannerisms, speech patterns, or quirks that make them unique.",
+      "beliefs_label": "What does your character believe in?",
+      "beliefs_placeholder": "Values, ideals, religious beliefs, or personal philosophies that guide their actions.",
+      "story_title": "Background Story",
+      "story_label": "Tell your character's story",
+      "story_placeholder": "Weave together the answers above into a cohesive background story. This can be as detailed or as ambiguous as you prefer - you can always discover more through play.",
+      "connections_title": "Connections & Notes",
+      "connections_label": "How is your character connected to the world? (Optional)",
+      "connections_placeholder": "Organizations, locations, events, or ongoing situations your character is involved with.",
+      "notes_label": "Additional Notes",
+      "notes_placeholder": "Any other important details, ideas for future development, or notes for your GM.",
+      "remember_title": "Remember",
+      "remember_content": "You can adjust choices from earlier steps to better reflect your character's background. If you prefer to keep your character's past more ambiguous, that's perfectly fine - you can discover their backstory through play!"
+    },
+    "attribute_traits": {
+      "agility": "Agility",
+      "strength": "Strength",
+      "finesse": "Finesse",
+      "instinct": "Instinct",
+      "presence": "Presence",
+      "knowledge": "Knowledge"
+    },
+    "experiences_item": {
+      "name": "Experience",
+      "name_placeholder": "Enter experience name...",
+      "description": "Description",
+      "description_placeholder": "Enter description...",
+      "description_optional": "Optional"
+    },
+    "custom_counters": {
+      "add_title": "Add Custom Counter",
+      "edit_title": "Edit Custom Counter",
+      "name_label": "Counter Name",
+      "count_direction_label": "Count Direction",
+      "count_direction_placeholder": "Select count direction",
+      "count_direction_description": "Choose whether to fill dots from left to right or right to left",
+      "count_direction_left": "Left to Right",
+      "count_direction_right": "Right to Left",
+      "name_placeholder": "e.g., Inspiration, Rage Points, Ki Points",
+      "max_value_label": "Max Value",
+      "max_value_placeholder": "Enter maximum slots",
+      "max_value_description": "Total number of slots available",
+      "current_value_label": "Current Value",
+      "current_value_placeholder": "Enter current used slots",
+      "current_value_description": "Number of slots currently used"
+    },
+    "creation": {
+      "basic_info": {
+        "title": "Character Information & Background",
+        "section_title": "Basic Character Details"
+      }
+    },
+    "sheet": {
+      "tabs": {
+        "character_sheet": "Character Sheet",
+        "details": "Details",
+        "inventory": "Inventory",
+        "domain_cards": "Domain Cards"
+      },
+      "resources": {
+        "hope": "Hope",
+        "defense": "Defense",
+        "armor_score": "Armor Score",
+        "hit_points": "Hit Points",
+        "stress": "Stress",
+        "experience": "Experience",
+        "gold": "Gold"
+      },
+      "damage_thresholds": {
+        "minor": "Minor",
+        "major": "Major",
+        "severe": "Severe"
+      }
+    },
+    "stats": {
+      "defense": "Defense",
+      "armor": "Armor",
+      "evasion": "Evasion",
+      "hp": "HP",
+      "stress": "Stress",
+      "hope": "Hope"
+    },
+    "create_title": "Create Character",
+    "buttons": {
+      "create": "Create Character"
+    },
+    "delete": {
+      "title": "Delete Character",
+      "confirm_title": "Are you sure?",
+      "confirm_message": "Are you sure you want to delete {name}? This action cannot be undone.",
+      "this_character": "this character",
+      "button": "Delete Character",
+      "deleting": "Deleting..."
+    },
+    "class_selection": {
+      "title": "Choose Your Class & Features",
+      "info": {
+        "title": "Class Selection",
+        "content": "Select the class that defines your character's abilities and role in the party. Each class offers unique specializations and features to customize your playstyle."
+      },
+      "features": {
+        "title": "Class Features",
+        "info": {
+          "title": "Class Features",
+          "content": "Every class begins with unique features. If your class feature requires a selection, choose now."
+        },
+        "subclass_info": {
+          "title": "Subclass Features",
+          "content": "Your {subclass} specialization grants these unique abilities.{spellcast}"
+        }
+      }
+    },
+    "armor": {
+      "delete_confirmation": {
+        "title": "Remove Armor",
+        "message": "Are you sure you want to remove {armorName}? This action cannot be undone."
+      }
+    },
+    "armor_modal": {
+      "title": "Select Armor",
+      "filters": {
+        "tier": {
+          "label": "Tier",
+          "placeholder": "Filter by tier",
+          "all": "All Tiers",
+          "tier_n": "Tier {n}"
+        },
+        "score": {
+          "label": "Base Score",
+          "placeholder": "Filter by score",
+          "all": "All Scores",
+          "light": "0-2 (Light)",
+          "medium": "3-4 (Medium)",
+          "heavy": "5+ (Heavy)"
+        }
+      },
+      "no_results": "No armor found matching your criteria",
+      "armor_card": {
+        "score_label": "Score: {value}",
+        "tier_label": "T{value}",
+        "base_score": "Base Score",
+        "thresholds": "Thresholds"
+      }
+    },
+    "sheet_tab": {
+      "sections": {
+        "health": {
+          "title": "Hit Points & Stress",
+          "hp": "HP",
+          "stress": "Stress"
+        },
+        "hope": {
+          "title": "Hope",
+          "feature_title": "HOPEFEATURE"
+        },
+        "custom_counters": {
+          "title": "Custom Counters"
+        },
+        "experience": {
+          "empty": {
+            "title": "No Experiences",
+            "description": "Add experiences during character creation"
+          },
+          "usage": "Usage: Spend 1 Hope to add the experience bonus to a relevant action roll",
+          "noExperienceSelected": "No experience selected yet",
+          "experienceSelected": "Experience selected:",
+          "chooseExperience": "Choose Experience"
+        },
+        "class_features": {
+          "title": "Class Features",
+          "unknown": "UNKNOWN FEATURE",
+          "no_description": "No description available",
+          "level": "Level {n}",
+          "empty": "No class features available",
+          "debug": "Debug: Class - {class}"
+        },
+        "combo_die": {
+          "title": "Combo Die",
+          "name": "COMBO DIE",
+          "description": "Your Combo Die is used for Combo Strikes. Mark a Stress to start a combo strike and roll your Combo Die, continuing to roll until you get a lower result.",
+          "progression": "Progression"
+        },
+        "subclass_features": {
+          "title": "{subclass} Features",
+          "unknown": "UNKNOWN SUBCLASS FEATURE",
+          "no_description": "No description available"
+        },
+        "weapons": {
+          "title": "Active weapons",
+          "title_short": "Weapons",
+          "proficiency": "Proficiency",
+          "primary": "Primary",
+          "secondary": "Secondary",
+          "set_active": "Set active in the equipment section"
+        },
+        "armor": {
+          "title": "Active armor",
+          "title_short": "Armor"
+        },
+        "beastform": {
+          "title": "BEASTFORM",
+          "attack": "Attack",
+          "attack_trait": "Attack Trait:",
+          "evasion_bonus": "Evasion Bonus:",
+          "advantages": "Advantages:",
+          "trait_bonuses": "Trait Bonuses:",
+          "melee_range": "Melee",
+          "attack_rules": "Beastform Attack Rules",
+          "attack_description": "Use the creature's listed range, trait, and damage dice, but use your Proficiency.",
+          "weapons_disabled": "Normal weapons are disabled while in beastform",
+          "selector": {
+            "choose_form": "Choose a form...",
+            "tier": "Tier {n}",
+            "fragile": "(Fragile)",
+            "attacks": "attacks"
+          },
+          "toggle": {
+            "drop_form": "Drop Form",
+            "select_form_first": "Select Form First",
+            "need_stress": "Need 1 Stress",
+            "transform_stress": "Transform (1 Stress)"
+          }
+        }
+      }
+    },
+    "attributes_step": {
+      "title": "Assign Attribute Modifiers",
+      "instructions": "Assign the following modifiers to your six attributes in any order you wish: +2, +1, +1, +0, +0, -1",
+      "suggested_traits": "Suggested Traits for",
+      "available_modifiers": "Available Modifiers:",
+      "no_modifiers_available": "No modifiers available",
+      "suggested_value": "Suggested Value:"
+    },
+    "connections_step": {
+      "title": "Create Your Connections",
+      "intro": {
+        "title": "Building Relationships",
+        "content": "Connections are the relationships between player characters. Record your connections with other party members below."
+      },
+      "section": {
+        "title": "Your Character Connections",
+        "description": "Add your connections to other player characters. Work with your group to establish these relationships collaboratively."
+      },
+      "quick_ideas": {
+        "title": "Quick Connection Ideas",
+        "family": {
+          "title": "Family/Friends",
+          "description": "Siblings, childhood friends, or chosen family"
+        },
+        "professional": {
+          "title": "Professional",
+          "description": "Former colleagues, guild members, or rivals"
+        },
+        "shared": {
+          "title": "Shared Experience",
+          "description": "Survivors of the same event or quest"
+        }
+      },
+      "process": {
+        "title": "Connection Creation Process (Click to expand)",
+        "steps": {
+          "introductions": {
+            "title": "Character Introductions",
+            "description": "Go around the table and have each player describe their character: name, pronouns, description, experiences, and background answers."
+          },
+          "discuss": {
+            "title": "Discuss Potential Connections",
+            "description": "Use the connection questions below as inspiration to explore relationships between characters."
+          },
+          "suggest": {
+            "title": "Suggest & Accept Connections",
+            "description": "Suggest at least one connection between your character and each other PC. Accept or reject suggestions as desired."
+          }
+        }
+      },
+      "questions": {
+        "title": "Connection Questions for Inspiration (Click to expand)",
+        "shared_history": {
+          "title": "Shared History",
+          "question_grow_up": "Did you grow up together?",
+          "question_work": "Have you worked together before?",
+          "question_event": "Did you meet during a significant event?",
+          "question_mentor": "Do you share a mentor or teacher?"
+        },
+        "family": {
+          "title": "Family & Blood",
+          "question_related": "Are you related by blood or marriage?",
+          "question_save": "Did one of you save the other's family?",
+          "question_history": "Do your families have a history together?",
+          "question_adopted": "Are you adopted siblings or chosen family?"
+        },
+        "professional": {
+          "title": "Professional Bonds",
+          "question_guild": "Were you in the same guild or organization?",
+          "question_military": "Did you serve together in military or guard?",
+          "question_business": "Are you business partners or rivals?",
+          "question_patron": "Do you share the same patron or employer?"
+        },
+        "debts": {
+          "title": "Debts & Favors",
+          "question_debt": "Does one of you owe the other a debt?",
+          "question_lives": "Did you save each other's lives?",
+          "question_oath": "Are you bound by an oath or promise?",
+          "question_secret": "Do you share a secret that binds you?"
+        },
+        "conflict": {
+          "title": "Conflict & Rivalry",
+          "question_enemies": "Were you once enemies or rivals?",
+          "question_compete": "Did you compete for the same goal?",
+          "question_philosophy": "Do you have philosophical differences?",
+          "question_overcome": "Are you working to overcome past conflicts?"
+        },
+        "goals": {
+          "title": "Shared Goals",
+          "question_seek": "Do you seek the same thing?",
+          "question_enemy": "Are you united by a common enemy?",
+          "question_vision": "Do you share a vision for the future?",
+          "question_search": "Are you both searching for someone or something?"
+        }
+      },
+      "reminders": {
+        "title": "Important Reminders",
+        "item_reject": "Players can reject suggested connections for any reason",
+        "item_not_all": "It's okay if there isn't a connection between every pair of PCs",
+        "item_discover": "You can always discover and develop relationships through play",
+        "item_focus": "Focus on connections that excite you and enhance the story"
+      },
+      "fields": {
+        "name": {
+          "label": "Connected Character Name",
+          "placeholder": "Enter character name..."
+        },
+        "description": {
+          "label": "Connection Description",
+          "placeholder": "Describe your connection to this character..."
+        }
+      }
+    },
+    "heritage_step": {
+      "title": "Choose Your Heritage",
+      "description": "Your heritage consists of your ancestry (your physical and magical origins) and your community (the culture and traditions that shaped you).",
+      "ancestry": {
+        "title": "Select Your Ancestry",
+        "available": "{count} available",
+        "info": {
+          "title": "About Ancestry",
+          "description": "Your ancestry determines your physical traits, innate magical abilities, and natural talents. Choose the one that best fits your character concept."
+        }
+      },
+      "mixed": {
+        "title": "Create Mixed Ancestry",
+        "reset": "Reset",
+        "rules": {
+          "title": "Mixed Ancestry Rules",
+          "description": "Take the {first} from one ancestry and the {second} from another ancestry to create your unique mixed heritage.",
+          "first_feature": "first feature",
+          "second_feature": "second feature"
+        },
+        "first": {
+          "title": "First Ancestry (for first feature)"
+        },
+        "second": {
+          "title": "Second Ancestry (for second feature)",
+          "already_selected": "(Already selected)"
+        },
+        "preview": {
+          "title": "Your Mixed Ancestry",
+          "type": "Mixed Ancestry",
+          "from": "From {ancestry}",
+          "confirm": "Confirm Mixed Ancestry"
+        }
+      },
+      "community": {
+        "title": "Select Your Community",
+        "available": "{count} available",
+        "locked": {
+          "title": "Select Ancestry First",
+          "description": "You must first choose an ancestry before selecting a community.",
+          "button": "Go to Ancestry"
+        },
+        "info": {
+          "title": "About Community",
+          "description": "Your community represents the culture and traditions that shaped you growing up. This influences your social connections, skills, and worldview."
+        }
+      },
+      "drakona": {
+        "elemental_breath": {
+          "choice_required": {
+            "title": "Elemental Breath Choice Required",
+            "description": "You must choose an element for your Drakona's breath weapon before proceeding to Community selection.",
+            "button": "Choose Element"
+          },
+          "selected": {
+            "title": "Elemental Breath Selected",
+            "description": "Your breath weapon element has been chosen.",
+            "button": "Change Element"
+          }
+        }
+      },
+      "mixed_ancestry": {
+        "label": "MIX",
+        "description": "A mixed heritage combining {first} and {second} traits."
+      }
+    },
+    "heritage_confirmation": {
+      "title": "Confirm Your Heritage",
+      "info": {
+        "title": "Heritage Review",
+        "content": "Review your ancestry, community, and any transformations before proceeding. You can go back to make changes if needed."
+      },
+      "elemental_breath": "Elemental Breath",
+      "summary": {
+        "title": "Heritage Selection Complete",
+        "content": "Your heritage selections look good! You can proceed to the next step or go back to make changes."
+      }
+    },
+    "equipment_item": {
+      "armor_score": "Armor Score"
+    },
+    "domain_cards_step": {
+      "title": "Domain Cards",
+      "acquisition": {
+        "title": "Domain Card Acquisition",
+        "content": "When leveling up, you automatically gain 1 new domain card from your class domains at your new level or below. If you selected the 'Additional Domain Card' advancement, you can choose 1 additional card (2 total). You can also exchange existing cards."
+      },
+      "advancing_to_level": "Advancing to Level {level}",
+      "header": {
+        "status_and_available": "Current domain card status and available cards from your class domains: {domains}"
+      },
+      "multiclass_info": "🌟 Multiclass detected! You can choose from both {primary} and {secondary} domains.",
+      "advancement_bonus_info": "🎉 You selected 'Additional Domain Card' advancement - you can choose {count} cards!",
+      "filter_by_domain": "Filter by domain:",
+      "summary": {
+        "title": "Level Up Summary",
+        "selected": "Selected {count}",
+        "to_loadout": "to loadout",
+        "exchanging": "Exchanging {count} card | Exchanging {count} cards"
+      },
+      "card_placement": "Card Placement",
+      "available_for_exchange": "{count} available for exchange",
+      "choose_title": "Choose Domain Cards",
+      "new_cards": "New Cards",
+      "card_exchanges": "Card Exchanges",
+      "select_more_short": "Select {remaining} more to continue",
+      "ready_short": "Ready to Level Up",
+      "exchange_incomplete_short": "Complete exchanges to continue",
+      "info": {
+        "title": "Domain Card Selection",
+        "description": "Choose {count} cards from your class's domains. You can take one card from each domain or {multiple_text}, whichever you prefer.",
+        "school_of_knowledge": "📚 School of Knowledge Bonus: Your \"Prepared\" feature grants you an additional domain card!"
+      },
+      "progress": {
+        "title": "Cards Selected"
+      },
+      "domains": {
+        "title": "Your Class Domains"
+      },
+      "cards": {
+        "title": "Available Domain Cards"
+      },
+      "usage": {
+        "title": "Using Domain Cards",
+        "content": "Domain cards represent special abilities and techniques your character knows. Work with your GM to determine when and how to use these abilities during play. You'll gain more domain cards as you level up!"
+      },
+      "completion": {
+        "complete": "Complete",
+        "cards_selected": "{count} card selected | {count} cards selected"
+      },
+      "exchange": {
+        "title": "Card Exchange",
+        "select_source_first": "Select a source card first",
+        "move_to_vault": "Move to Vault",
+        "move_to_vault_description": "Choose a card to replace in your loadout if you want, this card is moved to your vault",
+        "replace_card": "Replace Card",
+        "with_this_card": "With this card",
+        "replace_card_description": "Choose any card you have and replace it with a card from your domains (same level or lower). The new card goes to the same location.",
+        "not_available_title": "Exchange Not Available",
+        "not_available_description": "Card exchange becomes available once you have domain cards. Complete character creation first to gain your starting domain cards.",
+        "no_cards_to_exchange_title": "No Cards to Exchange",
+        "no_cards_to_exchange_description": "You don't have any domain cards to exchange yet."
+      }
+    },
+    "equipment_step": {
+      "title": "Choose Your Starting Equipment",
+      "rules": {
+        "title": "Starting Equipment Rules",
+        "description": "Select from Tier 1 equipment tables. Choose either a two-handed primary weapon OR a one-handed primary + one-handed secondary weapon. Your Proficiency is 1 at Level 1."
+      },
+      "content_filter": {
+        "label": "Content Type"
+      },
+      "weapon": {
+        "title": "Weapon Selection",
+        "configuration": {
+          "title": "Choose Your Weapon Configuration:",
+          "two_handed": "Two-handed primary weapon",
+          "one_handed": "One-handed primary + one-handed secondary weapon"
+        },
+        "summary": {
+          "title": "Selected Weapons",
+          "configuration": "Configuration",
+          "configuration_two_handed": "Two-handed",
+          "configuration_one_handed": "One-handed + Secondary"
+        },
+        "primary": {
+          "title": "Primary Weapon"
+        },
+        "secondary": {
+          "title": "Secondary Weapon (One-handed)"
+        }
+      },
+      "armor": {
+        "title": "Armor Selection",
+        "complete": "Complete",
+        "summary": {
+          "title": "Selected Armor",
+          "armor": "Armor",
+          "no_armor": "No Armor"
+        },
+        "selection": {
+          "title": "Choose Your Tier 1 Armor",
+          "no_armor": {
+            "title": "No Armor",
+            "armor_score": "0 (special)",
+            "threshold_note": "{level} (base + level)",
+            "description": "Ideal for Bare Bones domain card users or unique builds"
+          },
+          "no_armor_available": "No armor available for character creation."
+        }
+      },
+      "suggested": {
+        "primary_title": "SUGGESTED PRIMARY WEAPON",
+        "secondary_title": "SUGGESTED SECONDARY WEAPON",
+        "armor_title": "SUGGESTED ARMOR",
+        "apply": "Use suggested equipment"
+      },
+      "inventory": {
+        "title": "Starting Inventory",
+        "complete": "Complete",
+        "summary": {
+          "title": "Selected Inventory",
+          "potion": "Starting Potion",
+          "class_item": "Class Item",
+          "spell_focus": "Spell Focus",
+          "additional": "Additional Items"
+        },
+        "basic_items": {
+          "title": "Basic Starting Items (Included)"
+        },
+        "potion": {
+          "title": "Choose Your Starting Potion"
+        },
+        "class_item": {
+          "title": "Choose Your Class-Specific Item"
+        },
+        "spell_focus": {
+          "title": "Choose Your Spell Focus"
+        },
+        "additional": {
+          "title": "Additional Items (Optional)",
+          "placeholder": "List any other GM-approved items you'd like to start with...",
+          "note": "Work with your GM to add any other starting items that fit your character concept."
+        }
+      }
+    },
+    "experiences_step": {
+      "title": "Create Your Experiences",
+      "info": {
+        "title": "What are Experiences?",
+        "description": "Experiences are words or phrases that encapsulate skills, traits, or aptitudes your character possesses. You get {count} at character creation, each providing a {bonus} when relevant.",
+        "count_text": "two Experiences",
+        "bonus_text": "+2 modifier"
+      },
+      "first_experience": {
+        "title": "First Experience"
+      },
+      "second_experience": {
+        "title": "Second Experience"
+      },
+      "clank_bonus": {
+        "error": "As a Clank, you must select which experience aligns with your purpose"
+      },
+      "guidelines": {
+        "title": "Experience Guidelines",
+        "good": {
+          "title": "Good Examples",
+          "example_blacksmith": "Trained as a blacksmith",
+          "example_streets": "Grew up on the streets",
+          "example_noble": "Noble court etiquette",
+          "example_wilderness": "Wilderness survival",
+          "example_scholar": "Academic scholar",
+          "example_soldier": "Former soldier"
+        },
+        "bad": {
+          "title": "Avoid These",
+          "example_broad": "Too broad: \"Lucky\"",
+          "example_powerful": "Too powerful: \"Supersonic flight\"",
+          "example_vague": "Too vague: \"Good at stuff\"",
+          "example_combat": "Combat focused: \"Sword master\"",
+          "example_magic": "Magical abilities: \"Mind reading\""
+        }
+      },
+      "inspiration": {
+        "title": "Need Inspiration?",
+        "professional": {
+          "title": "Professional",
+          "example_merchant": "Merchant trader",
+          "example_acolyte": "Temple acolyte",
+          "example_guard": "City guard",
+          "example_tavern": "Tavern keeper",
+          "example_navigator": "Ship navigator",
+          "example_musician": "Court musician"
+        },
+        "social": {
+          "title": "Social",
+          "example_noble": "Noble upbringing",
+          "example_orphan": "Street orphan",
+          "example_tribal": "Tribal member",
+          "example_apprentice": "Guild apprentice",
+          "example_performer": "Traveling performer",
+          "example_elder": "Village elder"
+        },
+        "skills": {
+          "title": "Skills & Traits",
+          "example_reflexes": "Quick reflexes",
+          "example_observer": "Keen observer",
+          "example_leader": "Natural leader",
+          "example_teacher": "Patient teacher",
+          "example_talker": "Smooth talker",
+          "example_detail": "Detail oriented"
+        }
+      },
+      "usage": {
+        "title": "Using Experiences",
+        "content": "During play, you can spend 1 Hope to add +2 to any action roll where one of your Experiences would be relevant. Work with your GM to determine when an Experience applies!"
+      }
+    },
+    "review_step": {
+      "title": "Review Your Character",
+      "sections": {
+        "basic_info": {
+          "title": "Basic Information",
+          "fields": {
+            "heritage": "Heritage",
+            "class": "Class",
+            "level": "Level"
+          }
+        },
+        "mixed_ancestry": {
+          "title": "Mixed Ancestry Features",
+          "from": "From {ancestry}"
+        },
+        "transformation": {
+          "title": "Transformation",
+          "beta": "BETA"
+        },
+        "class_features": {
+          "title": "Class Features",
+          "selected": "Selected: {choice}",
+          "level_progression": {
+            "title": "Level Progression",
+            "level": "Level {level}:"
+          }
+        },
+        "subclass_features": {
+          "title": "{subclass} Features"
+        },
+        "attributes": {
+          "title": "Attributes"
+        },
+        "equipment": {
+          "title": "Starting Equipment",
+          "armor": {
+            "title": "Armor",
+            "score": "Score: {value}"
+          },
+          "primary_weapon": {
+            "title": "Primary Weapon",
+            "stats": {}
+          },
+          "secondary_weapon": {
+            "title": "Secondary Weapon",
+            "stats": {}
+          },
+          "configuration": {
+            "title": "Configuration",
+            "two_handed": "Two-handed primary weapon",
+            "one_handed": "One-handed primary + secondary weapons"
+          }
+        },
+        "inventory": {
+          "title": "Starting Inventory",
+          "basic_items": {
+            "title": "Basic Items",
+            "content": "Torch, 50 feet of rope, basic supplies, handful of gold"
+          },
+          "potion": "Potion",
+          "class_item": "Class Item",
+          "spell_focus": "Spell Focus",
+          "additional": "Additional Items"
+        },
+        "experiences": {
+          "title": "Experiences",
+          "bonus": "+2 Bonus",
+          "usage": {
+            "title": "Using Experiences",
+            "content": "Spend 1 Hope to add +2 to a relevant action roll"
+          }
+        },
+        "domain_cards": {
+          "title": "Domain Cards",
+          "level": "Level {level}",
+          "feature": "Feature",
+          "empty": "No domain cards selected"
+        }
+      }
+    },
+    "details_tab": {
+      "sections": {
+        "basic_info": {
+          "title": "Basic Information",
+          "name": "NAME",
+          "pronouns": "PRONOUNS",
+          "heritage": "HERITAGE",
+          "level": "LEVEL",
+          "class_subclass": "CLASS & SUBCLASS"
+        },
+        "description": {
+          "title": "Physical Description",
+          "label": "DESCRIPTION",
+          "empty": "No physical description provided"
+        },
+        "background": {
+          "title": "Background",
+          "origin": {
+            "label": "WHERE DID YOUR CHARACTER COME FROM?",
+            "empty": "No origin story provided"
+          },
+          "motivation": {
+            "label": "WHAT DRIVES YOUR CHARACTER?",
+            "empty": "No motivation provided"
+          },
+          "relationships": {
+            "label": "IMPORTANT PEOPLE IN YOUR CHARACTER'S LIFE",
+            "empty": "No important relationships described"
+          },
+          "secrets": {
+            "label": "SECRETS OR MYSTERIES",
+            "empty": "No secrets or mysteries described"
+          }
+        },
+        "story": {
+          "empty": "No background story provided"
+        },
+        "personality": {
+          "empty": "No personality traits described"
+        },
+        "beliefs": {
+          "empty": "No beliefs described"
+        },
+        "connections": {
+          "default_title": "Connection",
+          "unnamed": "Unnamed Connection",
+          "no_description": "No description provided",
+          "empty_title": "No Connections",
+          "empty_description": "Connections will appear here as your character develops relationships during gameplay"
+        },
+        "notes": {
+          "title": "Notes",
+          "add_button": "+ Add Note"
+        }
+      }
+    },
+    "damage_thresholds": {
+      "minor": {
+        "title": "Minor Damage",
+        "description": "Mark 1 HP"
+      },
+      "major": {
+        "title": "Major Damage",
+        "description": "Mark 2 HP"
+      }
+    },
+    "cards": {
+      "name_label": "Character Name",
+      "name_placeholder": "Enter your character's name",
+      "pronouns_label": "Pronouns",
+      "pronouns_placeholder": "e.g., they/them, she/her, he/him",
+      "description_label": "Physical Description",
+      "description_placeholder": "Describe your character's appearance, mannerisms, and notable features..."
+    },
+    "conditions": {
+      "title": "Conditions",
+      "manage": "Manage Status",
+      "manage_title": "Manage Character Conditions",
+      "current": "Active Conditions",
+      "available": "Available Conditions",
+      "apply": "Apply",
+      "remove": "Remove",
+      "active": "Active",
+      "types": {
+        "hidden": {
+          "name": "Hidden",
+          "description": "Out of sight from enemies. Rolls against Hidden creatures have disadvantage."
+        },
+        "restrained": {
+          "name": "Restrained",
+          "description": "Cannot move, but can still take actions from current position."
+        },
+        "vulnerable": {
+          "name": "Vulnerable",
+          "description": "All rolls targeting this creature have advantage."
+        }
+      }
+    },
+    "settings": {
+      "title": "Character Settings"
+    },
+    "actions": {
+      "edit": "Edit",
+      "level_up": "Level Up",
+      "rollback_level": "Rollback Level",
+      "rolling_back": "Rolling Back..."
+    },
+    "rollback": {
+      "confirm_title": "Rollback Level Up?",
+      "confirm_message": "Are you sure you want to rollback your last level up? This will undo all choices made during that level up and cannot be easily reversed.",
+      "confirm_button": "Rollback"
+    },
+    "rest": {
+      "title": "Rest",
+      "take_rest": "Take Rest",
+      "saving_text": "Taking Rest...",
+      "save_button_text": "Complete Rest",
+      "short": {
+        "title": "Short Rest",
+        "description": "Lasts enough time to catch breath, about an hour.",
+        "choose_two": "Choose 2 downtime moves:"
+      },
+      "long": {
+        "title": "Long Rest", 
+        "description": "When characters make camp and relax or sleep for several in-game hours.",
+        "choose_two": "Choose 2 downtime moves (can choose the same twice):"
+      },
+      "moves": {
+        "tend_wounds": {
+          "name": "Tend to Wounds",
+          "effect": "Clear 1d4+Tier Hit Points for yourself or an ally"
+        },
+        "clear_stress": {
+          "name": "Clear Stress",
+          "effect": "Clear 1d4+Tier Stress"
+        },
+        "repair_armor": {
+          "name": "Repair Armor",
+          "effect": "Clear 1d4+Tier Armor Slots from your or an ally's armor"
+        },
+        "prepare": {
+          "name": "Prepare",
+          "effect": "Describe how you prepare yourself for the path ahead, then gain a Hope. If you choose to Prepare with one or more members of your party, you each gain 2 Hope."
+        },
+        "tend_all_wounds": {
+          "name": "Tend to All Wounds",
+          "effect": "Clear all Hit Points for yourself or an ally"
+        },
+        "clear_all_stress": {
+          "name": "Clear All Stress",
+          "effect": "Clear all Stress"
+        },
+        "repair_all_armor": {
+          "name": "Repair All Armor",
+          "effect": "Clear all Armor Slots from your or an ally's armor"
+        },
+        "work_on_project": {
+          "name": "Work on a Project",
+          "effect": "With GM approval, make progress on a long-term project or craft. Each time a PC makes the Work on a Project move, they either advance their project's countdown automatically or make an action roll to advance it (GM's choice)."
+        }
+      },
+      "domain_cards": {
+        "title": "Domain Card Management",
+        "description": "During rest, you can move domain cards between your loadout and vault for free.",
+        "manage": "Manage Cards",
+        "free_movement": "Move domain cards between loadout and vault for free",
+        "free_during_rest": "Free Card Movement",
+        "no_stress_cost": "Moving cards between loadout and vault costs no stress during rest"
+      },
+      "preview": {
+        "title": "Rest Effects Preview"
+      },
+      "automatic_effects": "Automatic Effects",
+      "features": {
+        "limited_uses_refresh": "Features with limited uses per rest refresh",
+        "all_uses_refresh": "All features with limited uses per rest or per long rest refresh"
+      },
+      "step_1": {
+        "title": "Choose Rest Type"
+      },
+      "step_2": {
+        "title": "Select Actions",
+        "info": {
+          "title": "Downtime Moves",
+          "content": "Choose exactly 2 downtime moves to perform during your rest. Some moves can target other characters."
+        },
+        "choose_two": "Choose 2 downtime moves:",
+        "target_selection": {
+          "title": "Target Selection",
+          "self": "Yourself",
+          "other": "Another Character",
+          "other_note": "No effect will be applied to your character when targeting others."
+        },
+        "prepare_mode": {
+          "title": "Choose Preparation Method",
+          "alone": "Prepare Alone",
+          "with_others": "Prepare with Others",
+          "description": "Describe how you prepare yourself for the path ahead. Preparing with others gives more Hope but requires party coordination."
+        }
+      },
+      "step_3": {
+        "title": "Manage Loadout",
+        "info": {
+          "title": "Domain Card Management",
+          "content": "Reorganize your domain cards between your active loadout and vault. All card movements are free during rest."
+        },
+        "hide_vault": "Hide Vault",
+        "show_vault": "Show Vault",
+        "current_status": "Current Loadout Status",
+        "loadout_count": "{current}/{max} cards in loadout"
+      },
+      "step_4": {
+        "title": "Confirm Rest",
+        "info": {
+          "title": "Ready to Rest",
+          "content": "Review your rest selections and add any external healing received from other players."
+        },
+        "summary": {
+          "title": "Rest Summary",
+          "rest_type": "Rest Type",
+          "selected_actions": "Selected Actions",
+          "target": "Target",
+          "automatic_effects": "Automatic Effects"
+        },
+        "external_healing": {
+          "title": "External Healing",
+          "info": {
+            "title": "Healing from Others",
+            "content": "If other players used healing or repair actions on you, enter the amounts here."
+          },
+          "hp_healed": "HP Healed by Others",
+          "armor_repaired": "Armor Repaired by Others",
+          "hp_note": "Current HP: {current}/{max}",
+          "armor_note": "Current Armor Damage: {current}"
+        },
+        "effects_preview": {
+          "title": "Rest Effects to Apply"
+        }
+      }
+    },
+    "domain_cards": {
+      "loadout": "Active Loadout",
+      "loadout_count": "{current} of {max} slots",
+      "vault": "Vault",
+      "no_loadout_cards": "No cards in loadout",
+      "no_vault_cards": "No cards in vault",
+      "title": "Domain Cards",
+      "no_cards": "No domain cards available",
+      "no_cards_available": "No domain cards available for this filter",
+      "info_title": "Manage Domain Cards",
+      "info_content": "Click cards to select or deselect. You can only exchange cards of the same level. Maximum cards equals your current total.",
+      "level": "Level {level}",
+      "total_owned": "Total Owned",
+      "in_loadout": "In Loadout",
+      "pending_changes": "Pending Changes",
+      "removing": "Removing {count} card(s)",
+      "adding": "Adding {count} card(s)",
+      "replace_this": "Replace this card",
+      "exchange_with": "Exchange with",
+      "select_source_first": "Select a card to replace first",
+      "no_available_cards": "No available cards found"
+    },
+    "edit": {
+      "header": {
+        "title": "Edit Character",
+        "description": "Edit your character's information and details"
+      },
+      "saving": "Saving changes...",
+      "tabs": {
+        "basic": "Basic",
+        "background": "Detail",
+        "experiences": "Experience",
+        "core": "Core"
+      },
+      "attributes": {
+        "title": "Edit Attributes",
+        "instructions": "Assign the following modifiers to your six attributes in any order you wish: +2, +1, +1, +0, +0, -1",
+        "info": {
+          "title": "Attribute Editing",
+          "content": "You can reassign your attribute modifiers at any time during editing. This allows you to adjust your character's strengths and weaknesses."
+        }
+      },
+      "subclass": {
+        "title": "Change Subclass",
+        "confirm": {
+          "title": "Confirm Subclass Change",
+          "message": "You are changing from {oldSubclass} to {newSubclass}.",
+          "warning": "This will replace your subclass features. Are you sure you want to continue?"
+        }
+      },
+      "heritage": {
+        "title": "Edit Heritage",
+        "info": {
+          "title": "Heritage Editing",
+          "content": "You can change your character's ancestry and community. This will update your heritage information."
+        }
+      },
+      "sections": {
+        "background": {
+          "title": "Background",
+          "fields": {
+            "origin": {
+              "label": "Where did your character come from?",
+              "placeholder": "Describe your character's homeland, community, or place of origin. What was their early life like?"
+            },
+            "motivation": {
+              "label": "What drives your character?",
+              "placeholder": "What are their goals, dreams, or motivations? What brought them to this adventure?"
+            },
+            "relationships": {
+              "label": "Who are the important people in your character's life?",
+              "placeholder": "Family, friends, mentors, rivals, or enemies. How do these relationships shape your character?"
+            },
+            "secrets": {
+              "label": "What secrets or mysteries surround your character?",
+              "placeholder": "Hidden past, family secrets, unfinished business, or personal struggles."
+            }
+          }
+        },
+        "personality": {
+          "title": "Personality & Traits",
+          "fields": {
+            "traits": {
+              "label": "How does your character act and speak?",
+              "placeholder": "Personality traits, mannerisms, speech patterns, or quirks that make them unique."
+            },
+            "beliefs": {
+              "label": "What does your character believe in?",
+              "placeholder": "Values, ideals, religious beliefs, or personal philosophies that guide their actions."
+            }
+          }
+        },
+        "story": {
+          "title": "Background Story",
+          "fields": {
+            "story": {
+              "label": "Tell your character's story",
+              "placeholder": "Weave together the answers above into a cohesive background story. This can be as detailed or as ambiguous as you prefer - you can always discover more through play."
+            }
+          }
+        },
+        "experiences": {
+          "no_experiences": "No experiences yet.",
+          "fields": {
+            "name": {
+              "label": "Experience Name",
+              "placeholder": "e.g., Trained as a blacksmith, Noble court etiquette"
+            },
+            "description": {
+              "label": "Description",
+              "placeholder": "Describe how this experience shaped your character..."
+            }
+          }
+        },
+        "connections": {
+          "title": "Character Connections",
+          "description": "Add your connections to other player characters and important NPCs. Work with your group to establish these relationships collaboratively.",
+          "fields": {
+            "name": {
+              "label": "Connected Character Name",
+              "placeholder": "Enter character name..."
+            },
+            "description": {
+              "label": "Connection Description",
+              "placeholder": "Describe your connection to this character..."
+            }
+          }
+        },
+        "custom_counters": {
+          "title": "Custom Counters",
+          "description": "Create custom counters to track resources like Inspiration, Rage Points, Ki Points, or any other resource your character needs to track.",
+          "empty_state": "No custom counters yet. Click the button below to add one.",
+          "add_button": "Add Custom Counter"
+        },
+        "attributes": {
+          "title": "Character Attributes",
+          "description": "Edit your character's attribute modifiers. All six attributes must be assigned the standard distribution: +2, +1, +1, +0, +0, -1.",
+          "info": {
+            "title": "Attribute Editing",
+            "content": "You can reassign your attribute modifiers at any time during editing. This allows you to adjust your character's strengths and weaknesses."
+          }
+        },
+        "subclass": {
+          "title": "Subclass",
+          "description": "Change your character's subclass specialization.",
+          "warning": {
+            "title": "Important",
+            "content": "Changing your subclass will replace your current subclass features with the new subclass features. Your class features will remain unchanged."
+          },
+          "confirm": {
+            "title": "Confirm Subclass Change",
+            "message": "You are changing from {oldSubclass} to {newSubclass}.",
+            "warning": "This will replace your subclass features. Are you sure you want to continue?"
+          }
+        },
+        "heritage": {
+          "title": "Heritage",
+          "description": "Edit your character's ancestry and community.",
+          "info": {
+            "title": "Heritage Editing",
+            "content": "You can change your character's ancestry and community. This will update your heritage information."
+          }
+        }
+      },
+      "features": {
+        "removed": "Features Being Removed",
+        "added": "Features Being Added"
+      },
+      "core": {
+        "info_title": "Individual Save Actions",
+        "info_content": "Each section in the Character Core tab saves immediately when you click Edit and confirm your changes."
+      }
+    }
+  },
+  "companion": {
+    "title": "Companion",
+    "name": "Name",
+    "description": "Description",
+    "namePlaceholder": "Enter companion name",
+    "descriptionPlaceholder": "Describe your companion",
+    "experiencePlaceholder": "Enter experience name",
+    "evasion": "Evasion",
+    "damageDie": "Damage Die",
+    "range": "Range",
+    "hitPoints": "Hit Points",
+    "stress": "Stress",
+    "available": "Available",
+    "unavailable": "Unavailable",
+    "rollAttack": "Roll Attack",
+    "rollDamage": "Roll Damage",
+    "clearStress": "Clear Stress",
+    "selectExperience": "Select Experience",
+    "chooseOne": "Choose One",
+    "experienceNote": "Note: Companion experiences provide special abilities and bonuses.",
+    "noCompanion": {
+      "title": "No Companion",
+      "description": "Your character doesn't have a companion yet. Create one to begin your adventures together."
+    },
+    "notAvailable": {
+      "title": "Companion Not Available",
+      "description": "Only characters with the Companion feature can have companions."
+    },
+    "create": {
+      "title": "Create Companion",
+      "button": "Create Companion",
+      "step1": "Step 1: Name Your Companion",
+      "step1Description": "Give your companion a name and describe their appearance and personality.",
+      "step2": "Step 2: Add Initial Experiences",
+      "step2Description": "Add up to 2 experiences that your companion has gained through their adventures with you.",
+      "experienceLimit": "You can add up to 2 experiences for your new companion."
+    },
+    "deleteModal": {
+      "title": "Delete Companion",
+      "message": "Are you sure you want to delete this companion? This action cannot be undone."
+    },
+    "advancement": {
+      "title": "Companion Training",
+      "description": "Your companion can gain new abilities through training. Select one advancement that reflects how your companion has grown during your adventures.",
+      "chooseImprovementType": "Choose improvement type",
+      "damage": "Damage",
+      "range": "Range",
+      "unknownExperience": "Unknown Experience",
+      "experienceModal": {
+        "title": "Choose Companion Experience to Increase",
+        "selectToContinue": "Select an experience to continue",
+        "experienceSelectedReady": "Experience selected and ready to advance.",
+        "advancementTitle": "Companion Experience Advancement", 
+        "advancementDescription": "Choose one of your companion's existing experiences to gain a permanent +1 bonus. This represents your companion's continued growth and training.",
+        "availableExperiences": "Available Experiences:",
+        "selectedCount": "Selected: {count}/1",
+        "noExperiencesFound": "No experiences found",
+        "noExperiencesDescription": "Your companion needs to have existing experiences to use this advancement."
+      },
+      "types": {
+        "intelligent": {
+          "name": "Intelligent",
+          "description": "Your companion gains a permanent +1 bonus to a Companion Experience of your choice.",
+          "summary": "Will enhance companion's chosen experience by +1"
+        },
+        "vicious": {
+          "name": "Vicious",
+          "description": "Your companion becomes more effective in combat. Choose to improve either their damage die or attack range.",
+          "summary": "Selected {count} time{plural}",
+          "summaryImprovement": "Will improve companion's {improvementType}",
+          "damageImprovement": "Damage Dice Improvement",
+          "rangeImprovement": "Range Improvement"
+        },
+        "lightInTheDark": {
+          "name": "Light in the Dark",
+          "description": "Your companion's presence grants you an additional Hope slot.",
+          "summary": "Will gain 1 Hope slot",
+          "badgeText": "Grants Hope Slot"
+        }
+      }
+    }
+  },
+  "features": {
+    "types": {
+      "stat_modifier": "Stat",
+      "stat_modifier_short": "STT",
+      "dice_mechanic": "Dice",
+      "dice_mechanic_short": "DCE",
+      "status_effect": "Effect",
+      "status_effect_short": "EFT",
+      "action_economy": "Action",
+      "action_economy_short": "ACT",
+      "utility": "Utility",
+      "utility_short": "UTL",
+      "versatile": "Versatile",
+      "versatile_short": "VER",
+      "requirement": "Requirement",
+      "requirement_short": "REQ",
+      "multi": "Multiple Types",
+      "multi_short": "MLT",
+      "multi_stat_modifier": "Multiple Stats",
+      "multi_dice_mechanic": "Multiple Dice Effects",
+      "multi_status_effect": "Multiple Status Effects",
+      "multi_action_economy": "Multiple Actions",
+      "multi_utility": "Multiple Utilities",
+      "multi_versatile": "Multiple Versatile Effects",
+      "multi_requirement": "Multiple Requirements"
+    }
+  },
+  "pwa": {
+    "install": {
+      "title": "Install App",
+      "description": "Install this app on your device for quick access and offline use.",
+      "button": "Install",
+      "not_now": "Not Now"
+    },
+    "offline": {
+      "sync_now": "Sync Now",
+      "offline_with_pending": "You're offline - {count} changes waiting to sync",
+      "offline_no_pending": "You're offline - Changes will sync when connection is restored",
+      "syncing": "Syncing {count} changes...",
+      "all_synced": "All changes synced"
+    }
+  },
+  "footer": {
+    "copyright": {
+      "title": "Copyright & Attribution",
+      "srd_content": "This site uses only official Public Game Content from the Darrington Press System Reference Document (SRD), shared under the Community Gaming License. The descriptive text comes straight from the SRD, but all the images here are original creations inspired by those descriptions.",
+      "trademarks": "We don't use any copyrighted art, logos, or story content from Critical Role or its related companies. All trademarks and rights belong to Critical Role, LLC and its partners. Just so you know, this project isn't officially connected to or endorsed by Critical Role or Darrington Press.",
+      "feedback": "If you have any suggestions or feedback, please let us know by email at:"
+    },
+    "attribution": {
+      "title": "Daggerheart System Reference",
+      "license": "This product includes materials from the Daggerheart System Reference Document 1.0, © Critical Role, LLC. under the terms of the Darrington Press Community Gaming (DPCGL) License.",
+      "more_info": "More information can be found at",
+      "website": "https://www.daggerheart.com",
+      "modifications": "There are no previous modifications by others."
+    },
+    "bottom": {
+      "text": "Built for the Daggerheart community"
+    }
+  },
+  "dice": {
+    "critical_hit": "CRITICAL HIT!",
+    "hope_roll": "HOPE ROLL",
+    "fear_roll": "FEAR ROLL",
+    "result": "Result",
+    "critical_hit_explanation": "Both dice show the same number - always counts as Hope!",
+    "modifier_label": "Modifier",
+    "with_hope": "WITH HOPE",
+    "with_fear": "WITH FEAR",
+    "advantage": "ADV",
+    "disadvantage": "DIS",
+    "modifier_short": "MOD",
+    "mode": {
+      "daggerheart": "Duality",
+      "standard": "Standard"
+    },
+    "standard": {
+      "no_dice": "Add dice to roll",
+      "clear": "Clear"
+    },
+    "drawer": {
+      "panel_title": "Dice Roller",
+      "title": "Daggerheart Dice",
+      "subtitle": "Roll your Hope and Fear dice",
+      "hope_label": "HOPE",
+      "fear_label": "FEAR",
+      "total_label": "Total:",
+      "total_short": "Total:",
+      "history_title": "Roll History",
+      "clear_history": "Clear",
+      "rolling": "Rolling...",
+      "roll_cta": "ROLL",
+      "show_history": "SHOW HISTORY",
+      "hide_history": "HIDE HISTORY",
+      "roll_dice": "ROLL DICE",
+      "duality_roll": "Duality Roll",
+      "standard_roll": "Standard Roll",
+      "custom_roll": "CUSTOM ROLL",
+      "open": "Open Dice Roller",
+      "handle_label": "DICE"
+    }
+  },
+  "death_mechanic": {
+    "modal": {
+      "title": "Death Move",
+      "title_icon": "",
+      "description": "Your character has marked their last Hit Point. You must choose one of the following death moves:",
+      "cancel": "Cancel",
+      "execute": "Execute Death Move"
+    },
+    "options": {
+      "blaze_of_glory": {
+        "title": "Blaze of Glory",
+        "description": "Your character embraces death and goes out in a blaze of glory. Take one final action. It automatically critically succeeds (with GM approval), and then you cross through the veil of death.",
+        "final_action_label": "Describe your final action:",
+        "final_action_placeholder": "Describe how your character goes out in a blaze of glory..."
+      },
+      "avoid_death": {
+        "title": "Avoid Death",
+        "description": "Your character avoids death and faces the consequences. They temporarily drop unconscious, and then you work with the GM to describe how the situation worsens. While unconscious, your character can't move or act, and they can't be targeted by an attack. They return to consciousness when an ally clears 1 or more of their marked Hit Points or when the party finishes a long rest.",
+        "scar_warning": "After falling unconscious: Roll your Hope Die. If its value is equal to or less than your character's level ({level}), they gain a scar: permanently cross out a Hope slot.",
+        "roll_button": "Roll Hope Die for Scar Check",
+        "scar_gained": "Scar Gained!",
+        "no_scar": "No Scar!",
+        "scar_explanation": "Hope Die ({roll}) ≤ Character Level ({level}) - Your character gains a scar.",
+        "no_scar_explanation": "Hope Die ({roll}) > Character Level ({level}) - Your character avoids gaining a scar."
+      },
+      "risk_it_all": {
+        "title": "Risk It All",
+        "description": "Roll your Duality Dice:",
+        "rules": {
+          "hope_higher": "If the Hope Die is higher: stay on your feet and clear HP/Stress equal to the Hope Die value",
+          "fear_higher": "If the Fear Die is higher: cross through the veil of death",
+          "dice_match": "If the dice match: stay up and clear all Hit Points and Stress"
+        },
+        "roll_button": "Roll Duality Dice",
+        "allocation_prompt": "Allocate {points} points between Hit Points and Stress:",
+        "remaining_points": "Remaining points: {points}"
+      }
+    },
+    "dice": {
+      "hope_die": "HOPE DIE",
+      "fear_die": "FEAR DIE",
+      "results": {
+        "matching_dice": "MATCHING DICE! Stay up and clear all Hit Points and Stress!",
+        "hope_wins": "Hope Die wins! Stay on your feet!",
+        "fear_wins": "Fear Die wins... Cross through the veil of death."
+      }
+    },
+    "resource_labels": {
+      "hp": "HP",
+      "stress": "Stress"
+    }
+  },
+  "inventory": {
+    "modal": {
+      "title": "Manage Inventory",
+      "available_items": "Available Items",
+      "character_items": "Your Items",
+      "create_custom": "Create Custom Item",
+      "empty_state": {
+        "title": "No Items Available",
+        "description": "There are no items available to add to your inventory."
+      },
+      "filters": {
+        "content_type": {
+          "label": "Content Type",
+          "placeholder": "Filter by content type"
+        }
+      }
+    },
+    "sections": {
+      "gold": "Gold",
+      "weapons": "Weapons",
+      "armor": "Armor",
+      "other_equipment": "Other Equipment"
+    },
+    "gold": {
+      "handfuls": "Handfuls",
+      "bags": "Bags",
+      "chest": "Chest",
+      "add_chest": "Add chest",
+      "convert_chest_to_bags": "Convert chest to 12 bags"
+    },
+    "weapons": {
+      "store_description": "Store weapons not currently equipped",
+      "add_weapon": "+ Add Weapon",
+      "no_weapons": "No weapons in inventory",
+      "no_weapons_description": "Add weapons to store them when not equipped"
+    },
+    "armor": {
+      "store_description": "Store armor not currently equipped",
+      "add_armor": "+ Add Armor",
+      "no_armor": "No armor in inventory",
+      "no_armor_description": "Add armor to store it when not equipped"
+    },
+    "items": {
+      "store_description": "Store general equipment and items",
+      "no_items": "No Equipment Items",
+      "no_items_description": "This character's backpack is empty. Items can be added during character creation or acquired during gameplay."
+    },
+    "consumables": {
+      "use_modal": {
+        "title": "Use {itemName}",
+        "effects": "Effects:",
+        "last_use_warning": "This is the last use of this item",
+        "uses_remaining": "Uses remaining: {current}/{max}",
+        "choose_effect": "Choose one effect:"
+      },
+      "badges": {
+        "consumable": "consumable",
+        "expended": "expended",
+        "custom": "custom"
+      },
+      "effects": {
+        "heal_hp": "Heal {amount} Hit Points",
+        "heal_stress": "Clear {amount} Stress",
+        "heal_choice": "Heal {amount} Hit Points OR clear {amount} Stress (your choice)",
+        "stat_boost": "Gain +{bonus} {stat} for {duration}",
+        "stat_penalty": "Suffer {penalty} {stat} for {duration}",
+        "resource_gain": "Gain {amount} {resource}",
+        "resource_lose": "Lose {amount} {resource}",
+        "weapon_damage": "Adds {amount} to your next weapon damage roll"
+      },
+      "durations": {
+        "next_roll": "next roll",
+        "next_attack": "next attack",
+        "scene": "the current scene",
+        "rest": "until your next rest",
+        "permanent": "permanently"
+      }
+    },
+    "image": {
+      "label": "Character Image",
+      "preview_alt": "Character image preview",
+      "upload_instruction": "Click or drag to upload an image",
+      "file_requirements": "JPG, PNG, WebP up to 5MB",
+      "uploading": "Uploading...",
+      "error": {
+        "invalid_type": "Please select a valid image file (JPG, PNG, WebP)",
+        "too_large": "File size must be less than {max}MB",
+        "load_failed": "Failed to load image",
+        "upload_failed": "Failed to upload image"
+      }
+    }
+  },
+  "level_up": {
+    "saving_text": "Leveling Up...",
+    "save_button_text": "Complete Level Up",
+    "advancement_selection": {
+      "title": "Advancements",
+      "points_remaining": "You have {points} advancement points remaining.",
+      "advancement_points": "Advancement Points",
+      "used": "Used:",
+      "click_to_select": "Click to Select",
+      "uses_both_picks": "Uses Both Picks",
+      "will_increase_traits": "Will increase {count} character traits by +1",
+      "will_gain_hp_slots": "Will gain {count} Hit Point slot{plural}",
+      "will_gain_stress_slots": "Will gain {count} Stress slot{plural}",
+      "selected_times": "Selected {count} time{plural}",
+      "trait_selection": "Trait Selection",
+      "select_traits": "Select {count} traits",
+      "multiple_experience_advancement": "Multiple Experience Advancement",
+      "multiple_subclass_advancement": "Multiple Subclass Feature Advancement",
+      "multiple_multiclass_advancement": "Multiple Multiclass Advancement",
+      "experience_advancement_warning": "Experience advancement can only be taken once per tier. You have selected it {count} times, but only one will be applied.",
+      "subclass_advancement_warning": "Subclass feature advancement can only be taken once per tier. You have selected it {count} times, but only one will be applied.",
+      "multiclass_advancement_warning": "Multiclass advancement can only be taken once per character. You have selected it {count} times, but only one will be applied.",
+      "not_enough_experiences": "Not enough experiences found for this character. Your character needs at least two existing experiences to use this advancement."
+    },
+    "damage_thresholds": {
+      "title": "Damage Thresholds",
+      "threshold_increase": "Threshold Increase",
+      "automatic_increase": "All damage thresholds automatically increase by 1 when you level up.",
+      "threshold_adjustments": "Threshold Adjustments",
+      "automatic_threshold_increase": "Automatic Threshold Increase",
+      "resilience_description": "Your character becomes more resilient as they level up. All damage thresholds increase by 1.",
+      "plus_one_increase": "+1 increase",
+      "includes_armor": "(Includes +{amount} from {armorName})",
+      "threshold_update_complete": "Threshold Update Complete",
+      "threshold_update_description": "Your damage thresholds have been automatically increased. Your character can now withstand more damage before suffering consequences."
+    },
+    "tier_achievements": {
+      "title": "Tier Achievements",
+      "description": "As you advance in level, you automatically gain tier achievements. These are not optional - you receive all applicable benefits for your new level.",
+      "advancing_to_level": "Advancing to Level {level}",
+      "level_achievement": "Level {level} Tier Achievement",
+      "new_experience": "New Experience:",
+      "new_experience_description": "Gain a new Experience at +2",
+      "proficiency_increase": "Proficiency Increase:",
+      "proficiency_increase_description": "Permanently increase your Proficiency by 1",
+      "clear_traits": "Clear Marked Traits:",
+      "clear_traits_description": "Clear any marked traits on your character",
+      "create_experience": "Create Your New Experience",
+      "experience_guidelines": "Experience Guidelines",
+      "experience_guidelines_description": "Experiences represent significant moments, training, or knowledge your character has gained. They should be specific and meaningful to your character's story.",
+      "experience_name": "Experience Name",
+      "experience_name_placeholder": "e.g., Survived the Dragon's Lair",
+      "experience_name_help": "This experience will start at +2",
+      "experience_description": "Experience Description",
+      "experience_description_placeholder": "Describe what happened and how it shaped your character...",
+      "experience_description_help": "Optional: Provide more details about this experience",
+      "no_tier_achievement": "No Tier Achievement",
+      "no_tier_achievement_description": "Level advancement from {current} to {next} does not include a tier achievement. You will still gain other benefits in the following steps.",
+      "experience_required": "Experience Required",
+      "experience_required_description": "You must create a new experience to continue with this tier achievement.",
+      "ready_to_continue": "Ready to Continue",
+      "ready_to_continue_description": "Your tier achievement benefits will be applied when you complete the level up process."
+    },
+    "domain_cards": {
+      "loadout": "Loadout",
+      "vault": "Vault",
+      "available": "Available",
+      "loadout_full": "Loadout Full",
+      "loadout_full_description": "Your loadout is full. New cards will be added to your vault. You can reorganize your cards after leveling up.",
+      "no_available_cards": "No Available Cards",
+      "no_available_cards_description": "You have acquired all available domain cards for your class domains ({domains}) at level {level} or lower. Focus on the optional card exchange below.",
+      "selected": "SELECTED"
+    },
+    "multiclass_setup": {
+      "title": "Multiclass Setup",
+      "subtitle": "Choose your second class and specialization",
+      "requirements": "Multiclass Requirements",
+      "requirements_description": "You are now learning from a second class! This process involves:",
+      "requirements_list": [
+        "Choosing an additional class (different from {primaryClass})",
+        "Selecting one domain from your new class",
+        "Choosing a subclass specialization from your new class",
+        "Gaining all foundation features from your selected subclass",
+        "Gaining all class features from your new class",
+        "Resolving spellcast trait conflicts"
+      ],
+      "setup_progress": "Setup Progress",
+      "complete": "Complete",
+      "choose_second_class": "1. Choose Your Second Class",
+      "choose_second_class_description": "Select the class you want to learn from. This must be different from your primary class ({primaryClass}).",
+      "selected_second_class": "Selected Second Class",
+      "change": "Change",
+      "choose_domain": "2. Choose One Domain",
+      "choose_domain_description": "Choose one domain from {className}. You'll gain access to domain cards from this domain only.",
+      "selected_multiclass_domain": "Selected Multiclass Domain",
+      "choose_subclass": "3. Choose Subclass",
+      "choose_subclass_description": "Select a subclass specialization from {className}. You'll gain a foundation card from this subclass.",
+      "selected_subclass": "Selected Subclass",
+      "gained_foundation_features": "4. Foundation Features",
+      "gained_foundation_features_description": "You automatically gain all foundation features from {subclass}.",
+      "foundation_features_placeholder": "No foundation features available",
+      "gained_class_features": "5. Gained Class Features",
+      "gained_class_features_description": "You automatically gain all class features from {className}.",
+      "class_features_placeholder": "Class feature information will be displayed once a class is selected.",
+      "choose_foundation_card": "5. Choose Foundation Card",
+      "choose_spellcast_trait": "6. Choose Spellcast Trait",
+      "spellcast_trait_description": "Both {primaryClass} and {secondaryClass} have different Spellcast traits. Choose which one to use.",
+      "from_primary_class": "From {className} (Primary Class)",
+      "from_secondary_class": "From {className} (Secondary Class)",
+      "setup_incomplete": "Setup Incomplete",
+      "setup_incomplete_description": "Please complete the following to continue:",
+      "setup_complete": "Multiclass Setup Complete",
+      "setup_complete_description": "All multiclass selections have been made. You can now continue to the next step."
+    }
+  },
+  "share": {
+    "title": "Share Character",
+    "title_short": "Share",
+    "create_new": "Create New Share",
+    "share_type": "Share Type",
+    "private": "Private",
+    "public": "Public",
+    "private_description": "Private shares can only be accessed with the direct link.",
+    "public_description": "Public shares can be discovered by anyone.",
+    "expiration": "Expiration (Optional)",
+    "expiration_options": {
+      "never": "Never expires",
+      "1day": "1 day",
+      "3days": "3 days",
+      "1week": "1 week",
+      "1month": "1 month",
+      "custom": "Custom date"
+    },
+    "custom_expiration_date": "Custom Expiration Date",
+    "permissions": {
+      "title": "Share Permissions",
+      "view_info": "Recipients can view all character information",
+      "cannot_edit": "Recipients cannot edit or modify the character",
+      "can_export": "Recipients can export character data for reference",
+      "can_revoke": "You can revoke access at any time"
+    },
+    "existing_shares": "Existing Shares",
+    "public_share": "Public Share",
+    "private_share": "Private Share",
+    "expired": "Expired",
+    "expires": "Expires",
+    "views": "Views",
+    "created": "Created",
+    "delete": "Delete",
+    "link_created": "Share Link Created!",
+    "public_link_description": "This is a public share link.",
+    "private_link_description": "This is a private share link.",
+    "no_expiration": "No expiration date.",
+    "anyone_can_view": "Anyone with this link can view your character sheet.",
+    "creating": "Creating Share...",
+    "create_link": "Create Share Link",
+    "done": "Done",
+    "deleting": "Deleting Share...",
+    "errors": {
+      "load_failed": "Failed to load existing shares",
+      "create_failed": "Failed to create share link",
+      "delete_failed": "Failed to delete share"
+    },
+    "success": {
+      "link_created": "Share link created successfully!"
+    }
+  },
+  "shares_page": {
+    "title": "Character Shares",
+    "subtitle": "Manage your shared characters and view characters shared with you.",
+    "tabs": {
+      "my_shares": "My Shares",
+      "saved_shares": "Saved Shares"
+    },
+    "loading": "Loading your shares...",
+    "error_title": "Error Loading Shares",
+    "try_again": "Try Again",
+    "empty": {
+      "my_shares_title": "No Character Shares",
+      "my_shares_description": "You haven't shared any characters yet. Share a character from its page to get started.",
+      "view_characters": "View My Characters",
+      "saved_shares_title": "No Saved Shares",
+      "saved_shares_description": "You haven't saved any shared characters yet. When someone shares a character with you, you can save it here for easy access."
+    },
+    "stats": {
+      "total_shares": "Total Shares",
+      "total_views": "Total Views",
+      "active_shares": "Active Shares"
+    },
+    "filters": {
+      "search_placeholder": "Search by character name...",
+      "all": "All",
+      "active": "Active",
+      "expired": "Expired"
+    },
+    "table": {
+      "character": "Character",
+      "type": "Type",
+      "shared_by": "Shared By",
+      "status": "Status",
+      "views": "Views",
+      "created": "Created",
+      "saved": "Saved",
+      "actions": "Actions"
+    },
+    "character": {
+      "unnamed": "Unnamed Character",
+      "level": "Level",
+      "unknown_class": "Unknown Class",
+      "note": "Note:"
+    },
+    "types": {
+      "public": "Public",
+      "private": "Private"
+    },
+    "status": {
+      "expired": "Expired",
+      "expires": "Expires",
+      "active": "Active"
+    },
+    "shared_by_user": "Shared by user",
+    "actions": {
+      "copy_link": "Copy share link",
+      "view_character": "View shared character",
+      "delete_share": "Delete share",
+      "remove_saved": "Remove from saved shares"
+    },
+    "modals": {
+      "delete_title": "Delete Share",
+      "delete_message": "Are you sure you want to delete this share for {name}? This action cannot be undone and the share link will no longer work.",
+      "delete_confirm": "Delete Share",
+      "remove_title": "Remove Saved Share",
+      "remove_message": "Are you sure you want to remove {name} from your saved shares? This will not delete the original share.",
+      "remove_confirm": "Remove"
+    },
+    "errors": {
+      "load_failed": "Failed to load your shares",
+      "delete_failed": "Failed to delete share",
+      "remove_failed": "Failed to delete saved share"
+    }
+  },
+  "account": {
+    "title": "Account Settings",
+    "subtitle": "Manage your account information and preferences",
+    "sections": {
+      "profile": "Profile Information",
+      "security": "Security",
+      "preferences": "Preferences",
+      "danger_zone": "Danger Zone"
+    },
+    "profile": {
+      "email": "Email",
+      "display_name": "Display Name",
+      "account_created": "Account Created",
+      "not_set": "Not set",
+      "edit": "Edit",
+      "save_changes": "Save Changes",
+      "saving": "Saving...",
+      "cancel": "Cancel"
+    },
+    "security": {
+      "password": "Password",
+      "password_description": "Change your account password",
+      "change_password": "Change Password",
+      "changing": "Changing...",
+      "current_password": "Current Password",
+      "new_password": "New Password",
+      "confirm_password": "Confirm New Password"
+    },
+    "delete_account": {
+      "title": "Delete Account",
+      "warning_title": "Are you absolutely sure?",
+      "warning_message": "This action cannot be undone. This will permanently delete your account and all your character data.",
+      "description": "Once you delete your account, there is no going back. This will permanently delete your account and all associated data.",
+      "what_will_be_deleted": "What will be permanently deleted:",
+      "deleted_items": {
+        "account": "Your account and profile information",
+        "characters": "All your characters and their data",
+        "equipment": "Equipment, weapons, and armor",
+        "domain_cards": "Domain cards and experiences",
+        "progress": "All progress and game history"
+      },
+      "confirm_instruction": "Please type {word} to confirm:",
+      "confirm_placeholder": "Type DELETE to confirm",
+      "confirm_word": "DELETE"
+    },
+    "errors": {
+      "display_name_required": "Display name is required",
+      "current_password_required": "Current password is required",
+      "new_password_required": "New password is required",
+      "password_min_length": "Password must be at least 6 characters",
+      "confirm_password_required": "Please confirm your password",
+      "passwords_no_match": "Passwords do not match",
+      "delete_confirm_required": "Please type DELETE to confirm",
+      "update_profile_failed": "Failed to update profile",
+      "change_password_failed": "Failed to change password",
+      "delete_account_failed": "Failed to delete account"
+    }
+  },
+  "integrations": {
+    "title": "Integrations",
+    "subtitle": "Connect your characters with third-party applications",
+    "description": "Create API keys to allow external applications to access your character data securely.",
+    "api_keys": {
+      "title": "API Keys",
+      "description": "API keys allow external applications to access your character data. Each key can be used by one application.",
+      "create": "Create API Key",
+      "creating": "Creating...",
+      "name": "Key Name",
+      "name_placeholder": "e.g., Owlbear Rodeo Integration",
+      "name_required": "Key name is required",
+      "no_keys": "No API Keys",
+      "no_keys_description": "You haven't created any API keys yet. Create one to get started with integrations.",
+      "key_created": "API Key Created",
+      "key_created_message": "Your API key has been created. Make sure to copy it now - you won't be able to see it again!",
+      "copy_key": "Copy Key",
+      "copied": "Copied!",
+      "key_prefix": "Key",
+      "created": "Created",
+      "last_used": "Last Used",
+      "never": "Never",
+      "delete": "Delete",
+      "delete_confirm": "Are you sure you want to delete this API key? This action cannot be undone and any applications using it will stop working.",
+      "deleting": "Deleting...",
+      "expires": "Expires",
+      "never_expires": "Never expires"
+    },
+    "integrations_list": {
+      "title": "Available Integrations",
+      "owlbear_rodeo": {
+        "title": "Owlbear Rodeo",
+        "description": "Connect your Daggerheart characters to Owlbear Rodeo for seamless character management during your games.",
+        "status": "Available",
+        "coming_soon": "Coming Soon"
+      }
+    },
+    "errors": {
+      "create_failed": "Failed to create API key",
+      "delete_failed": "Failed to delete API key",
+      "load_failed": "Failed to load API keys"
+    }
+  },
+  "workshop": {
+    "title": "The Workshop",
+    "subtitle": "Create and manage custom equipment for your games",
+    "weapons": {
+      "title": "Weapons",
+      "manage": "Manage Weapons",
+      "create": "+ Weapon",
+      "create_new": "Create New Weapon",
+      "edit": "Edit Weapon",
+      "update": "Update Weapon",
+      "delete": "Delete Weapon",
+      "delete_confirm": "Are you sure you want to delete {name}? This action cannot be undone. Characters using this weapon will keep their copies.",
+      "my_weapons": "My Weapons",
+      "manage_description": "Manage your custom weapon creations",
+      "search_placeholder": "Search weapons...",
+      "filter_tier": "Filter by tier",
+      "all_tiers": "All Tiers",
+      "loading": "Loading your weapons...",
+      "no_weapons": "No Weapons Yet",
+      "no_weapons_description": "Create your first custom weapon using the button above",
+      "back_to_workshop": "← Back to Workshop",
+      "name": "Name",
+      "name_placeholder": "Enter weapon name",
+      "trait": "Trait",
+      "trait_placeholder": "Select trait",
+      "range": "Range",
+      "range_placeholder": "Select range",
+      "damage_dice": "Damage Dice",
+      "damage_dice_placeholder": "e.g., 1d8, 2d6+1",
+      "damage_type": "Damage Type",
+      "damage_type_placeholder": "Select damage type",
+      "burden": "Burden",
+      "burden_placeholder": "Select burden",
+      "weapon_type": "Weapon Type",
+      "weapon_type_placeholder": "Select weapon type",
+      "weapon_category": "Weapon Category",
+      "category_placeholder": "Select category",
+      "tier": "Tier",
+      "tier_placeholder": "Select tier",
+      "features_title": "Weapon Features (Optional)",
+      "public_weapon": "Public Weapon",
+      "private_weapon": "Private Weapon",
+      "public_description": "This weapon will be visible in the community browser and can be used by other players.",
+      "private_description": "This weapon is private and only you can see and use it.",
+      "name_required": "Name is required",
+      "name_too_long": "Name is too long (max 100 characters)",
+      "damage_dice_required": "Damage dice is required",
+      "save_failed": "Failed to save weapon"
+    },
+    "armor": {
+      "title": "Armor",
+      "manage": "Manage Armor",
+      "create": "+ Armor",
+      "create_new": "Create New Armor",
+      "edit": "Edit Armor",
+      "update": "Update Armor",
+      "delete": "Delete Armor",
+      "delete_confirm": "Are you sure you want to delete {name}? This action cannot be undone. Characters using this armor will keep their copies.",
+      "my_armor": "My Armor",
+      "manage_description": "Manage your custom armor creations",
+      "search_placeholder": "Search armor...",
+      "filter_tier": "Filter by tier",
+      "all_tiers": "All Tiers",
+      "loading": "Loading your armor...",
+      "no_armor": "No Armor Yet",
+      "no_armor_description": "Create your first custom armor using the button above",
+      "back_to_workshop": "← Back to Workshop",
+      "name": "Name",
+      "name_placeholder": "Enter armor name",
+      "base_score": "Base Armor Score",
+      "base_score_placeholder": "Enter base score (0-20)",
+      "tier": "Tier",
+      "tier_placeholder": "Select tier",
+      "minor_threshold": "Minor Threshold",
+      "minor_threshold_placeholder": "Minor Threshold",
+      "minor_threshold_note": "Damage required to mark a damage slot",
+      "major_threshold": "Major Threshold",
+      "major_threshold_placeholder": "Major Threshold",
+      "major_threshold_note": "Damage required to mark armor as broken",
+      "features_title": "Armor Features (Optional)",
+      "public_armor": "Public Armor",
+      "private_armor": "Private Armor",
+      "public_description": "This armor will be visible in the community browser and can be used by other players.",
+      "private_description": "This armor is private and only you can see and use it.",
+      "name_required": "Name is required",
+      "name_too_long": "Name is too long (max 100 characters)",
+      "base_score_invalid": "Base score must be between 0 and 20",
+      "minor_threshold_invalid": "Minor threshold must be at least 1",
+      "major_threshold_invalid": "Major threshold must be at least 1",
+      "major_threshold_too_low": "Major threshold must be greater than minor threshold",
+      "save_failed": "Failed to save armor"
+    },
+    "items": {
+      "title": "Items",
+      "manage": "Manage Items",
+      "create": "+ Item",
+      "create_new": "Create New Item",
+      "edit": "Edit Item",
+      "update": "Update Item",
+      "delete": "Delete Item",
+      "delete_confirm": "Are you sure you want to delete {name}? This action cannot be undone. Characters using this item will keep their copies.",
+      "my_items": "My Items",
+      "manage_description": "Manage your custom item creations",
+      "name": "Name",
+      "description": "Description",
+      "category": "Category",
+      "rarity": "Rarity",
+      "name_placeholder": "Enter item name",
+      "description_placeholder": "Enter item description",
+      "category_placeholder": "Select category",
+      "rarity_placeholder": "Select rarity",
+      "characters_count": "{count} / 1000 characters",
+      "consumable": "Consumable Item",
+      "non_consumable": "Non-Consumable Item",
+      "consumable_description": "This item can be used or consumed and will be tracked in inventory.",
+      "non_consumable_description": "This item is a permanent equipment or tool.",
+      "public_item": "Public Item",
+      "private_item": "Private Item",
+      "public_description": "This item will be visible in the community browser and can be used by other players.",
+      "private_description": "This item is private and only you can see and use it.",
+      "name_required": "Name is required",
+      "name_too_long": "Name is too long (max 100 characters)",
+      "description_required": "Description is required",
+      "description_too_long": "Description is too long (max 1000 characters)",
+      "save_failed": "Failed to save item",
+      "search_placeholder": "Search items...",
+      "filter_category": "Filter by category",
+      "sort_by": "Sort by",
+      "all_categories": "All Categories",
+      "clear_filters": "✕ Clear Filters",
+      "loading": "Loading your items...",
+      "no_items": "No Items Yet",
+      "no_items_description": "Create your first custom item using the button above",
+      "updated": "Updated",
+      "share_with_campaigns": "📤 Share with Campaigns",
+      "back_to_workshop": "← Back to Workshop"
+    },
+    "quick_actions": {
+      "title": "Quick Actions",
+      "browse_community": "Browse Community"
+    },
+    "recent_creations": {
+      "title": "Recent Creations",
+      "loading": "Loading recent creations...",
+      "empty": "You haven't created any equipment yet. Use the quick actions above to get started.",
+      "updated": "Updated",
+      "view": "View",
+      "public": "Public",
+      "private": "Private"
+    },
+    "stats": {
+      "public": "public",
+      "private": "private"
+    },
+    "time": {
+      "just_now": "just now",
+      "minutes_ago": "{count} minute{plural} ago",
+      "hours_ago": "{count} hour{plural} ago",
+      "days_ago": "{count} day{plural} ago"
+    },
+    "pagination": {
+      "previous": "Previous",
+      "next": "Next",
+      "page": "Page {current} of {total}"
+    },
+    "common": {
+      "cancel": "Cancel",
+      "delete": "Delete",
+      "edit": "Edit",
+      "create": "Create",
+      "update": "Update"
+    },
+    "community": {
+      "title": "Browse Equipment",
+      "subtitle": "Discover and use equipment from the official game and custom creations from other players",
+      "back_to_workshop": "← Back to Workshop",
+      "tabs": {
+        "weapons": "Weapons",
+        "armor": "Armor",
+        "items": "Items"
+      },
+      "filters": {
+        "content_type": "Filter by content type",
+        "tier": "Filter by tier",
+        "feature": "Filter by feature",
+        "category": "Filter by category",
+        "sort_by": "Sort by",
+        "all_content": "All Content",
+        "official_only": "Official Only",
+        "community_only": "Community Only",
+        "all_tiers": "All Tiers",
+        "all_features": "All Features",
+        "all_categories": "All Categories",
+        "name_az": "Name (A-Z)",
+        "recently_added": "Recently Added"
+      },
+      "loading": {
+        "weapons": "Loading weapons...",
+        "armor": "Loading armor...",
+        "items": "Loading items..."
+      },
+      "empty": {
+        "weapons": "No weapons found matching your criteria",
+        "armor": "No armor found matching your criteria",
+        "items": "No items found matching your criteria"
+      }
+    }
+  }
+}

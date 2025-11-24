@@ -1,0 +1,2506 @@
+{
+  "app": {
+    "title": "Duality codex",
+    "subtitle": "Gestor de Personajes"
+  },
+  "home": {
+    "welcome": {
+      "title": "Bienvenido a Duality Codex",
+      "description": "Crea, gestiona y lleva un seguimiento de tus personajes de Daggerheart RPG con esta intuitiva herramienta digital.",
+      "get_started": "Comenzar"
+    },
+    "features": {
+      "character_creation": {
+        "title": "Creación de Personajes",
+        "description": "Crea tu personaje con un asistente paso a paso que te guía a través de cada elección."
+      },
+      "character_management": {
+        "title": "Gestión de Personajes",
+        "description": "Lleva un seguimiento del progreso, inventario y habilidades de tu personaje con nuestras hojas digitales fáciles de usar."
+      },
+      "secure_private": {
+        "title": "Seguro y Privado",
+        "description": "Los datos de tu personaje se almacenan de forma segura y solo son accesibles para ti."
+      }
+    },
+    "cta": {
+      "title": "¿Listo para Comenzar tu Aventura?",
+      "description": "Únete a nuestra comunidad de aventureros y comienza a crear tus personajes únicos de Daggerheart hoy.",
+      "button": "Crea tu Personaje"
+    },
+    "dashboard": {
+      "welcome": "¡Bienvenido, {name}!",
+      "adventurer": "Aventurero",
+      "subtitle": "Gestiona tus personajes y embárcate en nuevas aventuras",
+      "loading": "Cargando tus personajes...",
+      "error_title": "Error al cargar los personajes",
+      "no_characters": "Aún No Hay Personajes",
+      "no_characters_description": "¡Crea tu primer personaje para comenzar tu aventura! Puedes tener hasta {max} personajes.",
+      "limit_reached": "Límite de Personajes Alcanzado",
+      "limit_description": "Has alcanzado el máximo de {max} personajes. Considera retirar un personaje existente para crear uno nuevo."
+    }
+  },
+  "templates": {
+    "empty_states": {
+      "no_items": "No hay {type} disponibles",
+      "no_content": "No se proporcionó {content}",
+      "add_first": "Añade tu primer {item}",
+      "empty_list": "Aún no hay {items}"
+    },
+    "confirmations": {
+      "delete": "¿Estás seguro de que quieres eliminar {item}? Esta acción no se puede deshacer.",
+      "last_use": "Este es el último uso de este objeto"
+    },
+    "form_states": {
+      "required": "Requerido",
+      "optional": "Opcional",
+      "loading": "Cargando...",
+      "saving": "Guardando...",
+      "saved": "Guardado"
+    }
+  },
+  "common": {
+    "all": "Todas",
+    "status": {
+      "loading": "Cargando..."
+    },
+    "unknown": "Desconocido",
+    "new": "Nuevo",
+    "in": "En",
+    "out": "Fuera",
+    "switch": "Cambiar",
+    "remove": "Quitar",
+    "add": "Añadir",
+    "to": "a",
+    "loadout": "Cargamento",
+    "vault": "Bóveda",
+    "name": "Nombre",
+    "thresholds": "Umbrales",
+    "score": "Puntuación",
+    "type": "Tipo",
+    "features": "Características",
+    "armor_modifiers": "Modificadores de Armadura",
+    "not_set": "No Establecido",
+    "hp": "PV",
+    "stress": "Estrés",
+    "evasion": "Evasión",
+    "armor": "Armadura",
+    "defense": "Defensa",
+    "navigation": {
+      "menu": "Menú",
+      "home": "Inicio",
+      "characters": "Personajes", 
+      "create_character": "Crear Personaje",
+      "weapons": "Armas",
+      "my_campaigns": "Mis Campañas",
+      "workshop": "Taller",
+      "notifications": "Notificaciones",
+      "my_shares": "Mis Compartidos",
+      "integrations": "Integraciones",
+      "account": "Cuenta"
+    },
+    "errors": {
+      "failed_to_load_character": "Error al cargar personaje",
+      "character_load_error_description": "Hubo un problema cargando este personaje. Por favor, verifica el ID del personaje e inténtalo de nuevo.",
+      "try_again": "Intentar de Nuevo",
+      "back_to_characters": "Volver a Personajes",
+      "failed_to_add_weapon": "Error al agregar arma al inventario. Por favor, inténtalo de nuevo.",
+      "failed_to_remove_weapon": "Error al remover arma del inventario. Por favor, inténtalo de nuevo.",
+      "failed_to_equip_weapon": "Error al equipar arma. Por favor, inténtalo de nuevo.",
+      "failed_to_unequip_weapon": "Error al desequipar arma. Por favor, inténtalo de nuevo.",
+      "two_handed_secondary_error": "Las armas secundarias de dos manos no se pueden equipar.",
+      "secondary_weapon_blocked": "No puedes equipar armas secundarias mientras empuñas un arma de dos manos (a menos que tengas Entrenamiento en Combate)."
+    },
+    "actions": {
+        "show_details": "Mostrar detalles",
+      "save": "Guardar",
+      "cancel": "Cancelar",
+      "delete": "Eliminar",
+      "deleting": "Eliminando",
+      "edit": "Editar",
+      "add": "Añadir",
+      "remove": "Quitar",
+      "accept": "Aceptar",
+      "use": "Usar",
+      "equip": "Equipar",
+      "unequip": "Desequipar",
+      "create": "Crear",
+      "manage": "Gestionar",
+      "select": "Seleccionar",
+      "confirm": "Confirmar",
+      "close": "Cerrar",
+      "reset": "Reiniciar",
+      "back": "Atrás",
+      "next": "Siguiente",
+      "previous": "Anterior",
+      "continue": "Continuar",
+      "finish": "Finalizar",
+      "sign_in": "Iniciar Sesión",
+      "sign_up": "Registrarse",
+      "sign_out": "Cerrar Sesión",
+      "try_again": "Intentar de Nuevo",
+      "create_character": "Crear Personaje",
+      "change": "Cambiar",
+      "click_to_add": "Haz clic para agregar",
+      "create_new_character": "Crear Nuevo Personaje"
+    },
+    "states": {
+      "loading": "Cargando...",
+      "saving": "Guardando...",
+      "saved": "Guardado",
+      "deleting": "Eliminando...",
+      "creating": "Creando...",
+      "updating": "Actualizando...",
+      "error": "Ocurrió un error inesperado",
+      "success": "Éxito",
+      "beta": "BETA"
+    },
+    "fields": {
+      "character_name": {
+        "label": "Nombre del Personaje",
+        "placeholder": "Introduce el nombre del personaje"
+      },
+      "description": {
+        "label": "Descripción",
+        "placeholder": "Introduce descripción..."
+      },
+      "name": {
+        "label": "Nombre",
+        "placeholder": "Introduce nombre..."
+      },
+      "pronouns": {
+        "label": "Pronombres",
+        "placeholder": "ej., ellos/ellas, ella/la, él/lo"
+      },
+      "physical_description": {
+        "label": "Descripción Física",
+        "placeholder": "Describe la apariencia, gestos y características notables de tu personaje..."
+      }
+    },
+    "equipment": {
+      "damage": "Daño",
+      "range": "Alcance",
+      "trait": "Rasgo",
+      "score": "Puntuación",
+      "two_handed": "A dos manos",
+      "one_handed": "A una mano",
+      "tier": "Nivel {tier}",
+      "primary": "Principal",
+      "secondary": "Secundaria",
+      "proficiency": "Competencia",
+      "minor_threshold": "Umbral Mayor",
+      "major_threshold": "Umbral Severo",
+      "level_bonus": "{level} (base + nivel)",
+      "mobility": "Movilidad",
+      "no_features": "Sin características"
+    },
+    "sections": {
+      "basic_info": "Información Básica",
+      "background": "Trasfondo",
+      "personality": "Personalidad y Rasgos",
+      "experiences": "Experiencias",
+      "connections": "Conexiones del Personaje",
+      "equipment": "Equipamiento",
+      "inventory": "Inventario",
+      "attributes": "Atributos",
+      "class_features": "Características de Clase"
+    },
+    "placeholders": {
+      "enter_text": "Introduce texto...",
+      "select_option": "Selecciona una opción..."
+    },
+    "search": {
+      "label": "Buscar",
+      "placeholder": "Introduce tu búsqueda..."
+    },
+    "wizard_header": {
+      "step_progress": "Paso {current} de {total}",
+      "completion": "{percentage}% Completado"
+    },
+    "beta": "BETA",
+    "betaContent": "Contenido Beta",
+    "betaContentWarning": "Este contenido está actualmente en pruebas beta y puede estar sujeto a cambios.",
+    "disableBetaContent": "Deshabilitar Contenido Beta",
+    "enableBetaContent": "Habilitar Contenido Beta",
+    "betaContentToggle": "Mostrar Contenido Beta",
+    "voidContentWarning": "Este contenido es de la expansión El Vacío y puede tener balance o mecánicas diferentes.",
+    "voidContentToggle": "Mostrar Contenido del Vacío",
+    "theVoid": "El Vacío"
+  },
+  "auth": {
+    "logged_in": "Conectado",
+    "logged_out": "Desconectado",
+    "email_label": "Correo electrónico",
+    "email_placeholder": "Introduce tu correo electrónico",
+    "password_label": "Contraseña",
+    "password_placeholder": "Introduce tu contraseña",
+    "create_password_placeholder": "Crea una contraseña",
+    "confirm_password_label": "Confirmar contraseña",
+    "confirm_password_placeholder": "Confirma tu contraseña",
+    "password_hint": "La contraseña debe tener al menos 6 caracteres",
+    "forgot_password": "¿Olvidaste tu contraseña?",
+    "no_account": "¿No tienes una cuenta?",
+    "have_account": "¿Ya tienes una cuenta?",
+    "signing_in": "Iniciando sesión...",
+    "creating_account": "Creando cuenta...",
+    "signup_success": "¡Cuenta creada exitosamente! Revisa tu correo electrónico para verificar tu cuenta.",
+    "sign_in": {
+      "title": "Iniciar Sesión",
+      "button": "Iniciar Sesión",
+      "link": "Iniciar Sesión"
+    },
+    "sign_up": {
+      "title": "Crear Cuenta",
+      "button": "Crear Cuenta",
+      "link": "Registrarse"
+    },
+    "forgot_password_modal": {
+      "title": "Restablecer Contraseña",
+      "description": "Introduce tu dirección de correo electrónico y te enviaremos un enlace para restablecer tu contraseña.",
+      "email_label": "Correo electrónico",
+      "email_placeholder": "Introduce tu correo electrónico",
+      "sending": "Enviando...",
+      "send_button": "Enviar enlace de restablecimiento",
+      "back_to_login": "Volver al inicio de sesión",
+      "success_message": "Se ha enviado el enlace de restablecimiento de contraseña a tu correo electrónico",
+      "unexpected_error": "Ocurrió un error inesperado",
+      "validation": {
+        "email_required": "El correo electrónico es requerido",
+        "email_invalid": "Por favor introduce un correo electrónico válido"
+      }
+    },
+    "password_reset": {
+      "title": "Establecer Nueva Contraseña",
+      "description": "Introduce tu nueva contraseña a continuación.",
+      "new_password_label": "Nueva Contraseña",
+      "new_password_placeholder": "Introduce tu nueva contraseña",
+      "confirm_password_label": "Confirmar Contraseña",
+      "confirm_password_placeholder": "Confirma tu nueva contraseña",
+      "updating": "Actualizando...",
+      "update_button": "Actualizar Contraseña",
+      "success_message": "La contraseña ha sido actualizada exitosamente",
+      "unexpected_error": "Ocurrió un error inesperado",
+      "validation": {
+        "password_required": "La contraseña es requerida",
+        "password_min_length": "La contraseña debe tener al menos 6 caracteres",
+        "confirm_required": "Por favor confirma tu contraseña",
+        "passwords_no_match": "Las contraseñas no coinciden"
+      }
+    }
+  },
+  "campaigns": {
+    "page": {
+      "meta_title": "Campañas",
+      "title": "Mis Campañas",
+      "subtitle": "Gestiona tus campañas de Daggerheart, crea nuevas aventuras y únete a otras."
+    },
+    "roles": {
+      "game_master": "Director de Juego",
+      "player": "Jugador"
+    },
+    "list": {
+      "loading": "Cargando campañas...",
+      "error_title": "Algo salió mal",
+      "no_campaigns_title": "No se encontraron campañas",
+      "no_campaigns_description": "Comienza creando tu primera campaña o únete a una existente.",
+      "create_first": "Crea tu Primera Campaña",
+      "owned_title": "Mis Campañas ({count})",
+      "create_button": "Crear Campaña",
+      "no_description": "No hay descripción disponible",
+      "joined_title": "Campañas en las que Participas ({count})",
+      "delete_campaign_confirm": "¿Estás seguro de que quieres eliminar '{name}'? Esta acción no se puede deshacer y eliminará todos los datos de la campaña, personajes y notas.",
+      "delete_confirm_text": "Eliminar Campaña",
+      "delete_cancel_text": "Cancelar",
+      "delete_loading_text": "Eliminando..."
+    },
+    "detail": {
+      "loading": "Cargando campaña...",
+      "not_found_title": "Campaña no encontrada",
+      "header_alt": "Encabezado de {name}",
+      "edit_title": "Editar Campaña",
+      "header_image_label": "Imagen de Encabezado",
+      "title_label": "Título",
+      "title_placeholder": "Título de la campaña",
+      "description_placeholder": "Describe tu campaña",
+      "invite_player": "Invitar Jugador",
+      "leave_campaign": "Abandonar Campaña",
+      "show_details": "Mostrar Detalles",
+      "hide_details": "Ocultar Detalles",
+      "created_at": "Creada {date}",
+      "updated_at": "Última actualización {date}",
+      "fear": "Miedo",
+      "playing_as": "Jugando como",
+      "select_character_placeholder": "Selecciona un personaje",
+      "delete_campaign": "Eliminar Campaña",
+      "delete_campaign_confirm": "¿Estás seguro de que quieres eliminar '{name}'? Esta acción no se puede deshacer y eliminará todos los datos de la campaña, personajes y notas.",
+      "notes_title": "Notas de Campaña",
+      "add_note": "Añadir Nota",
+      "view_character": "Ver",
+      "add_display_name": "Añadir un nombre para mostrar",
+      "delete_confirm_text": "Eliminar Campaña",
+      "delete_cancel_text": "Cancelar",
+      "delete_loading_text": "Eliminando...",
+      "leave_confirm": "¿Estás seguro de que quieres abandonar esta campaña? Esta acción no se puede deshacer.",
+      "session_expired": "Tu sesión ha expirado. Por favor, inicia sesión de nuevo e inténtalo de nuevo.",
+      "upload_image_failed": "Error al subir la imagen",
+      "authentication_required": "Autenticación requerida",
+      "equipment_removed_success": "Equipamiento eliminado de la campaña exitosamente",
+      "equipment_remove_failed": "Error al eliminar equipamiento de la campaña",
+      "equipment_added_success": "¡{type} añadido al personaje exitosamente!",
+      "equipment_add_failed": "Error al añadir equipamiento al personaje",
+      "shared_equipment": {
+        "title": "Equipamiento Compartido",
+        "loading": "Cargando equipamiento...",
+        "empty": "Aún no hay equipamiento compartido",
+        "empty_description": "Comparte equipamiento personalizado desde tu Taller",
+        "weapons": "Armas",
+        "armor": "Armaduras",
+        "items": "Objetos",
+        "remove_from_campaign": "Eliminar de la campaña",
+        "add": "Añadir",
+        "adding": "Añadiendo...",
+        "add_to_character": "Añadir {name} al personaje",
+        "remove_weapon": "Eliminar arma de la campaña",
+        "remove_armor": "Eliminar armadura de la campaña",
+        "remove_item": "Eliminar objeto de la campaña",
+        "auth_required": "Autenticación requerida",
+        "load_failed": "Error al cargar el equipamiento"
+      }
+    },
+    "invitations": {
+      "title": "Invitaciones de Campaña",
+      "pending_banner": "Tienes {count} invitación de campaña pendiente | Tienes {count} invitaciones de campaña pendientes",
+      "view_invitations": "Ver Invitaciones",
+      "hide_invitations": "Ocultar Invitaciones",
+      "invited_by": "Invitado por {name}",
+      "accept": "Aceptar",
+      "decline": "Rechazar",
+      "processing": "Procesando invitación...",
+      "invalid_title": "Invitación inválida",
+      "view_my_campaigns": "Ver Mis Campañas",
+      "go_home": "Ir al Inicio",
+      "accepted_title": "¡Bienvenido a la Campaña!",
+      "accepted_message": "Te has unido exitosamente a \"{name}\"",
+      "view_campaign": "Ver Campaña",
+      "campaign_invitation_title": "Invitación a la Campaña",
+      "invited_subtitle": "¡Has sido invitado a unirte a una campaña!",
+      "game_master_label": "Director de Juego:",
+      "expires_label": "Expira:",
+      "sign_in_required": "Debes iniciar sesión para aceptar esta invitación.",
+      "sign_in_to_accept": "Iniciar Sesión para Aceptar",
+      "join_question": "¿Te gustaría unirte a esta campaña?",
+      "accepting": "Aceptando...",
+      "declining": "Rechazando...",
+      "loading": "Cargando invitaciones...",
+      "subtitle": "Gestiona tus invitaciones de campaña y únete a nuevas aventuras.",
+      "pending_section_title": "Invitaciones Pendientes ({count})",
+      "accept_all": "Aceptar Todas",
+      "decline_all": "Rechazar Todas",
+      "personal_message_label": "Mensaje personal:",
+      "sent_section_title": "Invitaciones Enviadas ({count})",
+      "table": {
+        "campaign": "Campaña",
+        "invited_player": "Jugador Invitado",
+        "status": "Estado",
+        "sent": "Enviado",
+        "actions": "Acciones"
+      },
+      "empty_title": "Sin invitaciones",
+      "empty_description": "No tienes invitaciones pendientes o enviadas en este momento.",
+      "browse_campaigns": "Explorar Campañas",
+      "relative": {
+        "1_day_ago": "Hace 1 día",
+        "n_days_ago": "Hace {count} días"
+      },
+      "errors": {
+        "no_token": "No se proporcionó un token de invitación",
+        "expired": "Esta invitación ha expirado",
+        "already_handled": "Esta invitación ya ha sido {status}",
+        "invalid_token": "Token de invitación inválido",
+        "load_failed": "Error al cargar la invitación",
+        "no_auth": "Sin token de autenticación",
+        "accept_failed": "Error al aceptar la invitación",
+        "decline_failed": "Error al rechazar la invitación"
+      },
+      "confirm": {
+        "cancel_one": "¿Estás seguro de que quieres cancelar esta invitación?",
+        "accept_all": "¿Seguro que quieres aceptar las {count} invitaciones pendientes?",
+        "decline_all": "¿Seguro que quieres rechazar las {count} invitaciones pendientes?"
+      }
+    }
+  },
+  "character": {
+    "class": "Clase",
+    "subclass": "Subclase",
+    "level": "Nivel",
+    "heritage": "Herencia",
+    "created": "Creado",
+    "ancestry": "Ascendencia",
+    "ancestry_empty": "No hay ascendencia seleccionada",
+    "community": "Comunidad",
+    "community_empty": "No hay comunidad seleccionada",
+    "orderborne": {
+      "tenets": {
+        "title": "Principios",
+        "placeholder": "Principio {number}"
+      }
+    },
+    "compact": {
+      "toggle_to_compact": "Cambiar a Vista Compacta",
+      "toggle_to_regular": "Cambiar a Vista Regular"
+    },
+    "mixed": "Mixta",
+    "transformation": "Transformación",
+    "transformation_empty": "No hay transformación seleccionada",
+    "transformation_heritage_description": "Las transformaciones son cambios opcionales del personaje que añaden tanto beneficios como inconvenientes. Como las características de ascendencia y comunidad, no cuentan contra tu límite de cartas de dominio.",
+    "no_transformation": "Sin Transformación",
+    "no_transformation_description": "Continuar sin una transformación (recomendado para jugadores nuevos).",
+    "no_transformations_available": "No hay transformaciones disponibles",
+    "transformation_beta_hint": "Habilita contenido beta en la configuración de tu cuenta para acceder a cartas de transformación.",
+    "attributes": "Atributos",
+    "equipment": "Equipamiento",
+    "experiences": "Experiencias",
+    "domains": "Dominios",
+    "connections": "Conexiones",
+    "character_info": "Info del Personaje",
+    "review": "Revisar",
+    "image": {
+      "label": "Imagen del Personaje",
+      "preview_alt": "Vista previa de la imagen del personaje",
+      "upload_instruction": "Haz clic o arrastra para subir una imagen",
+      "file_requirements": "JPG, PNG, WebP hasta 5MB",
+      "uploading": "Cargando...",
+      "error": {
+        "invalid_type": "Por favor selecciona un archivo de imagen válido (JPG, PNG, WebP)",
+        "too_large": "El tamaño del archivo debe ser menor a {max}MB",
+        "load_failed": "Error al cargar la imagen",
+        "upload_failed": "Error al subir la imagen"
+      }
+    },
+    "background": {
+      "title": "Trasfondo",
+      "subtitle": "Desarrolla el trasfondo de tu personaje respondiendo las preguntas a continuación. Tu trasfondo no tiene un efecto mecánico explícito, pero afecta mucho el personaje que jugarás y la preparación que hará el GM.",
+      "questions_title": "Preguntas de Trasfondo",
+      "origin_label": "¿De dónde vino tu personaje?",
+      "origin_placeholder": "Describe la patria, comunidad o lugar de origen de tu personaje. ¿Cómo fue su vida temprana?",
+      "motivation_label": "¿Qué motiva a tu personaje?",
+      "motivation_placeholder": "¿Cuáles son sus objetivos, sueños o motivaciones? ¿Qué lo trajo a esta aventura?",
+      "relationships_label": "¿Quiénes son las personas importantes en la vida de tu personaje?",
+      "relationships_placeholder": "Familia, amigos, mentores, rivales o enemigos. ¿Cómo estas relaciones dan forma a tu personaje?",
+      "secrets_label": "¿Qué secretos o misterios rodean a tu personaje?",
+      "secrets_placeholder": "Pasado oculto, secretos familiares, asuntos pendientes o luchas personales.",
+      "personality_traits_title": "Personalidad y Rasgos",
+      "personality_label": "¿Cómo actúa y habla tu personaje?",
+      "personality_placeholder": "Rasgos de personalidad, gestos, patrones de habla o peculiaridades que lo hacen único.",
+      "beliefs_label": "¿En qué cree tu personaje?",
+      "beliefs_placeholder": "Valores, ideales, creencias religiosas o filosofías personales que guían sus acciones.",
+      "story_title": "Historia de Trasfondo",
+      "story_label": "Cuenta la historia de tu personaje",
+      "story_placeholder": "Une las respuestas anteriores en una historia de trasfondo cohesiva. Esto puede ser tan detallado o ambiguo como prefieras - ¡siempre puedes descubrir más a través del juego!",
+      "connections_title": "Conexiones y Notas",
+      "connections_label": "¿Cómo está conectado tu personaje al mundo? (Opcional)",
+      "connections_placeholder": "Organizaciones, lugares, eventos o situaciones en curso en las que tu personaje está involucrado.",
+      "notes_label": "Notas Adicionales",
+      "notes_placeholder": "Cualquier otro detalle importante, ideas para desarrollo futuro o notas para tu GM.",
+      "remember_title": "Recuerda",
+      "remember_content": "Tu trasfondo puede evolucionar durante el juego. No necesitas tener todo resuelto desde el principio - ¡déjate sorprender por lo que descubres durante la aventura!"
+    },
+    "attribute_traits": {
+      "agility": "Agilidad",
+      "strength": "Fuerza",
+      "finesse": "Finura",
+      "instinct": "Instinto",
+      "presence": "Presencia",
+      "knowledge": "Conocimiento"
+    },
+    "experiences_item": {
+      "name": "Experiencia",
+      "name_placeholder": "Introduce el nombre de la experiencia...",
+      "description": "Descripción",
+      "description_placeholder": "Introduce descripción...",
+      "description_optional": "Opcional"
+    },
+    "custom_counters": {
+      "add_title": "Añadir Contador Personalizado",
+      "edit_title": "Editar Contador Personalizado",
+      "name_label": "Nombre del Contador",
+      "count_direction_label": "Dirección de Conteo",
+      "count_direction_placeholder": "Selecciona la dirección de conteo",
+      "count_direction_description": "Elige si llenar los puntos de izquierda a derecha o de derecha a izquierda",
+      "count_direction_left": "Izquierda a Derecha",
+      "count_direction_right": "Derecha a Izquierda",
+      "name_placeholder": "ej., Inspiración, Puntos de Rabia, Puntos de Ki",
+      "max_value_label": "Valor Máximo",
+      "max_value_placeholder": "Introduce el número máximo de espacios",
+      "max_value_description": "Número total de espacios disponibles",
+      "current_value_label": "Valor Actual",
+      "current_value_placeholder": "Introduce los espacios usados actualmente",
+      "current_value_description": "Número de espacios actualmente usados"
+    },
+    "edit": {
+      "header": {
+        "title": "Editar Personaje",
+        "description": "Edita la información y detalles de tu personaje"
+      },
+      "saving": "Guardando cambios...",
+      "tabs": {
+        "basic": "Básico",
+        "background": "Detalle",
+        "experiences": "Experiencia",
+        "core": "Núcleo"
+      },
+      "attributes": {
+        "title": "Editar Atributos",
+        "instructions": "Asigna los siguientes modificadores a tus seis atributos en el orden que desees: +2, +1, +1, +0, +0, -1",
+        "info": {
+          "title": "Edición de Atributos",
+          "content": "Puedes reasignar los modificadores de tus atributos en cualquier momento durante la edición. Esto te permite ajustar las fortalezas y debilidades de tu personaje."
+        }
+      },
+      "subclass": {
+        "title": "Cambiar Subclase",
+        "confirm": {
+          "title": "Confirmar Cambio de Subclase",
+          "message": "Estás cambiando de {oldSubclass} a {newSubclass}.",
+          "warning": "Esto reemplazará tus características de subclase. ¿Estás seguro de que quieres continuar?"
+        }
+      },
+      "heritage": {
+        "title": "Editar Herencia",
+        "info": {
+          "title": "Edición de Herencia",
+          "content": "Puedes cambiar la ascendencia y comunidad de tu personaje. Esto actualizará tu información de herencia."
+        }
+      },
+      "features": {
+        "removed": "Características Eliminadas",
+        "added": "Características Añadidas"
+      },
+      "core": {
+        "info_title": "Guardado Individual",
+        "info_content": "Cada sección en la pestaña Núcleo del Personaje se guarda inmediatamente cuando haces clic en Editar y confirmas los cambios."
+      },
+      "sections": {
+        "background": {
+          "title": "Trasfondo"
+        },
+        "attributes": {
+          "title": "Atributos del Personaje",
+          "description": "Edita los modificadores de atributos de tu personaje. Los seis atributos deben asignarse con la distribución estándar: +2, +1, +1, +0, +0, -1."
+        },
+        "subclass": {
+          "title": "Subclase",
+          "description": "Cambia la especialización de subclase de tu personaje.",
+          "warning": {
+            "title": "Importante",
+            "content": "Cambiar tu subclase reemplazará las características de tu subclase actual con las características de la nueva subclase. Tus características de clase permanecerán sin cambios."
+          }
+        },
+        "heritage": {
+          "title": "Herencia",
+          "description": "Edita la ascendencia y comunidad de tu personaje."
+        },
+        "personality": {
+          "title": "Personalidad y Rasgos",
+          "fields": {
+            "traits": {
+              "label": "¿Cómo actúa y habla tu personaje?",
+              "placeholder": "Rasgos de personalidad, gestos, patrones de habla o peculiaridades que lo hacen único."
+            },
+            "beliefs": {
+              "label": "¿En qué cree tu personaje?",
+              "placeholder": "Valores, ideales, creencias religiosas o filosofías personales que guían sus acciones."
+            }
+          }
+        },
+        "story": {
+          "title": "Historia de Trasfondo",
+          "fields": {
+            "story": {
+              "label": "Cuenta la historia de tu personaje",
+              "placeholder": "Une las respuestas anteriores en una historia de trasfondo cohesiva. Esto puede ser tan detallado o ambiguo como prefieras - ¡siempre puedes descubrir más a través del juego!"
+            }
+          }
+        },
+        "experiences": {
+          "no_experiences": "Aún no hay experiencias."
+        },
+        "connections": {
+          "title": "Conexiones del Personaje",
+          "description": "Añade tus conexiones con otros personajes jugadores y PNJs importantes. Trabaja con tu grupo para establecer estas relaciones de forma colaborativa.",
+          "fields": {
+            "name": {
+              "label": "Nombre del Personaje Conectado",
+              "placeholder": "Introduce el nombre del personaje..."
+            },
+            "description": {
+              "label": "Descripción de la Conexión",
+              "placeholder": "Describe tu conexión con este personaje..."
+            }
+          }
+        },
+        "notes": {
+          "fields": {
+            "notes": {
+              "label": "Notas",
+              "placeholder": "Cualquier otro detalle importante, ideas para desarrollo futuro o notas para tu GM."
+            }
+          }
+        }
+      }
+    },
+    "creation": {
+      "basic_info": {
+        "title": "Información del Personaje y Trasfondo",
+        "section_title": "Detalles Básicos del Personaje",
+        "background": {
+          "title": "Creación de Trasfondo",
+          "subtitle": "Desarrolla el trasfondo de tu personaje respondiendo las preguntas a continuación. Tu trasfondo no tiene un efecto mecánico explícito, pero afecta mucho el personaje que jugarás y la preparación que hará el GM.",
+          "questions_title": "Preguntas de Trasfondo",
+          "origin_label": "¿De dónde vino tu personaje?",
+          "origin_placeholder": "Describe la patria, comunidad o lugar de origen de tu personaje. ¿Cómo fue su vida temprana?",
+          "motivation_label": "¿Qué motiva a tu personaje?",
+          "motivation_placeholder": "¿Cuáles son sus objetivos, sueños o motivaciones? ¿Qué lo trajo a esta aventura?",
+          "relationships_label": "¿Quiénes son las personas importantes en la vida de tu personaje?",
+          "relationships_placeholder": "Familia, amigos, mentores, rivales o enemigos. ¿Cómo estas relaciones dan forma a tu personaje?",
+          "secrets_label": "¿Qué secretos o misterios rodean a tu personaje?",
+          "secrets_placeholder": "Pasado oculto, secretos familiares, asuntos pendientes o luchas personales.",
+          "personality_traits_title": "Personalidad y Rasgos",
+          "personality_label": "¿Cómo actúa y habla tu personaje?",
+          "personality_placeholder": "Rasgos de personalidad, gestos, patrones de habla o peculiaridades que lo hacen único.",
+          "beliefs_label": "¿En qué cree tu personaje?",
+          "beliefs_placeholder": "Valores, ideales, creencias religiosas o filosofías personales que guían sus acciones.",
+          "story_title": "Historia de Trasfondo",
+          "story_label": "Cuenta la historia de tu personaje",
+          "story_placeholder": "Une las respuestas anteriores en una historia de trasfondo cohesiva. Esto puede ser tan detallado o ambiguo como prefieras - ¡siempre puedes descubrir más a través del juego!",
+          "connections_title": "Conexiones y Notas",
+          "connections_label": "¿Cómo está conectado tu personaje al mundo? (Opcional)",
+          "connections_placeholder": "Organizaciones, lugares, eventos o situaciones en curso en las que tu personaje está involucrado.",
+          "notes_label": "Notas Adicionales",
+          "notes_placeholder": "Cualquier otro detalle importante, ideas para desarrollo futuro o notas para tu GM.",
+          "remember_title": "Recuerda",
+          "remember_content": "Puedes ajustar las elecciones de pasos anteriores para reflejar mejor el trasfondo de tu personaje. Si prefieres mantener el pasado de tu personaje más ambiguo, está perfectamente bien - ¡puedes descubrir su historia a través del juego!"
+        }
+      }
+    },
+    "create_title": "Crear Personaje",
+    "buttons": {
+      "create": "Crear Personaje"
+    },
+    "class_selection": {
+      "title": "Elige tu Clase y Características",
+      "info": {
+        "title": "Selección de Clase",
+        "content": "Selecciona la clase que define las habilidades de tu personaje y su rol en el grupo. Cada clase ofrece especializaciones y características únicas para personalizar tu estilo de juego."
+      },
+      "features": {
+        "title": "Características de Clase",
+        "info": {
+          "title": "Características de Clase",
+          "content": "Cada clase comienza con características únicas. Si tu característica de clase requiere una selección, elige ahora."
+        },
+        "subclass_info": {
+          "title": "Características de Subclase",
+          "content": "Tu especialización {subclass} otorga estas habilidades únicas.{spellcast}"
+        }
+      }
+    },
+    "heritage_step": {
+      "title": "Elige tu Herencia",
+      "description": "Tu herencia consiste en tu ascendencia (tus orígenes físicos y mágicos) y tu comunidad (la cultura y tradiciones que te formaron).",
+      "ancestry": {
+        "title": "Selecciona tu Ascendencia",
+        "available": "{count} disponibles",
+        "info": {
+          "title": "Acerca de la Ascendencia",
+          "description": "Tu ascendencia determina tus rasgos físicos, habilidades mágicas innatas y talentos naturales. Elige la que mejor se adapte al concepto de tu personaje."
+        }
+      },
+      "mixed": {
+        "title": "Crear Ascendencia Mixta",
+        "reset": "Reiniciar",
+        "rules": {
+          "title": "Reglas de Ascendencia Mixta",
+          "description": "Toma la {first} de una ascendencia y la {second} de otra ascendencia para crear tu herencia mixta única.",
+          "first_feature": "primera característica",
+          "second_feature": "segunda característica"
+        },
+        "first": {
+          "title": "Primera Ascendencia (para la primera característica)"
+        },
+        "second": {
+          "title": "Segunda Ascendencia (para la segunda característica)",
+          "already_selected": "(Ya seleccionada)"
+        },
+        "preview": {
+          "title": "Tu Ascendencia Mixta",
+          "type": "Ascendencia Mixta",
+          "from": "De {ancestry}",
+          "confirm": "Confirmar Ascendencia Mixta"
+        }
+      },
+      "community": {
+        "title": "Selecciona tu Comunidad",
+        "available": "{count} disponibles",
+        "locked": {
+          "title": "Selecciona Ascendencia Primero",
+          "description": "Primero debes elegir una ascendencia antes de seleccionar una comunidad.",
+          "button": "Ir a Ascendencia"
+        },
+        "info": {
+          "title": "Acerca de la Comunidad",
+          "description": "Tu comunidad representa la cultura y tradiciones que te formaron durante tu crecimiento. Esto influye en tus conexiones sociales, habilidades y visión del mundo."
+        }
+      },
+      "drakona": {
+        "elemental_breath": {
+          "choice_required": {
+            "title": "Elección de Aliento Elemental Requerida",
+            "description": "Debes elegir un elemento para el arma de aliento de tu Drakona antes de proceder a la selección de Comunidad.",
+            "button": "Elegir Elemento"
+          },
+          "selected": {
+            "title": "Aliento Elemental Seleccionado",
+            "description": "El elemento de tu arma de aliento ha sido elegido.",
+            "button": "Cambiar Elemento"
+          }
+        }
+      },
+      "mixed_ancestry": {
+        "label": "MIX",
+        "description": "Una herencia mixta que combina rasgos de {first} y {second}."
+      }
+    },
+    "review_step": {
+      "title": "Revisar tu Personaje",
+      "sections": {
+        "basic_info": {
+          "title": "Información Básica",
+          "fields": {
+            "name": "Nombre",
+            "pronouns": "Pronombres",
+            "heritage": "Herencia",
+            "class": "Clase",
+            "level": "Nivel"
+          }
+        },
+        "mixed_ancestry": {
+          "title": "Características de Ascendencia Mixta",
+          "from": "De {ancestry}"
+        },
+        "transformation": {
+          "title": "Transformación",
+          "beta": "BETA"
+        },
+        "class_features": {
+          "title": "Características de Clase",
+          "selected": "Seleccionado: {choice}",
+          "level_progression": {
+            "title": "Progresión de Nivel",
+            "level": "Nivel {level}:"
+          }
+        },
+        "attributes": {
+          "title": "Atributos"
+        },
+        "equipment": {
+          "title": "Equipamiento Inicial",
+          "armor": {
+            "title": "Armadura",
+            "score": "Puntuación: {value}"
+          },
+          "primary_weapon": {
+            "title": "Arma Principal",
+            "stats": {
+              "damage": "Daño",
+              "trait": "Rasgo",
+              "range": "Alcance"
+            }
+          },
+          "secondary_weapon": {
+            "title": "Arma Secundaria",
+            "stats": {
+              "damage": "Daño",
+              "trait": "Rasgo", 
+              "range": "Alcance"
+            }
+          },
+          "configuration": {
+            "title": "Configuración",
+            "two_handed": "Arma principal a dos manos",
+            "one_handed": "Arma principal a una mano + armas secundarias"
+          }
+        },
+        "inventory": {
+          "title": "Inventario Inicial",
+          "basic_items": {
+            "title": "Objetos Básicos",
+            "content": "Antorcha, 50 pies de cuerda, suministros básicos, puñado de oro"
+          },
+          "potion": "Poción",
+          "class_item": "Objeto de Clase",
+          "spell_focus": "Foco de Hechizo",
+          "additional": "Objetos Adicionales"
+        },
+        "experiences": {
+          "title": "Experiencias",
+          "bonus": "Bonificación +2",
+          "usage": {
+            "title": "Usando Experiencias",
+            "content": "Gasta 1 Esperanza para añadir +2 a una tirada de acción relevante"
+          }
+        },
+        "domain_cards": {
+          "title": "Cartas de Dominio",
+          "level": "Nivel {level}",
+          "feature": "Característica",
+          "empty": "No se seleccionaron cartas de dominio"
+        },
+        "connections": {
+          "title": "Conexiones del Personaje"
+        },
+        "background": {
+          "title": "Trasfondo del Personaje",
+          "fields": {
+            "origin": "Origen",
+            "motivation": "Motivación",
+            "relationships": "Relaciones Importantes",
+            "secrets": "Secretos y Misterios",
+            "personality": "Personalidad",
+            "beliefs": "Creencias",
+            "story": "Historia de Trasfondo",
+            "connections": "Conexiones del Mundo",
+            "notes": "Notas Adicionales"
+          }
+        }
+      }
+    },
+    "experiences_step": {
+      "title": "Crea tus Experiencias",
+      "info": {
+        "title": "¿Qué son las Experiencias?",
+        "description": "Las experiencias son palabras o frases que resumen habilidades, rasgos o aptitudes que posee tu personaje. Obtienes {count} en la creación del personaje, cada una proporcionando un {bonus} cuando sea relevante.",
+        "count_text": "dos Experiencias",
+        "bonus_text": "modificador +2"
+      },
+      "first_experience": {
+        "title": "Primera Experiencia"
+      },
+      "second_experience": {
+        "title": "Segunda Experiencia"
+      },
+      "clank_bonus": {
+        "error": "Como Clank, debes seleccionar qué experiencia se alinea con tu propósito"
+      },
+      "guidelines": {
+        "title": "Pautas para Experiencias",
+        "good": {
+          "title": "Buenos Ejemplos",
+          "example_blacksmith": "Entrenado como herrero",
+          "example_streets": "Creció en las calles",
+          "example_noble": "Etiqueta de la corte noble",
+          "example_wilderness": "Supervivencia en la naturaleza",
+          "example_scholar": "Erudito académico",
+          "example_soldier": "Ex soldado"
+        },
+        "bad": {
+          "title": "Evita Estos",
+          "example_broad": "Demasiado amplio: \"Suertudo\"",
+          "example_powerful": "Demasiado poderoso: \"Vuelo supersónico\"",
+          "example_vague": "Demasiado vago: \"Bueno en cosas\"",
+          "example_combat": "Enfocado en combate: \"Maestro de la espada\"",
+          "example_magic": "Habilidades mágicas: \"Leer mentes\""
+        }
+      },
+      "inspiration": {
+        "title": "¿Necesitas Inspiración?",
+        "professional": {
+          "title": "Profesional",
+          "example_merchant": "Comerciante mercader",
+          "example_acolyte": "Acólito del templo",
+          "example_guard": "Guardia de la ciudad",
+          "example_tavern": "Tabernero",
+          "example_navigator": "Navegante de barco",
+          "example_musician": "Músico de la corte"
+        },
+        "social": {
+          "title": "Social",
+          "example_noble": "Crianza noble",
+          "example_orphan": "Huérfano callejero",
+          "example_tribal": "Miembro tribal",
+          "example_apprentice": "Aprendiz del gremio",
+          "example_performer": "Artista itinerante",
+          "example_elder": "Anciano del pueblo"
+        },
+        "skills": {
+          "title": "Habilidades y Rasgos",
+          "example_reflexes": "Reflejos rápidos",
+          "example_observer": "Observador agudo",
+          "example_leader": "Líder natural",
+          "example_teacher": "Maestro paciente",
+          "example_talker": "Buen orador",
+          "example_detail": "Orientado al detalle"
+        }
+      },
+      "usage": {
+        "title": "Usando Experiencias",
+        "content": "Durante el juego, puedes gastar 1 Esperanza para añadir +2 a cualquier tirada de acción donde una de tus Experiencias sea relevante. ¡Trabaja con tu GM para determinar cuándo aplica una Experiencia!"
+      }
+    },
+    "heritage_confirmation": {
+      "title": "Confirma Tu Herencia",
+      "info": {
+        "title": "Revisión de Herencia",
+        "content": "Revisa tu ascendencia, comunidad y transformaciones antes de continuar. Puedes volver atrás para hacer cambios si es necesario."
+      },
+      "elemental_breath": "Aliento Elemental",
+      "summary": {
+        "title": "Selección de Herencia Completa",
+        "content": "¡Tus selecciones de herencia se ven bien! Puedes continuar al siguiente paso o volver atrás para hacer cambios."
+      }
+    },
+      "domain_cards_step": {
+      "title": "Cartas de Dominio",
+      "acquisition": {
+        "title": "Adquisición de Cartas de Dominio",
+        "content": "Al subir de nivel, obtienes automáticamente 1 nueva carta de dominio de los dominios de tu clase a tu nuevo nivel o inferior. Si seleccionaste el avance 'Carta de Dominio Adicional', puedes elegir 1 carta adicional (2 en total). También puedes intercambiar cartas existentes."
+      },
+      "advancing_to_level": "Subiendo al Nivel {level}",
+      "header": {
+        "status_and_available": "Estado actual de cartas de dominio y cartas disponibles de los dominios de tu clase: {domains}"
+      },
+      "multiclass_info": "🌟 ¡Multiclase detectada! Puedes elegir de los dominios de {primary} y {secondary}.",
+      "advancement_bonus_info": "🎉 Seleccionaste el avance 'Carta de Dominio Adicional' - ¡puedes elegir {count} cartas!",
+      "filter_by_domain": "Filtrar por dominio:",
+      "summary": {
+        "title": "Resumen de Subida de Nivel",
+        "selected": "Seleccionado {count}",
+        "to_loadout": "al cargamento",
+        "exchanging": "Intercambiando {count} carta | Intercambiando {count} cartas"
+      },
+      "card_placement": "Ubicación de la Carta",
+      "available_for_exchange": "{count} disponible para intercambio",
+      "choose_title": "Elegir Cartas de Dominio",
+      "new_cards": "Nuevas Cartas",
+      "card_exchanges": "Intercambio de Cartas",
+      "select_more_short": "Selecciona {remaining} más para continuar",
+      "ready_short": "Listo para subir de nivel",
+      "exchange_incomplete_short": "Completa los intercambios para continuar",
+      "info": {
+        "title": "Selección de Cartas de Dominio",
+        "description": "Elige {count} cartas de los dominios de tu clase. Puedes tomar una carta de cada dominio o {multiple_text}, lo que prefieras.",
+        "school_of_knowledge": "📚 Bonificación de Escuela de Conocimiento: ¡Tu característica \"Preparado\" te otorga una carta de dominio adicional!"
+      },
+      "progress": {
+        "title": "Cartas Seleccionadas"
+      },
+      "domains": {
+        "title": "Los Dominios de tu Clase"
+      },
+      "cards": {
+        "title": "Cartas de Dominio Disponibles"
+      },
+      "usage": {
+        "title": "Usando Cartas de Dominio",
+        "content": "Las cartas de dominio representan habilidades y técnicas especiales que tu personaje conoce. ¡Trabaja con tu GM para determinar cuándo y cómo usar estas habilidades durante el juego. Ganarás más cartas de dominio al subir de nivel!"
+      },
+      "completion": {
+        "complete": "Completo",
+        "cards_selected": "{count} carta seleccionada | {count} cartas seleccionadas"
+      },
+      "exchange": {
+        "title": "Intercambio de Cartas",
+        "select_source_first": "Selecciona primero una carta de origen",
+        "move_to_vault": "Mover a Bóveda",
+        "move_to_vault_description": "Elige una carta para reemplazar en tu cargamento si quieres, esta carta se mueve a tu bóveda",
+        "replace_card": "Reemplazar Carta",
+        "with_this_card": "Con esta carta",
+        "replace_card_description": "Elige cualquier carta que tengas y reemplázala con una carta de tus dominios (mismo nivel o menor). La nueva carta va a la misma ubicación.",
+        "not_available_title": "Intercambio No Disponible",
+        "not_available_description": "El intercambio de cartas estará disponible una vez que tengas cartas de dominio. Completa la creación del personaje primero para obtener tus cartas de dominio iniciales.",
+        "no_cards_to_exchange_title": "No Hay Cartas para Intercambiar",
+        "no_cards_to_exchange_description": "Aún no tienes cartas de dominio para intercambiar."
+      }
+    },
+    "equipment_step": {
+      "title": "Elige tu Equipamiento Inicial",
+      "rules": {
+        "title": "Reglas de Equipamiento Inicial",
+        "description": "Selecciona de las tablas de equipamiento de Nivel 1. Elige un arma principal a dos manos O un arma principal a una mano + un arma secundaria a una mano. Tu Competencia es 1 en el Nivel 1."
+      },
+      "content_filter": {
+        "label": "Tipo de Contenido"
+      },
+      "weapon": {
+        "title": "Selección de Armas",
+        "complete": "Completo",
+        "configuration": {
+          "title": "Elige tu Configuración de Armas:",
+          "two_handed": "Arma principal a dos manos",
+          "one_handed": "Arma principal a una mano + arma secundaria a una mano"
+        },
+        "summary": {
+          "title": "Armas Seleccionadas",
+          "configuration": "Configuración",
+          "configuration_two_handed": "A dos manos",
+          "configuration_one_handed": "A una mano + Secundaria"
+        },
+        "primary": {
+          "title": "Arma Principal",
+          "two_handed": "A dos manos",
+          "one_handed": "A una mano"
+        },
+        "secondary": {
+          "title": "Arma Secundaria (A una mano)"
+        }
+      },
+      "armor": {
+        "title": "Selección de Armadura",
+        "complete": "Completo",
+        "summary": {
+          "title": "Armadura Seleccionada",
+          "armor": "Armadura",
+          "no_armor": "Sin Armadura"
+        },
+        "selection": {
+          "title": "Elige tu Armadura de Nivel 1",
+          "no_armor": {
+            "title": "Sin Armadura",
+            "armor_score": "0 (especial)",
+            "threshold_note": "{level} (base + nivel)",
+            "description": "Ideal para usuarios de cartas de dominio Huesos Desnudos o construcciones únicas"
+          },
+          "no_armor_available": "No hay armadura disponible para la creación de personajes."
+        }
+      },
+      "suggested": {
+        "primary_title": "ARMA PRINCIPAL SUGERIDA",
+        "secondary_title": "ARMA SECUNDARIA SUGERIDA",
+        "armor_title": "ARMADURA SUGERIDA",
+        "apply": "Usar equipamiento sugerido"
+      },
+      "inventory": {
+        "title": "Inventario Inicial",
+        "complete": "Completo",
+        "summary": {
+          "title": "Inventario Seleccionado",
+          "potion": "Poción Inicial",
+          "class_item": "Objeto de Clase",
+          "spell_focus": "Foco de Hechizo",
+          "additional": "Objetos Adicionales"
+        },
+        "basic_items": {
+          "title": "Objetos Básicos Iniciales (Incluidos)"
+        },
+        "potion": {
+          "title": "Elige tu Poción Inicial"
+        },
+        "class_item": {
+          "title": "Elige tu Objeto Específico de Clase"
+        },
+        "spell_focus": {
+          "title": "Elige tu Foco de Hechizo"
+        },
+        "additional": {
+          "title": "Objetos Adicionales (Opcional)",
+          "placeholder": "Lista cualquier otro objeto aprobado por el GM con el que te gustaría comenzar...",
+          "note": "Trabaja con tu GM para añadir cualquier otro objeto inicial que se ajuste al concepto de tu personaje."
+        }
+      }
+    },
+    "delete": {
+      "title": "Eliminar Personaje",
+      "confirm_title": "¿Estás seguro?",
+      "confirm_message": "¿Estás seguro de que quieres eliminar a {name}? Esta acción no se puede deshacer.",
+      "this_character": "este personaje",
+      "button": "Eliminar Personaje",
+      "deleting": "Eliminando..."
+    },
+    "sheet_tab": {
+      "sections": {
+        "health": {
+          "title": "Puntos de Vida y Estrés",
+          "hp": "PV",
+          "stress": "Estrés"
+        },
+        "hope": {
+          "title": "Esperanza",
+          "feature_title": "Característica de Esperanza"
+        },
+        "experience": {
+          "title": "Experiencia",
+          "empty": {
+            "title": "Sin Experiencias",
+            "description": "Añade experiencias durante la creación del personaje"
+          },
+          "usage": "Uso: Gasta 1 Esperanza para añadir el bono de experiencia a una tirada de acción relevante",
+          "noExperienceSelected": "Aún no se ha seleccionado experiencia",
+          "experienceSelected": "Experiencia seleccionada:",
+          "chooseExperience": "Elegir Experiencia"
+        },
+        "class_features": {
+          "title": "Características de Clase",
+          "unknown": "CARACTERÍSTICA DESCONOCIDA",
+          "no_description": "No hay descripción disponible",
+          "level": "Nivel {n}",
+          "empty": "No hay características de clase disponibles",
+          "debug": "Debug: Clase - {class}"
+        },
+        "subclass_features": {
+          "title": "Características de {subclass}",
+          "unknown": "CARACTERÍSTICA DE SUBCLASE DESCONOCIDA",
+          "no_description": "No hay descripción disponible"
+        },
+        "combo_die": {
+          "title": "Dado de Combo",
+          "name": "DADO DE COMBO",
+          "description": "Tu Dado de Combo se usa para Golpes de Combo. Marca un Estrés para comenzar un golpe de combo y tira tu Dado de Combo, continuando hasta obtener un resultado menor.",
+          "progression": "Progresión"
+        },
+        "weapons": {
+          "title": "Armas Activas",
+          "title_short": "Armas",
+          "proficiency": "Competencia",
+          "primary": "Principal",
+          "secondary": "Secundaria",
+          "set_active": "Establecer activa en la sección de equipo"
+        },
+        "armor": {
+          "title": "Armadura Activa",
+          "title_short": "Armadura"
+        },
+        "beastform": {
+          "title": "FORMA BESTIAL",
+          "attack": "Ataque",
+          "attack_trait": "Rasgo de Ataque:",
+          "evasion_bonus": "Bono de Evasión:",
+          "advantages": "Ventajas:",
+          "trait_bonuses": "Bonos de Rasgo:",
+          "melee_range": "Cuerpo a Cuerpo",
+          "attack_rules": "Reglas de Ataque de Forma Bestial",
+          "attack_description": "Usa el rango, rasgo y dados de daño de la criatura, pero usa tu Competencia.",
+          "weapons_disabled": "Las armas normales están deshabilitadas mientras estás en forma bestial",
+          "selector": {
+            "choose_form": "Elige una forma...",
+            "tier": "Nivel {n}",
+            "fragile": "(Frágil)",
+            "attacks": "ataques"
+          },
+          "toggle": {
+            "drop_form": "Abandonar Forma",
+            "select_form_first": "Selecciona una Forma Primero",
+            "need_stress": "Necesitas 1 Estrés",
+            "transform_stress": "Transformar (1 Estrés)"
+          }
+        }
+      }
+    },
+    "details_tab": {
+      "sections": {
+        "basic_info": {
+          "title": "Información Básica",
+          "name": "NOMBRE",
+          "pronouns": "PRONOMBRES",
+          "heritage": "HERENCIA",
+          "level": "NIVEL",
+          "class_subclass": "CLASE Y SUBCLASE"
+        },
+        "description": {
+          "title": "Descripción Física",
+          "label": "DESCRIPCIÓN",
+          "empty": "No se proporcionó descripción física"
+        },
+        "background": {
+          "title": "Trasfondo",
+          "origin": {
+            "label": "¿DE DÓNDE VINO TU PERSONAJE?",
+            "empty": "No se proporcionó historia de origen"
+          },
+          "motivation": {
+            "label": "¿QUÉ MOTIVA A TU PERSONAJE?",
+            "empty": "No se proporcionó motivación"
+          },
+          "relationships": {
+            "label": "PERSONAS IMPORTANTES EN LA VIDA DE TU PERSONAJE",
+            "empty": "No se describieron relaciones importantes"
+          },
+          "secrets": {
+            "label": "SECRETOS O MISTERIOS",
+            "empty": "No se describieron secretos o misterios"
+          }
+        },
+        "story": {
+          "empty": "No se proporcionó historia de trasfondo"
+        },
+        "personality": {
+          "empty": "No se describieron rasgos de personalidad"
+        },
+        "beliefs": {
+          "empty": "No se describieron creencias"
+        },
+        "connections": {
+          "default_title": "Conexión",
+          "unnamed": "Conexión Sin Nombre",
+          "no_description": "No se proporcionó descripción",
+          "empty_title": "Sin Conexiones",
+          "empty_description": "Las conexiones aparecerán aquí cuando tu personaje desarrolle relaciones durante el juego"
+        },
+        "notes": {
+          "title": "Notas",
+          "add_button": "+ Añadir Nota"
+        }
+      }
+    },
+    "attributes_step": {
+      "title": "Asignar Modificadores de Atributos",
+      "instructions": "Asigna los siguientes modificadores a tus seis atributos en cualquier orden que desees: +2, +1, +1, +0, +0, -1",
+      "suggested_traits": "Rasgos Sugeridos para",
+      "available_modifiers": "Modificadores Disponibles:",
+      "no_modifiers_available": "No hay modificadores disponibles",
+      "suggested_value": "Valor Sugerido:"
+    },
+    "connections_step": {
+      "title": "Crear tus Conexiones",
+      "intro": {
+        "title": "Construyendo Relaciones",
+        "content": "Las conexiones son las relaciones entre personajes jugadores. Registra tus conexiones con otros miembros del grupo a continuación."
+      },
+      "section": {
+        "title": "Las Conexiones de tu Personaje",
+        "description": "Añade tus conexiones con otros personajes jugadores. Trabaja con tu grupo para establecer estas relaciones de forma colaborativa."
+      },
+      "quick_ideas": {
+        "title": "Ideas Rápidas de Conexión",
+        "family": {
+          "title": "Familia/Amigos",
+          "description": "Hermanos, amigos de la infancia, o familia elegida"
+        },
+        "professional": {
+          "title": "Profesional",
+          "description": "Ex colegas, miembros del gremio, o rivales"
+        },
+        "shared": {
+          "title": "Experiencia Compartida",
+          "description": "Supervivientes del mismo evento o misión"
+        }
+      },
+      "process": {
+        "title": "Proceso de Creación de Conexiones (Clic para expandir)",
+        "steps": {
+          "introductions": {
+            "title": "Presentaciones de Personajes",
+            "description": "Ve alrededor de la mesa y haz que cada jugador describa su personaje: nombre, pronombres, descripción, experiencias y respuestas de trasfondo."
+          },
+          "discuss": {
+            "title": "Discutir Conexiones Potenciales",
+            "description": "Usa las preguntas de conexión a continuación como inspiración para explorar relaciones entre personajes."
+          },
+          "suggest": {
+            "title": "Sugerir y Aceptar Conexiones",
+            "description": "Sugiere al menos una conexión entre tu personaje y cada otro PJ. Acepta o rechaza sugerencias como desees."
+          }
+        }
+      },
+      "questions": {
+        "title": "Preguntas de Conexión para Inspiración (Clic para expandir)",
+        "shared_history": {
+          "title": "Historia Compartida",
+          "question_grow_up": "¿Crecieron juntos?",
+          "question_work": "¿Han trabajado juntos antes?",
+          "question_event": "¿Se conocieron durante un evento significativo?",
+          "question_mentor": "¿Comparten un mentor o maestro?"
+        },
+        "family": {
+          "title": "Familia y Sangre",
+          "question_related": "¿Están relacionados por sangre o matrimonio?",
+          "question_save": "¿Uno de ustedes salvó a la familia del otro?",
+          "question_history": "¿Sus familias tienen una historia juntas?",
+          "question_adopted": "¿Son hermanos adoptivos o familia elegida?"
+        },
+        "professional": {
+          "title": "Vínculos Profesionales",
+          "question_guild": "¿Estaban en el mismo gremio u organización?",
+          "question_military": "¿Sirvieron juntos en el ejército o la guardia?",
+          "question_business": "¿Son socios comerciales o rivales?",
+          "question_patron": "¿Comparten el mismo patrón o empleador?"
+        },
+        "debts": {
+          "title": "Deudas y Favores",
+          "question_debt": "¿Uno de ustedes le debe algo al otro?",
+          "question_lives": "¿Se salvaron la vida mutuamente?",
+          "question_oath": "¿Están unidos por un juramento o promesa?",
+          "question_secret": "¿Comparten un secreto que los une?"
+        },
+        "conflict": {
+          "title": "Conflicto y Rivalidad",
+          "question_enemies": "¿Fueron alguna vez enemigos o rivales?",
+          "question_compete": "¿Compitieron por el mismo objetivo?",
+          "question_philosophy": "¿Tienen diferencias filosóficas?",
+          "question_overcome": "¿Están trabajando para superar conflictos pasados?"
+        },
+        "goals": {
+          "title": "Objetivos Compartidos",
+          "question_seek": "¿Buscan lo mismo?",
+          "question_enemy": "¿Están unidos por un enemigo común?",
+          "question_vision": "¿Comparten una visión del futuro?",
+          "question_search": "¿Ambos están buscando a alguien o algo?"
+        }
+      },
+      "reminders": {
+        "title": "Recordatorios Importantes",
+        "item_reject": "Los jugadores pueden rechazar conexiones sugeridas por cualquier razón",
+        "item_not_all": "Está bien si no hay una conexión entre cada par de PJs",
+        "item_discover": "Siempre puedes descubrir y desarrollar relaciones durante el juego",
+        "item_focus": "Concéntrate en conexiones que te emocionen y mejoren la historia"
+      },
+      "fields": {
+        "name": {
+          "label": "Nombre del Personaje Conectado",
+          "placeholder": "Introduce el nombre del personaje..."
+        },
+        "description": {
+          "label": "Descripción de la Conexión",
+          "placeholder": "Describe tu conexión con este personaje..."
+        }
+      }
+    },
+
+    "armor": {
+      "delete_confirmation": {
+        "title": "Quitar Armadura",
+        "message": "¿Estás seguro de que quieres quitar {armorName}? Esta acción no se puede deshacer."
+      }
+    },
+    "armor_modal": {
+      "title": "Seleccionar Armadura",
+      "filters": {
+        "tier": {
+          "label": "Nivel",
+          "placeholder": "Filtrar por nivel",
+          "all": "Todos los Niveles",
+          "tier_n": "Nivel {n}"
+        },
+        "score": {
+          "label": "Puntuación Base",
+          "placeholder": "Filtrar por puntuación",
+          "all": "Todas las Puntuaciones",
+          "light": "0-2 (Ligera)",
+          "medium": "3-4 (Media)",
+          "heavy": "5+ (Pesada)"
+        },
+        "search": {
+          "label": "Buscar",
+          "placeholder": "Buscar armadura..."
+        }
+      },
+      "no_results": "No se encontró armadura que coincida con tus criterios",
+      "armor_card": {
+        "score_label": "Puntuación: {value}",
+        "tier_label": "N{value}",
+        "base_score": "Puntuación Base",
+        "thresholds": "Umbrales"
+      }
+    },
+    "damage_thresholds": {
+      "minor": {
+        "title": "Daño Menor",
+        "description": "Marcar 1 PV"
+      },
+      "major": {
+        "title": "Daño Mayor",
+        "description": "Marcar 2 PV"
+      }
+    },
+    "sheet": {
+      "tabs": {
+        "character_sheet": "Hoja de Personaje",
+        "details": "Detalles",
+        "inventory": "Inventario",
+        "domain_cards": "Cartas de Dominio"
+      },
+      "resources": {
+        "hope": "Esperanza",
+        "defense": "Defensa",
+        "armor_score": "Puntuación de Armadura",
+        "hit_points": "Puntos de Vida",
+        "stress": "Estrés",
+        "experience": "Experiencia",
+        "gold": "Oro"
+      },
+      "damage_thresholds": {
+        "minor": "Menor",
+        "major": "Mayor",
+        "severe": "Severo"
+      }
+    },
+    "conditions": {
+      "title": "Condiciones",
+      "manage": "Gestionar Estado",
+      "manage_title": "Gestionar Condiciones del Personaje",
+      "current": "Condiciones Activas",
+      "available": "Condiciones Disponibles",
+      "apply": "Aplicar",
+      "remove": "Remover",
+      "active": "Activo",
+      "types": {
+        "hidden": {
+          "name": "Oculto",
+          "description": "Fuera de la vista de los enemigos. Las tiradas contra criaturas Ocultas tienen desventaja."
+        },
+        "restrained": {
+          "name": "Inmovilizado",
+          "description": "No puede moverse, pero aún puede realizar acciones desde su posición actual."
+        },
+        "vulnerable": {
+          "name": "Vulnerable",
+          "description": "Todas las tiradas dirigidas a esta criatura tienen ventaja."
+        }
+      }
+    },
+    "settings": {
+      "title": "Configuración del Personaje"
+    },
+    "cards": {
+      "name_label": "Nombre del Personaje",
+      "name_placeholder": "Introduce el nombre de tu personaje",
+      "pronouns_label": "Pronombres",
+      "pronouns_placeholder": "ej., ellos/ellas, ella, él",
+      "description_label": "Descripción Física",
+      "description_placeholder": "Describe la apariencia, gestos y características notables de tu personaje..."
+    },
+    "actions": {
+      "edit": "Editar",
+      "level_up": "Subir de Nivel",
+      "rollback_level": "Revertir Nivel",
+      "rolling_back": "Revirtiendo..."
+    },
+    "rollback": {
+      "confirm_title": "¿Revertir Subida de Nivel?",
+      "confirm_message": "¿Estás seguro de que quieres revertir tu última subida de nivel? Esto deshará todas las elecciones realizadas durante esa subida de nivel y no se puede revertir fácilmente.",
+      "confirm_button": "Revertir"
+    },
+    "domain_cards": {
+      "title": "Cartas de Dominio",
+      "loadout": "Equipamiento",
+      "loadout_count": "{current} de {max} espacios",
+      "vault": "Bóveda",
+      "no_loadout_cards": "No hay cartas en el equipamiento",
+      "no_vault_cards": "No hay cartas en la bóveda",
+      "no_cards": "No hay cartas de dominio disponibles",
+      "no_cards_available": "No hay cartas de dominio disponibles para este filtro",
+      "info_title": "Gestionar Cartas de Dominio",
+      "info_content": "Haz clic en las cartas para seleccionar o deseleccionar. Solo puedes intercambiar cartas del mismo nivel. El máximo de cartas es igual a tu total actual.",
+      "level": "Nivel {level}",
+      "total_owned": "Total Poseídas",
+      "in_loadout": "En Equipamiento",
+      "pending_changes": "Cambios Pendientes",
+      "removing": "Eliminando {count} carta(s)",
+      "adding": "Añadiendo {count} carta(s)",
+      "replace_this": "Reemplazar esta carta",
+      "exchange_with": "Intercambiar con",
+      "select_source_first": "Selecciona una carta para reemplazar primero",
+      "no_available_cards": "No se encontraron cartas disponibles"
+    },
+    "rest": {
+      "title": "Descanso",
+      "take_rest": "Tomar Descanso",
+      "saving_text": "Tomando Descanso...",
+      "save_button_text": "Completar Descanso",
+      "short": {
+        "title": "Descanso Corto",
+        "description": "Dura suficiente tiempo para recuperar el aliento, aproximadamente una hora.",
+        "choose_two": "Elige 2 movimientos de tiempo muerto:"
+      },
+      "long": {
+        "title": "Descanso Largo", 
+        "description": "Cuando los personajes acampan y se relajan o duermen durante varias horas del juego.",
+        "choose_two": "Elige 2 movimientos de tiempo muerto (puedes elegir el mismo dos veces):"
+      },
+      "moves": {
+        "tend_wounds": {
+          "name": "Atender Heridas",
+          "effect": "Limpiar 1d4+Tier Puntos de Vida para ti o un aliado"
+        },
+        "clear_stress": {
+          "name": "Limpiar Estrés",
+          "effect": "Limpiar 1d4+Tier Estrés"
+        },
+        "repair_armor": {
+          "name": "Reparar Armadura",
+          "effect": "Limpiar 1d4+Tier Espacios de Armadura de tu armadura o la de un aliado"
+        },
+        "prepare": {
+          "name": "Prepararse",
+          "effect": "Describe cómo te preparas para el camino por delante, luego gana una Esperanza. Si eliges Prepararte con uno o más miembros de tu grupo, cada uno gana 2 Esperanza."
+        },
+        "tend_all_wounds": {
+          "name": "Atender Todas las Heridas",
+          "effect": "Limpiar todos los Puntos de Vida para ti o un aliado"
+        },
+        "clear_all_stress": {
+          "name": "Limpiar Todo el Estrés",
+          "effect": "Limpiar todo el Estrés"
+        },
+        "repair_all_armor": {
+          "name": "Reparar Toda la Armadura",
+          "effect": "Limpiar todos los Espacios de Armadura de tu armadura o la de un aliado"
+        },
+        "work_on_project": {
+          "name": "Trabajar en un Proyecto",
+          "effect": "Con aprobación del DJ, hacer progreso en un proyecto a largo plazo o artesanía. Cada vez que un PJ hace el movimiento Trabajar en un Proyecto, o avanzan automáticamente la cuenta regresiva de su proyecto o hacen una tirada de acción para avanzarlo (elección del DJ)."
+        }
+      },
+      "domain_cards": {
+        "title": "Gestión de Cartas de Dominio",
+        "description": "Durante el descanso, puedes mover cartas de dominio entre tu equipamiento y bóveda gratis.",
+        "manage": "Gestionar Cartas",
+        "free_movement": "Mover cartas de dominio entre equipamiento y bóveda gratis",
+        "free_during_rest": "Movimiento de Cartas Gratis",
+        "no_stress_cost": "Mover cartas entre equipamiento y bóveda no cuesta estrés durante el descanso"
+      },
+      "preview": {
+        "title": "Vista Previa de Efectos de Descanso"
+      },
+      "automatic_effects": "Efectos Automáticos",
+      "features": {
+        "limited_uses_refresh": "Las características con usos limitados por descanso se refrescan",
+        "all_uses_refresh": "Todas las características con usos limitados por descanso o por descanso largo se refrescan"
+      },
+      "step_1": {
+        "title": "Elegir Tipo de Descanso"
+      },
+      "step_2": {
+        "title": "Seleccionar Acciones",
+        "info": {
+          "title": "Movimientos de Tiempo Muerto",
+          "content": "Elige exactamente 2 movimientos de tiempo muerto para realizar durante tu descanso. Algunos movimientos pueden dirigirse a otros personajes."
+        },
+        "choose_two": "Elige 2 movimientos de tiempo muerto:",
+        "target_selection": {
+          "title": "Selección de Objetivo",
+          "self": "A Ti Mismo",
+          "other": "A Otro Personaje",
+          "other_note": "No se aplicará ningún efecto a tu personaje cuando te dirijas a otros."
+        },
+        "prepare_mode": {
+          "title": "Elegir Método de Preparación",
+          "alone": "Prepararse Solo",
+          "with_others": "Prepararse con Otros",
+          "description": "Describe cómo te preparas para el camino por delante. Prepararse con otros da más Esperanza pero requiere coordinación del grupo."
+        }
+      },
+      "step_3": {
+        "title": "Gestionar Equipamiento",
+        "info": {
+          "title": "Gestión de Cartas de Dominio",
+          "content": "Reorganiza tus cartas de dominio entre tu equipamiento activo y bóveda. Todos los movimientos de cartas son gratuitos durante el descanso."
+        },
+        "hide_vault": "Ocultar Bóveda",
+        "show_vault": "Mostrar Bóveda",
+        "current_status": "Estado Actual del Equipamiento",
+        "loadout_count": "{current}/{max} cartas en equipamiento"
+      },
+      "step_4": {
+        "title": "Confirmar Descanso",
+        "info": {
+          "title": "Listo para Descansar",
+          "content": "Revisa tus selecciones de descanso y añade cualquier curación externa recibida de otros jugadores."
+        },
+        "summary": {
+          "title": "Resumen del Descanso",
+          "rest_type": "Tipo de Descanso",
+          "selected_actions": "Acciones Seleccionadas",
+          "target": "Objetivo",
+          "automatic_effects": "Efectos Automáticos"
+        },
+        "external_healing": {
+          "title": "Curación Externa",
+          "info": {
+            "title": "Curación de Otros",
+            "content": "Si otros jugadores usaron acciones de curación o reparación en ti, introduce las cantidades aquí."
+          },
+          "hp_healed": "PV Curados por Otros",
+          "armor_repaired": "Armadura Reparada por Otros",
+          "hp_note": "PV Actuales: {current}/{max}",
+          "armor_note": "Daño de Armadura Actual: {current}"
+        },
+        "effects_preview": {
+          "title": "Efectos de Descanso a Aplicar"
+        }
+      }
+    }
+  },
+  "features": {
+    "types": {
+      "stat_modifier": "Estadística",
+      "stat_modifier_short": "EST",
+      "dice_mechanic": "Dados",
+      "dice_mechanic_short": "DAD",
+      "status_effect": "Efecto",
+      "status_effect_short": "EFT",
+      "action_economy": "Acción",
+      "action_economy_short": "ACC",
+      "utility": "Utilidad",
+      "utility_short": "UTL",
+      "versatile": "Versátil",
+      "versatile_short": "VER",
+      "requirement": "Requisito",
+      "requirement_short": "REQ",
+      "multi": "Tipos Múltiples",
+      "multi_short": "MLT",
+      "multi_stat_modifier": "Estadísticas Múltiples",
+      "multi_dice_mechanic": "Efectos de Dados Múltiples",
+      "multi_status_effect": "Efectos de Estado Múltiples",
+      "multi_action_economy": "Acciones Múltiples",
+      "multi_utility": "Utilidades Múltiples",
+      "multi_versatile": "Efectos Versátiles Múltiples",
+      "multi_requirement": "Requisitos Múltiples"
+    }
+  },
+  "inventory": {
+    "modal": {
+      "title": "Gestionar Inventario",
+      "available_items": "Objetos Disponibles",
+      "character_items": "Tus Objetos",
+      "create_custom": "Crear Objeto Personalizado",
+      "empty_state": {
+        "title": "No Hay Objetos Disponibles",
+        "description": "No hay objetos disponibles para añadir a tu inventario."
+      },
+      "filters": {
+        "content_type": {
+          "label": "Tipo de Contenido",
+          "placeholder": "Filtrar por tipo de contenido"
+        }
+      }
+    },
+    "stats": {
+      "defense": "Defensa", 
+      "armor": "Armadura",
+      "evasion": "Evasión",
+      "hp": "PV",
+      "stress": "Estrés",
+      "hope": "Esperanza"
+    },
+    "sections": {
+      "gold": "Oro",
+      "weapons": "Armas", 
+      "armor": "Armadura",
+      "other_equipment": "Otro Equipamiento"
+    },
+    "gold": {
+      "handfuls": "Puñados",
+      "bags": "Bolsas", 
+      "chest": "Cofre",
+      "add_chest": "Añadir cofre",
+      "convert_chest_to_bags": "Convertir cofre a 12 bolsas"
+    },
+    "weapons": {
+      "store_description": "Almacena armas que no están equipadas actualmente",
+      "add_weapon": "+ Añadir Arma",
+      "no_weapons": "No hay armas en el inventario",
+      "no_weapons_description": "Añade armas para almacenarlas cuando no estén equipadas"
+    },
+    "armor": {
+      "store_description": "Almacena armadura que no está equipada actualmente", 
+      "add_armor": "+ Añadir Armadura",
+      "no_armor": "No hay armadura en el inventario",
+      "no_armor_description": "Añade armadura para almacenarla cuando no esté equipada"
+    },
+    "items": {
+      "store_description": "Almacena equipamiento general y objetos",
+      "no_items": "No Hay Objetos de Equipamiento",
+      "no_items_description": "La mochila de este personaje está vacía. Los objetos pueden añadirse durante la creación del personaje o adquirirse durante el juego."
+    },
+    "consumables": {
+      "use_modal": {
+        "title": "Usar {itemName}",
+        "effects": "Efectos:",
+        "last_use_warning": "Este es el último uso de este objeto",
+        "uses_remaining": "Usos restantes: {current}/{max}",
+        "choose_effect": "Elige un efecto:"
+      },
+      "badges": {
+        "consumable": "consumible",
+        "expended": "agotado",
+        "custom": "personalizado"
+      },
+      "effects": {
+        "heal_hp": "Cura {amount} Puntos de Vida",
+        "heal_stress": "Reduce {amount} Estrés",
+        "heal_choice": "Cura {amount} Puntos de Vida O reduce {amount} Estrés (tu elección)",
+        "stat_boost": "Gana +{bonus} {stat} durante {duration}",
+        "stat_penalty": "Sufre {penalty} {stat} durante {duration}",
+        "resource_gain": "Gana {amount} {resource}",
+        "resource_lose": "Pierde {amount} {resource}",
+        "weapon_damage": "Añade {amount} a tu próxima tirada de daño con arma"
+      },
+      "durations": {
+        "next_roll": "próxima tirada",
+        "next_attack": "próximo ataque",
+        "scene": "la escena actual",
+        "rest": "hasta tu próximo descanso",
+        "permanent": "permanentemente"
+      }
+    }
+  },
+  "companion": {
+    "title": "Compañero",
+    "name": "Nombre",
+    "description": "Descripción",
+    "namePlaceholder": "Introduce el nombre del compañero",
+    "descriptionPlaceholder": "Describe a tu compañero",
+    "experiencePlaceholder": "Introduce el nombre de la experiencia",
+    "evasion": "Evasión",
+    "damageDie": "Dado de Daño",
+    "range": "Alcance",
+    "hitPoints": "Puntos de Vida",
+    "stress": "Estrés",
+    "available": "Disponible",
+    "unavailable": "No Disponible",
+    "rollAttack": "Tirar Ataque",
+    "rollDamage": "Tirar Daño",
+    "clearStress": "Limpiar Estrés",
+    "selectExperience": "Seleccionar Experiencia",
+    "chooseOne": "Elige Uno",
+    "experienceNote": "Nota: Las experiencias del compañero proporcionan habilidades especiales y bonos.",
+    "noCompanion": {
+      "title": "Sin Compañero",
+      "description": "Tu personaje aún no tiene un compañero. Crea uno para comenzar vuestras aventuras juntos."
+    },
+    "notAvailable": {
+      "title": "Compañero No Disponible",
+      "description": "Solo los personajes con la característica Compañero pueden tener compañeros."
+    },
+    "create": {
+      "title": "Crear Compañero",
+      "button": "Crear Compañero",
+      "step1": "Paso 1: Nombra a tu Compañero",
+      "step1Description": "Dale un nombre a tu compañero y describe su apariencia y personalidad.",
+      "step2": "Paso 2: Añadir Experiencias Iniciales",
+      "step2Description": "Añade hasta 2 experiencias que tu compañero ha ganado a través de sus aventuras contigo.",
+      "experienceLimit": "Puedes añadir hasta 2 experiencias para tu nuevo compañero."
+    },
+    "deleteModal": {
+      "title": "Eliminar Compañero",
+      "message": "¿Estás seguro de que quieres eliminar este compañero? Esta acción no se puede deshacer."
+    },
+    "advancement": {
+      "title": "Entrenamiento del Compañero",
+      "description": "Tu compañero puede ganar nuevas habilidades a través del entrenamiento. Selecciona un avance que refleje cómo tu compañero ha crecido durante vuestras aventuras.",
+      "chooseImprovementType": "Elige el tipo de mejora",
+      "damage": "Daño",
+      "range": "Alcance",
+      "unknownExperience": "Experiencia Desconocida",
+      "experienceModal": {
+        "title": "Elige Experiencia del Compañero para Aumentar",
+        "selectToContinue": "Selecciona una experiencia para continuar",
+        "experienceSelectedReady": "Experiencia seleccionada y lista para avanzar.",
+        "advancementTitle": "Avance de Experiencia del Compañero",
+        "advancementDescription": "Elige una de las experiencias existentes de tu compañero para ganar un bono permanente de +1. Esto representa el crecimiento y entrenamiento continuo de tu compañero.",
+        "availableExperiences": "Experiencias Disponibles:",
+        "selectedCount": "Seleccionado: {count}/1",
+        "noExperiencesFound": "No se encontraron experiencias",
+        "noExperiencesDescription": "Tu compañero necesita tener experiencias existentes para usar este avance."
+      },
+      "types": {
+        "intelligent": {
+          "name": "Inteligente",
+          "description": "Tu compañero gana un bono permanente de +1 a una Experiencia de Compañero de tu elección.",
+          "summary": "Mejorará la experiencia elegida del compañero en +1"
+        },
+        "vicious": {
+          "name": "Feroz",
+          "description": "Tu compañero se vuelve más efectivo en combate. Elige mejorar su dado de daño o su alcance de ataque.",
+          "summary": "Seleccionado {count} vez{plural}",
+          "summaryImprovement": "Mejorará el {improvementType} del compañero",
+          "damageImprovement": "Mejora de Dados de Daño",
+          "rangeImprovement": "Mejora de Alcance"
+        },
+        "lightInTheDark": {
+          "name": "Luz en la Oscuridad",
+          "description": "La presencia de tu compañero te otorga un slot adicional de Esperanza.",
+          "summary": "Ganará 1 slot de Esperanza",
+          "badgeText": "Otorga Slot de Esperanza"
+        }
+      }
+    }
+  },
+  "pwa": {
+    "install": {
+      "title": "Instalar Aplicación",
+      "description": "Instala esta aplicación en tu dispositivo para acceso rápido y uso sin conexión.",
+      "button": "Instalar",
+      "not_now": "Ahora No"
+    },
+    "offline": {
+      "sync_now": "Sincronizar Ahora",
+      "offline_with_pending": "Estás sin conexión - {count} cambios esperando sincronizar",
+      "offline_no_pending": "Estás sin conexión - Los cambios se sincronizarán cuando se restaure la conexión",
+      "syncing": "Sincronizando {count} cambios...",
+      "all_synced": "Todos los cambios sincronizados"
+    }
+  },
+  "footer": {
+    "copyright": {
+      "title": "Derechos de Autor y Atribución",
+      "srd_content": "Este sitio utiliza solo Contenido de Juego Público oficial del Documento de Referencia del Sistema (SRD) de Darrington Press, compartido bajo la Licencia de Juego Comunitario. El texto descriptivo proviene directamente del SRD, pero todas las imágenes aquí son creaciones originales inspiradas en esas descripciones.",
+      "trademarks": "No utilizamos arte, logotipos o contenido narrativo con derechos de autor de Critical Role o sus compañías relacionadas. Todas las marcas registradas y derechos pertenecen a Critical Role, LLC y sus socios. Solo para que sepas, este proyecto no está oficialmente conectado o respaldado por Critical Role o Darrington Press.",
+      "feedback": "Si tienes alguna sugerencia o comentario, por favor háznoslo saber por correo electrónico a:"
+    },
+    "attribution": {
+      "title": "Referencia del Sistema Daggerheart",
+      "license": "Este producto incluye materiales del Documento de Referencia del Sistema Daggerheart 1.0, © Critical Role, LLC. bajo los términos de la Licencia de Juego Comunitario de Darrington Press (DPCGL).",
+      "more_info": "Más información se puede encontrar en",
+      "website": "https://www.daggerheart.com",
+      "modifications": "No hay modificaciones previas de otros."
+    },
+    "bottom": {
+      "text": "Construido para la comunidad Daggerheart"
+    }
+  },
+  "death_mechanic": {
+    "modal": {
+      "title": "Movimiento de Muerte",
+      "title_icon": "",
+      "description": "Tu personaje ha marcado su último Punto de Vida. Debes elegir uno de los siguientes movimientos de muerte:",
+      "cancel": "Cancelar",
+      "execute": "Ejecutar Movimiento de Muerte"
+    },
+    "options": {
+      "blaze_of_glory": {
+        "title": "Gloria Ardiente",
+        "description": "Tu personaje abraza la muerte y sale en una gloria ardiente. Realiza una acción final. Automáticamente tiene éxito crítico (con aprobación del DJ), y luego cruzas a través del velo de la muerte.",
+        "final_action_label": "Describe tu acción final:",
+        "final_action_placeholder": "Describe cómo tu personaje sale en una gloria ardiente..."
+      },
+      "avoid_death": {
+        "title": "Evitar la Muerte",
+        "description": "Tu personaje evita la muerte y enfrenta las consecuencias. Cae temporalmente inconsciente, y luego trabajas con el DJ para describir cómo la situación empeora. Mientras está inconsciente, tu personaje no puede moverse o actuar, y no puede ser objetivo de un ataque. Recupera la consciencia cuando un aliado limpia 1 o más de sus Puntos de Vida marcados o cuando el grupo termina un descanso largo.",
+        "scar_warning": "Después de caer inconsciente: Tira tu Dado de Esperanza. Si su valor es igual o menor al nivel de tu personaje ({level}), gana una cicatriz: tacha permanentemente un espacio de Esperanza.",
+        "roll_button": "Tirar Dado de Esperanza para Verificar Cicatriz",
+        "scar_gained": "¡Cicatriz Ganada!",
+        "no_scar": "¡Sin Cicatriz!",
+        "scar_explanation": "Dado de Esperanza ({roll}) ≤ Nivel del Personaje ({level}) - Tu personaje gana una cicatriz.",
+        "no_scar_explanation": "Dado de Esperanza ({roll}) > Nivel del Personaje ({level}) - Tu personaje evita ganar una cicatriz."
+      },
+      "risk_it_all": {
+        "title": "Arriesgarlo Todo",
+        "description": "Tira tus Dados de Dualidad:",
+        "rules": {
+          "hope_higher": "Si el Dado de Esperanza es mayor: mantente en pie y limpia PV/Estrés igual al valor del Dado de Esperanza",
+          "fear_higher": "Si el Dado de Miedo es mayor: cruza a través del velo de la muerte",
+          "dice_match": "Si los dados coinciden: mantente en pie y limpia todos los Puntos de Vida y Estrés"
+        },
+        "roll_button": "Tirar Dados de Dualidad",
+        "allocation_prompt": "Asigna {points} puntos entre Puntos de Vida y Estrés:",
+        "remaining_points": "Puntos restantes: {points}"
+      }
+    },
+    "dice": {
+      "hope_die": "DADO DE ESPERANZA",
+      "fear_die": "DADO DE MIEDO",
+      "results": {
+        "matching_dice": "¡DADOS COINCIDENTES! ¡Mantente en pie y limpia todos los Puntos de Vida y Estrés!",
+        "hope_wins": "¡El Dado de Esperanza gana! ¡Mantente en pie!",
+        "fear_wins": "El Dado de Miedo gana... Cruza a través del velo de la muerte."
+      }
+    },
+    "resource_labels": {
+      "hp": "PV",
+      "stress": "Estrés"
+    }
+  },
+  "dice": {
+    "critical_hit": "¡GOLPE CRÍTICO!",
+    "hope_roll": "TIRADA DE ESPERANZA",
+    "fear_roll": "TIRADA DE MIEDO",
+    "result": "Resultado",
+    "critical_hit_explanation": "Ambos dados muestran el mismo número - ¡siempre cuenta como Esperanza!",
+    "modifier_label": "Modificador",
+    "with_hope": "CON ESPERANZA",
+    "with_fear": "CON MIEDO",
+    "advantage": "VENT",
+    "disadvantage": "DESV",
+    "modifier_short": "MOD",
+    "mode": {
+      "daggerheart": "Dualidad",
+      "standard": "Estándar"
+    },
+    "standard": {
+      "no_dice": "Añade dados para tirar",
+      "clear": "Limpiar"
+    },
+    "drawer": {
+      "panel_title": "Lanzador de Dados",
+      "title": "Dados de Daggerheart",
+      "subtitle": "Tira tus dados de Esperanza y Miedo",
+      "hope_label": "ESPERANZA",
+      "fear_label": "MIEDO",
+      "total_label": "Total:",
+      "total_short": "Total:",
+      "history_title": "Historial de Tiradas",
+      "clear_history": "Limpiar",
+      "rolling": "Tirando...",
+      "roll_cta": "TIRAR",
+      "show_history": "MOSTRAR HISTORIAL",
+      "hide_history": "OCULTAR HISTORIAL",
+      "roll_dice": "LANZAR DADOS",
+      "duality_roll": "Tirada de Dualidad",
+      "standard_roll": "Tirada Estándar",
+      "custom_roll": "TIRADA PERSONALIZADA",
+      "open": "Abrir Lanzador de Dados",
+      "handle_label": "DADOS"
+    }
+  },
+  "level_up": {
+    "saving_text": "Subiendo de Nivel...",
+    "save_button_text": "Completar Subida de Nivel",
+    "advancement_selection": {
+      "title": "Avances",
+      "points_remaining": "Tienes {points} puntos de avance restantes.",
+      "advancement_points": "Puntos de Avance",
+      "used": "Usados:",
+      "click_to_select": "Hacer Clic para Seleccionar",
+      "uses_both_picks": "Usa Ambos Picks",
+      "will_increase_traits": "Aumentará {count} rasgos de personaje en +1",
+      "will_gain_hp_slots": "Ganará {count} espacio{plural} de Puntos de Vida",
+      "will_gain_stress_slots": "Ganará {count} espacio{plural} de Estrés",
+      "selected_times": "Seleccionado {count} vez{plural}",
+      "trait_selection": "Selección de Rasgos",
+      "select_traits": "Seleccionar {count} rasgos",
+      "multiple_experience_advancement": "Avance de Experiencia Múltiple",
+      "multiple_subclass_advancement": "Avance de Subclase Múltiple",
+      "multiple_multiclass_advancement": "Avance de Multiclase Múltiple",
+      "experience_advancement_warning": "El avance de experiencia solo puede tomarse una vez por nivel. Lo has seleccionado {count} veces, pero solo se aplicará uno.",
+      "subclass_advancement_warning": "El avance de característica de subclase solo puede tomarse una vez por nivel. Lo has seleccionado {count} veces, pero solo se aplicará uno.",
+      "multiclass_advancement_warning": "El avance de multiclase solo puede tomarse una vez por personaje. Lo has seleccionado {count} veces, pero solo se aplicará uno.",
+      "not_enough_experiences": "No se encontraron suficientes experiencias para este personaje. Tu personaje necesita al menos dos experiencias existentes para usar este avance."
+    },
+    "damage_thresholds": {
+      "title": "Umbrales de Daño",
+      "threshold_increase": "Aumento de Umbral",
+      "automatic_increase": "Todos los umbrales de daño aumentan automáticamente en 1 cuando subes de nivel.",
+      "threshold_adjustments": "Ajustes de Umbral",
+      "automatic_threshold_increase": "Aumento Automático de Umbral",
+      "resilience_description": "Tu personaje se vuelve más resistente al subir de nivel. Todos los umbrales de daño aumentan en 1.",
+      "plus_one_increase": "+1 aumento",
+      "includes_armor": "(Incluye +{amount} de {armorName})",
+      "threshold_update_complete": "Actualización de Umbral Completa",
+      "threshold_update_description": "Tus umbrales de daño han sido aumentados automáticamente. Tu personaje ahora puede resistir más daño antes de sufrir consecuencias."
+    },
+    "tier_achievements": {
+      "title": "Logros de Nivel",
+      "description": "Al avanzar de nivel, automáticamente ganas logros de nivel. Estos no son opcionales - recibes todos los beneficios aplicables para tu nuevo nivel.",
+      "advancing_to_level": "Avanzando al Nivel {level}",
+      "level_achievement": "Logro de Nivel {level}",
+      "new_experience": "Nueva Experiencia:",
+      "new_experience_description": "Gana una nueva Experiencia en +2",
+      "proficiency_increase": "Aumento de Competencia:",
+      "proficiency_increase_description": "Aumenta permanentemente tu Competencia en 1",
+      "clear_traits": "Limpiar Rasgos Marcados:",
+      "clear_traits_description": "Limpia cualquier rasgo marcado en tu personaje",
+      "create_experience": "Crear Tu Nueva Experiencia",
+      "experience_guidelines": "Pautas de Experiencia",
+      "experience_guidelines_description": "Las experiencias representan momentos significativos, entrenamiento o conocimiento que tu personaje ha ganado. Deben ser específicas y significativas para la historia de tu personaje.",
+      "experience_name": "Nombre de la Experiencia",
+      "experience_name_placeholder": "ej., Sobreviví la Guarida del Dragón",
+      "experience_name_help": "Esta experiencia comenzará en +2",
+      "experience_description": "Descripción de la Experiencia",
+      "experience_description_placeholder": "Describe qué pasó y cómo moldeó a tu personaje...",
+      "experience_description_help": "Opcional: Proporciona más detalles sobre esta experiencia",
+      "no_tier_achievement": "Sin Logro de Nivel",
+      "no_tier_achievement_description": "El avance de nivel de {current} a {next} no incluye un logro de nivel. Aún ganarás otros beneficios en los siguientes pasos.",
+      "experience_required": "Experiencia Requerida",
+      "experience_required_description": "Debes crear una nueva experiencia para continuar con este logro de nivel.",
+      "ready_to_continue": "Listo para Continuar",
+      "ready_to_continue_description": "Los beneficios de tu logro de nivel se aplicarán cuando completes el proceso de subida de nivel."
+    },
+    "domain_cards": {
+      "loadout": "Equipamiento",
+      "vault": "Bóveda",
+      "available": "Disponibles",
+      "loadout_full": "Equipamiento Lleno",
+      "loadout_full_description": "Tu equipamiento está lleno. Las nuevas cartas se añadirán a tu bóveda. Puedes reorganizar tus cartas después de subir de nivel.",
+      "no_available_cards": "Sin Cartas Disponibles",
+      "no_available_cards_description": "Has adquirido todas las cartas de dominio disponibles para tus dominios de clase ({domains}) en el nivel {level} o inferior. Enfócate en el intercambio opcional de cartas a continuación.",
+      "selected": "SELECCIONADA"
+    },
+    "multiclass_setup": {
+      "title": "Configuración de Multiclase",
+      "subtitle": "Elige tu segunda clase y especialización",
+      "requirements": "Requisitos de Multiclase",
+      "requirements_description": "¡Ahora estás aprendiendo de una segunda clase! Este proceso involucra:",
+      "requirements_list": [
+        "Elegir una clase adicional (diferente de {primaryClass})",
+        "Seleccionar un dominio de tu nueva clase",
+        "Elegir una especialización de subclase de tu nueva clase",
+        "Ganar todas las características de fundación de tu subclase seleccionada",
+        "Ganar todas las características de clase de tu nueva clase",
+        "Resolver conflictos de rasgos de lanzamiento de hechizos"
+      ],
+      "setup_progress": "Progreso de Configuración",
+      "complete": "Completo",
+      "choose_second_class": "1. Elige Tu Segunda Clase",
+      "choose_second_class_description": "Selecciona la clase de la que quieres aprender. Debe ser diferente de tu clase primaria ({primaryClass}).",
+      "selected_second_class": "Segunda Clase Seleccionada",
+      "change": "Cambiar",
+      "choose_domain": "2. Elige Un Dominio",
+      "choose_domain_description": "Elige un dominio de {className}. Tendrás acceso a cartas de dominio solo de este dominio.",
+      "selected_multiclass_domain": "Dominio de Multiclase Seleccionado",
+      "choose_subclass": "3. Elige Subclase",
+      "choose_subclass_description": "Selecciona una especialización de subclase de {className}. Ganarás una carta de fundación de esta subclase.",
+      "selected_subclass": "Subclase Seleccionada",
+      "gained_foundation_features": "4. Características de Fundación",
+      "gained_foundation_features_description": "Automáticamente ganas todas las características de fundación de {subclass}.",
+      "foundation_features_placeholder": "No hay características de fundación disponibles",
+      "gained_class_features": "5. Características de Clase Ganadas",
+      "gained_class_features_description": "Automáticamente ganas todas las características de clase de {className}.",
+      "class_features_placeholder": "La información de características de clase se mostrará una vez que se seleccione una clase.",
+      "choose_foundation_card": "5. Elige Carta de Fundación",
+      "choose_spellcast_trait": "6. Elige Rasgo de Lanzamiento de Hechizos",
+      "spellcast_trait_description": "Tanto {primaryClass} como {secondaryClass} tienen diferentes rasgos de lanzamiento de hechizos. Elige cuál usar.",
+      "from_primary_class": "De {className} (Clase Primaria)",
+      "from_secondary_class": "De {className} (Clase Secundaria)",
+      "setup_incomplete": "Configuración Incompleta",
+      "setup_incomplete_description": "Por favor completa lo siguiente para continuar:",
+      "setup_complete": "Configuración de Multiclase Completa",
+      "setup_complete_description": "Todas las selecciones de multiclase han sido realizadas. Ahora puedes continuar al siguiente paso."
+    }
+  },
+  "share": {
+    "title": "Compartir Personaje",
+    "title_short": "Compartir",
+    "create_new": "Crear Nuevo Compartido",
+    "share_type": "Tipo de Compartido",
+    "private": "Privado",
+    "public": "Público",
+    "private_description": "Los compartidos privados solo se pueden acceder con el enlace directo.",
+    "public_description": "Los compartidos públicos pueden ser descubiertos por cualquiera.",
+    "expiration": "Expiración (Opcional)",
+    "expiration_options": {
+      "never": "Nunca expira",
+      "1day": "1 día",
+      "3days": "3 días",
+      "1week": "1 semana",
+      "1month": "1 mes",
+      "custom": "Fecha personalizada"
+    },
+    "custom_expiration_date": "Fecha de Expiración Personalizada",
+    "permissions": {
+      "title": "Permisos de Compartido",
+      "view_info": "Los destinatarios pueden ver toda la información del personaje",
+      "cannot_edit": "Los destinatarios no pueden editar o modificar el personaje",
+      "can_export": "Los destinatarios pueden exportar los datos del personaje como referencia",
+      "can_revoke": "Puedes revocar el acceso en cualquier momento"
+    },
+    "existing_shares": "Compartidos Existentes",
+    "public_share": "Compartido Público",
+    "private_share": "Compartido Privado",
+    "expired": "Expirado",
+    "expires": "Expira",
+    "views": "Visualizaciones",
+    "created": "Creado",
+    "delete": "Eliminar",
+    "link_created": "¡Enlace de Compartido Creado!",
+    "public_link_description": "Este es un enlace de compartido público.",
+    "private_link_description": "Este es un enlace de compartido privado.",
+    "no_expiration": "Sin fecha de expiración.",
+    "anyone_can_view": "Cualquiera con este enlace puede ver tu hoja de personaje.",
+    "creating": "Creando Compartido...",
+    "create_link": "Crear Enlace de Compartido",
+    "done": "Hecho",
+    "deleting": "Eliminando Compartido...",
+    "errors": {
+      "load_failed": "Error al cargar los compartidos existentes",
+      "create_failed": "Error al crear el enlace de compartido",
+      "delete_failed": "Error al eliminar el compartido"
+    },
+    "success": {
+      "link_created": "¡Enlace de compartido creado exitosamente!"
+    }
+  },
+  "shares_page": {
+    "title": "Compartidos de Personajes",
+    "subtitle": "Gestiona tus personajes compartidos y visualiza personajes compartidos contigo.",
+    "tabs": {
+      "my_shares": "Mis Compartidos",
+      "saved_shares": "Compartidos Guardados"
+    },
+    "loading": "Cargando tus compartidos...",
+    "error_title": "Error al Cargar Compartidos",
+    "try_again": "Intentar de Nuevo",
+    "empty": {
+      "my_shares_title": "No Hay Compartidos de Personajes",
+      "my_shares_description": "Aún no has compartido ningún personaje. Comparte un personaje desde su página para comenzar.",
+      "view_characters": "Ver Mis Personajes",
+      "saved_shares_title": "No Hay Compartidos Guardados",
+      "saved_shares_description": "Aún no has guardado ningún personaje compartido. Cuando alguien comparta un personaje contigo, puedes guardarlo aquí para acceso fácil."
+    },
+    "stats": {
+      "total_shares": "Total de Compartidos",
+      "total_views": "Total de Visualizaciones",
+      "active_shares": "Compartidos Activos"
+    },
+    "filters": {
+      "search_placeholder": "Buscar por nombre de personaje...",
+      "all": "Todos",
+      "active": "Activos",
+      "expired": "Expirados"
+    },
+    "table": {
+      "character": "Personaje",
+      "type": "Tipo",
+      "shared_by": "Compartido Por",
+      "status": "Estado",
+      "views": "Visualizaciones",
+      "created": "Creado",
+      "saved": "Guardado",
+      "actions": "Acciones"
+    },
+    "character": {
+      "unnamed": "Personaje Sin Nombre",
+      "level": "Nivel",
+      "unknown_class": "Clase Desconocida",
+      "note": "Nota:"
+    },
+    "types": {
+      "public": "Público",
+      "private": "Privado"
+    },
+    "status": {
+      "expired": "Expirado",
+      "expires": "Expira",
+      "active": "Activo"
+    },
+    "shared_by_user": "Compartido por usuario",
+    "actions": {
+      "copy_link": "Copiar enlace de compartido",
+      "view_character": "Ver personaje compartido",
+      "delete_share": "Eliminar compartido",
+      "remove_saved": "Eliminar de compartidos guardados"
+    },
+    "modals": {
+      "delete_title": "Eliminar Compartido",
+      "delete_message": "¿Estás seguro de que quieres eliminar este compartido para {name}? Esta acción no se puede deshacer y el enlace de compartido ya no funcionará.",
+      "delete_confirm": "Eliminar Compartido",
+      "remove_title": "Eliminar Compartido Guardado",
+      "remove_message": "¿Estás seguro de que quieres eliminar {name} de tus compartidos guardados? Esto no eliminará el compartido original.",
+      "remove_confirm": "Eliminar"
+    },
+    "errors": {
+      "load_failed": "Error al cargar tus compartidos",
+      "delete_failed": "Error al eliminar el compartido",
+      "remove_failed": "Error al eliminar el compartido guardado"
+    }
+  },
+  "account": {
+    "title": "Configuración de Cuenta",
+    "subtitle": "Gestiona la información de tu cuenta y preferencias",
+    "sections": {
+      "profile": "Información del Perfil",
+      "security": "Seguridad",
+      "preferences": "Preferencias",
+      "danger_zone": "Zona de Peligro"
+    },
+    "profile": {
+      "email": "Correo Electrónico",
+      "display_name": "Nombre para Mostrar",
+      "account_created": "Cuenta Creada",
+      "not_set": "No establecido",
+      "edit": "Editar",
+      "save_changes": "Guardar Cambios",
+      "saving": "Guardando...",
+      "cancel": "Cancelar"
+    },
+    "security": {
+      "password": "Contraseña",
+      "password_description": "Cambia la contraseña de tu cuenta",
+      "change_password": "Cambiar Contraseña",
+      "changing": "Cambiando...",
+      "current_password": "Contraseña Actual",
+      "new_password": "Nueva Contraseña",
+      "confirm_password": "Confirmar Nueva Contraseña"
+    },
+    "delete_account": {
+      "title": "Eliminar Cuenta",
+      "warning_title": "¿Estás absolutamente seguro?",
+      "warning_message": "Esta acción no se puede deshacer. Esto eliminará permanentemente tu cuenta y todos los datos de tus personajes.",
+      "description": "Una vez que elimines tu cuenta, no hay vuelta atrás. Esto eliminará permanentemente tu cuenta y todos los datos asociados.",
+      "what_will_be_deleted": "Lo que se eliminará permanentemente:",
+      "deleted_items": {
+        "account": "Tu cuenta e información del perfil",
+        "characters": "Todos tus personajes y sus datos",
+        "equipment": "Equipamiento, armas y armaduras",
+        "domain_cards": "Cartas de dominio y experiencias",
+        "progress": "Todo el progreso e historial del juego"
+      },
+      "confirm_instruction": "Por favor escribe {word} para confirmar:",
+      "confirm_placeholder": "Escribe DELETE para confirmar",
+      "confirm_word": "DELETE"
+    },
+    "errors": {
+      "display_name_required": "El nombre para mostrar es obligatorio",
+      "current_password_required": "La contraseña actual es obligatoria",
+      "new_password_required": "La nueva contraseña es obligatoria",
+      "password_min_length": "La contraseña debe tener al menos 6 caracteres",
+      "confirm_password_required": "Por favor confirma tu contraseña",
+      "passwords_no_match": "Las contraseñas no coinciden",
+      "delete_confirm_required": "Por favor escribe DELETE para confirmar",
+      "update_profile_failed": "Error al actualizar el perfil",
+      "change_password_failed": "Error al cambiar la contraseña",
+      "delete_account_failed": "Error al eliminar la cuenta"
+    }
+  },
+  "integrations": {
+    "title": "Integraciones",
+    "subtitle": "Conecta tus personajes con aplicaciones de terceros",
+    "description": "Crea claves API para permitir que aplicaciones externas accedan a los datos de tus personajes de forma segura.",
+    "api_keys": {
+      "title": "Claves API",
+      "description": "Las claves API permiten que aplicaciones externas accedan a los datos de tus personajes. Cada clave puede ser utilizada por una aplicación.",
+      "create": "Crear Clave API",
+      "creating": "Creando...",
+      "name": "Nombre de la Clave",
+      "name_placeholder": "ej., Integración Owlbear Rodeo",
+      "name_required": "El nombre de la clave es obligatorio",
+      "no_keys": "No Hay Claves API",
+      "no_keys_description": "Aún no has creado ninguna clave API. Crea una para comenzar con las integraciones.",
+      "key_created": "Clave API Creada",
+      "key_created_message": "Tu clave API ha sido creada. ¡Asegúrate de copiarla ahora - no podrás verla de nuevo!",
+      "copy_key": "Copiar Clave",
+      "copied": "¡Copiada!",
+      "key_prefix": "Clave",
+      "created": "Creada",
+      "last_used": "Último Uso",
+      "never": "Nunca",
+      "delete": "Eliminar",
+      "delete_confirm": "¿Estás seguro de que quieres eliminar esta clave API? Esta acción no se puede deshacer y cualquier aplicación que la use dejará de funcionar.",
+      "deleting": "Eliminando...",
+      "expires": "Expira",
+      "never_expires": "Nunca expira"
+    },
+    "integrations_list": {
+      "title": "Integraciones Disponibles",
+      "owlbear_rodeo": {
+        "title": "Owlbear Rodeo",
+        "description": "Conecta tus personajes de Daggerheart a Owlbear Rodeo para una gestión de personajes perfecta durante tus partidas.",
+        "status": "Disponible",
+        "coming_soon": "Próximamente"
+      }
+    },
+    "errors": {
+      "create_failed": "Error al crear clave API",
+      "delete_failed": "Error al eliminar clave API",
+      "load_failed": "Error al cargar claves API"
+    }
+  },
+  "workshop": {
+    "title": "El Taller",
+    "subtitle": "Crea y gestiona equipamiento personalizado para tus juegos",
+    "weapons": {
+      "title": "Armas",
+      "manage": "Gestionar Armas",
+      "create": "+ Arma",
+      "create_new": "Crear Nueva Arma",
+      "edit": "Editar Arma",
+      "update": "Actualizar Arma",
+      "delete": "Eliminar Arma",
+      "delete_confirm": "¿Estás seguro de que quieres eliminar {name}? Esta acción no se puede deshacer. Los personajes que usen esta arma conservarán sus copias.",
+      "my_weapons": "Mis Armas",
+      "manage_description": "Gestiona tus creaciones de armas personalizadas",
+      "search_placeholder": "Buscar armas...",
+      "filter_tier": "Filtrar por nivel",
+      "all_tiers": "Todos los Niveles",
+      "loading": "Cargando tus armas...",
+      "no_weapons": "Aún No Hay Armas",
+      "no_weapons_description": "Crea tu primera arma personalizada usando el botón de arriba",
+      "back_to_workshop": "← Volver al Taller",
+      "name": "Nombre",
+      "name_placeholder": "Introduce el nombre del arma",
+      "trait": "Rasgo",
+      "trait_placeholder": "Selecciona rasgo",
+      "range": "Alcance",
+      "range_placeholder": "Selecciona alcance",
+      "damage_dice": "Dados de Daño",
+      "damage_dice_placeholder": "ej., 1d8, 2d6+1",
+      "damage_type": "Tipo de Daño",
+      "damage_type_placeholder": "Selecciona tipo de daño",
+      "burden": "Carga",
+      "burden_placeholder": "Selecciona carga",
+      "weapon_type": "Tipo de Arma",
+      "weapon_type_placeholder": "Selecciona tipo de arma",
+      "weapon_category": "Categoría de Arma",
+      "category_placeholder": "Selecciona categoría",
+      "tier": "Nivel",
+      "tier_placeholder": "Selecciona nivel",
+      "features_title": "Características de Arma (Opcional)",
+      "public_weapon": "Arma Pública",
+      "private_weapon": "Arma Privada",
+      "public_description": "Esta arma será visible en el navegador de la comunidad y puede ser usada por otros jugadores.",
+      "private_description": "Esta arma es privada y solo tú puedes verla y usarla.",
+      "name_required": "El nombre es obligatorio",
+      "name_too_long": "El nombre es demasiado largo (máx. 100 caracteres)",
+      "damage_dice_required": "Los dados de daño son obligatorios",
+      "save_failed": "Error al guardar el arma"
+    },
+    "armor": {
+      "title": "Armadura",
+      "manage": "Gestionar Armadura",
+      "create": "+ Armadura",
+      "create_new": "Crear Nueva Armadura",
+      "edit": "Editar Armadura",
+      "update": "Actualizar Armadura",
+      "delete": "Eliminar Armadura",
+      "delete_confirm": "¿Estás seguro de que quieres eliminar {name}? Esta acción no se puede deshacer. Los personajes que usen esta armadura conservarán sus copias.",
+      "my_armor": "Mis Armaduras",
+      "manage_description": "Gestiona tus creaciones de armaduras personalizadas",
+      "search_placeholder": "Buscar armaduras...",
+      "filter_tier": "Filtrar por nivel",
+      "all_tiers": "Todos los Niveles",
+      "loading": "Cargando tus armaduras...",
+      "no_armor": "Aún No Hay Armaduras",
+      "no_armor_description": "Crea tu primera armadura personalizada usando el botón de arriba",
+      "back_to_workshop": "← Volver al Taller",
+      "name": "Nombre",
+      "name_placeholder": "Introduce el nombre de la armadura",
+      "base_score": "Puntuación Base de Armadura",
+      "base_score_placeholder": "Introduce puntuación base (0-20)",
+      "tier": "Nivel",
+      "tier_placeholder": "Selecciona nivel",
+      "minor_threshold": "Umbral Menor",
+      "minor_threshold_placeholder": "Umbral Menor",
+      "minor_threshold_note": "Daño requerido para marcar un espacio de daño",
+      "major_threshold": "Umbral Mayor",
+      "major_threshold_placeholder": "Umbral Mayor",
+      "major_threshold_note": "Daño requerido para marcar la armadura como rota",
+      "features_title": "Características de Armadura (Opcional)",
+      "public_armor": "Armadura Pública",
+      "private_armor": "Armadura Privada",
+      "public_description": "Esta armadura será visible en el navegador de la comunidad y puede ser usada por otros jugadores.",
+      "private_description": "Esta armadura es privada y solo tú puedes verla y usarla.",
+      "name_required": "El nombre es obligatorio",
+      "name_too_long": "El nombre es demasiado largo (máx. 100 caracteres)",
+      "base_score_invalid": "La puntuación base debe estar entre 0 y 20",
+      "minor_threshold_invalid": "El umbral menor debe ser al menos 1",
+      "major_threshold_invalid": "El umbral mayor debe ser al menos 1",
+      "major_threshold_too_low": "El umbral mayor debe ser mayor que el umbral menor",
+      "save_failed": "Error al guardar la armadura"
+    },
+    "items": {
+      "title": "Objetos",
+      "manage": "Gestionar Objetos",
+      "create": "+ Objeto",
+      "create_new": "Crear Nuevo Objeto",
+      "edit": "Editar Objeto",
+      "update": "Actualizar Objeto",
+      "delete": "Eliminar Objeto",
+      "delete_confirm": "¿Estás seguro de que quieres eliminar {name}? Esta acción no se puede deshacer. Los personajes que usen este objeto conservarán sus copias.",
+      "my_items": "Mis Objetos",
+      "manage_description": "Gestiona tus creaciones de objetos personalizados",
+      "name": "Nombre",
+      "description": "Descripción",
+      "category": "Categoría",
+      "rarity": "Rareza",
+      "name_placeholder": "Introduce el nombre del objeto",
+      "description_placeholder": "Introduce la descripción del objeto",
+      "category_placeholder": "Selecciona categoría",
+      "rarity_placeholder": "Selecciona rareza",
+      "characters_count": "{count} / 1000 caracteres",
+      "consumable": "Objeto Consumible",
+      "non_consumable": "Objeto No Consumible",
+      "consumable_description": "Este objeto puede ser usado o consumido y se rastreará en el inventario.",
+      "non_consumable_description": "Este objeto es un equipamiento o herramienta permanente.",
+      "public_item": "Objeto Público",
+      "private_item": "Objeto Privado",
+      "public_description": "Este objeto será visible en el navegador de la comunidad y puede ser usado por otros jugadores.",
+      "private_description": "Este objeto es privado y solo tú puedes verlo y usarlo.",
+      "name_required": "El nombre es obligatorio",
+      "name_too_long": "El nombre es demasiado largo (máx. 100 caracteres)",
+      "description_required": "La descripción es obligatoria",
+      "description_too_long": "La descripción es demasiado larga (máx. 1000 caracteres)",
+      "save_failed": "Error al guardar el objeto",
+      "search_placeholder": "Buscar objetos...",
+      "filter_category": "Filtrar por categoría",
+      "sort_by": "Ordenar por",
+      "all_categories": "Todas las Categorías",
+      "clear_filters": "✕ Limpiar Filtros",
+      "loading": "Cargando tus objetos...",
+      "no_items": "Aún No Hay Objetos",
+      "no_items_description": "Crea tu primer objeto personalizado usando el botón de arriba",
+      "updated": "Actualizado",
+      "share_with_campaigns": "📤 Compartir con Campañas",
+      "back_to_workshop": "← Volver al Taller"
+    },
+    "quick_actions": {
+      "title": "Acciones Rápidas",
+      "browse_community": "Explorar Comunidad"
+    },
+    "recent_creations": {
+      "title": "Creaciones Recientes",
+      "loading": "Cargando creaciones recientes...",
+      "empty": "Aún no has creado ningún equipamiento. Usa las acciones rápidas de arriba para comenzar.",
+      "updated": "Actualizado",
+      "view": "Ver",
+      "public": "Público",
+      "private": "Privado"
+    },
+    "stats": {
+      "public": "público",
+      "private": "privado"
+    },
+    "time": {
+      "just_now": "ahora mismo",
+      "minutes_ago": "hace {count} minuto{plural}",
+      "hours_ago": "hace {count} hora{plural}",
+      "days_ago": "hace {count} día{plural}"
+    },
+    "pagination": {
+      "previous": "Anterior",
+      "next": "Siguiente",
+      "page": "Página {current} de {total}"
+    },
+    "common": {
+      "cancel": "Cancelar",
+      "delete": "Eliminar",
+      "edit": "Editar",
+      "create": "Crear",
+      "update": "Actualizar"
+    },
+    "community": {
+      "title": "Explorar Equipamiento",
+      "subtitle": "Descubre y usa equipamiento del juego oficial y creaciones personalizadas de otros jugadores",
+      "back_to_workshop": "← Volver al Taller",
+      "tabs": {
+        "weapons": "Armas",
+        "armor": "Armaduras",
+        "items": "Objetos"
+      },
+      "filters": {
+        "content_type": "Filtrar por tipo de contenido",
+        "tier": "Filtrar por nivel",
+        "feature": "Filtrar por característica",
+        "category": "Filtrar por categoría",
+        "sort_by": "Ordenar por",
+        "all_content": "Todo el Contenido",
+        "official_only": "Solo Oficial",
+        "community_only": "Solo Comunidad",
+        "all_tiers": "Todos los Niveles",
+        "all_features": "Todas las Características",
+        "all_categories": "Todas las Categorías",
+        "name_az": "Nombre (A-Z)",
+        "recently_added": "Recientemente Añadido"
+      },
+      "loading": {
+        "weapons": "Cargando armas...",
+        "armor": "Cargando armaduras...",
+        "items": "Cargando objetos..."
+      },
+      "empty": {
+        "weapons": "No se encontraron armas que coincidan con tus criterios",
+        "armor": "No se encontraron armaduras que coincidan con tus criterios",
+        "items": "No se encontraron objetos que coincidan con tus criterios"
+      }
+    }
+  }
+}
