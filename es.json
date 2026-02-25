@@ -32,38 +32,80 @@
       "welcome": "¡Bienvenido, {name}!",
       "adventurer": "Aventurero",
       "subtitle": "Gestiona tus personajes y embárcate en nuevas aventuras",
-      "loading": "Cargando tus personajes...",
       "error_title": "Error al cargar los personajes",
       "no_characters": "Aún No Hay Personajes",
-      "no_characters_description": "¡Crea tu primer personaje para comenzar tu aventura! Puedes tener hasta {max} personajes.",
-      "limit_reached": "Límite de Personajes Alcanzado",
-      "limit_description": "Has alcanzado el máximo de {max} personajes. Considera retirar un personaje existente para crear uno nuevo."
+      "no_characters_description": "¡Crea tu primer personaje para comenzar tu aventura! Puedes tener hasta {max} personajes y campañas en total.",
+      "limit_reached": "Límite Alcanzado",
+      "limit_description": "Has alcanzado el máximo de {max} personajes y campañas en total. Elimina un personaje o campaña para crear más.",
+      "limit_description_free": "Has alcanzado tu límite gratuito de {max} personajes y campañas. ¡Mejora tu membresía para desbloquear más!",
+      "upgrade_prompt": "¿Quieres más personajes y campañas? ¡Mejora tu membresía!",
+      "discord_title": "Únete a Nuestra Comunidad",
+      "discord_description": "¡Conéctate con otros jugadores, comparte tus personajes y obtén ayuda en Discord!",
+      "discord_button": "Únete a Nosotros en Discord"
     }
   },
   "templates": {
     "empty_states": {
       "no_items": "No hay {type} disponibles",
       "no_content": "No se proporcionó {content}",
+      "no_description": "Sin descripción disponible",
       "add_first": "Añade tu primer {item}",
-      "empty_list": "Aún no hay {items}"
+      "empty_list": "Aún no hay {items}",
+      "empty_title": "Sin {type} aún",
+      "empty_description": "Crea tu primer {type} usando el botón de arriba",
+      "no_results": "No se encontraron {type} que coincidan con tu búsqueda"
     },
     "confirmations": {
-      "delete": "¿Estás seguro de que quieres eliminar {item}? Esta acción no se puede deshacer.",
+      "delete_with_warning": "¿Estás seguro de que quieres eliminar {name}? {warning}",
+      "remove": "¿Estás seguro de que quieres quitar {name}?",
+      "leave": "¿Estás seguro de que quieres abandonar {name}?",
       "last_use": "Este es el último uso de este objeto"
     },
-    "form_states": {
-      "required": "Requerido",
-      "optional": "Opcional",
-      "loading": "Cargando...",
-      "saving": "Guardando...",
-      "saved": "Guardado"
+    "loading": {
+      "type": "Cargando {type}...",
+      "your_type": "Cargando tus {type}..."
+    },
+    "errors": {
+      "save_failed": "Error al guardar {type}",
+      "load_failed": "Error al cargar {type}",
+      "delete_failed": "Error al eliminar {type}",
+      "create_failed": "Error al crear {type}",
+      "update_failed": "Error al actualizar {type}",
+      "name_required": "El nombre es obligatorio",
+      "name_too_long": "El nombre es demasiado largo (máx. {max} caracteres)",
+      "description_required": "La descripción es obligatoria",
+      "description_too_long": "La descripción es demasiado larga (máx. {max} caracteres)"
+    },
+    "visibility": {
+      "public_label": "{type} público",
+      "private_label": "{type} privado",
+      "public_description": "Este {type} será visible en el navegador de la comunidad y puede ser usado por otros jugadores.",
+      "private_description": "Este {type} es privado y solo tú puedes verlo y usarlo."
+    },
+    "search": {
+      "placeholder": "Buscar {type}...",
+      "no_results": "No se encontraron {type} que coincidan con tu búsqueda"
+    },
+    "navigation": {
+      "back_to": "Volver a {destination}"
+    },
+    "crud": {
+      "create_new": "Crear nuevo {type}",
+      "edit": "Editar {type}",
+      "delete": "Eliminar {type}",
+      "my_items": "Mis {type}",
+      "manage": "Gestionar {type}",
+      "manage_description": "Gestiona tus creaciones de {type} personalizadas"
+    },
+    "success": {
+      "created": "{type} creado exitosamente",
+      "updated": "{type} actualizado exitosamente",
+      "deleted": "{type} eliminado exitosamente",
+      "saved": "{type} guardado exitosamente"
     }
   },
   "common": {
-    "all": "Todas",
-    "status": {
-      "loading": "Cargando..."
-    },
+    "all": "Todos",
     "unknown": "Desconocido",
     "new": "Nuevo",
     "in": "En",
@@ -79,13 +121,129 @@
     "score": "Puntuación",
     "type": "Tipo",
     "features": "Características",
+    "description": "Descripción",
+    "optional": "Opcional",
     "armor_modifiers": "Modificadores de Armadura",
     "not_set": "No Establecido",
+    "characters": "caracteres",
     "hp": "PV",
+    "hit_points": "Puntos de Golpe",
+    "max_hp": "PV Máximo",
     "stress": "Estrés",
+    "max_stress": "Estrés Máximo",
     "evasion": "Evasión",
     "armor": "Armadura",
     "defense": "Defensa",
+    "preview": "Vista Previa",
+    "card_footer": "Compatible con Daggerheart. Daggerheart.com",
+    "download_card": "Descargar Carta",
+    "print_card": "Imprimir Carta",
+    "generating": "Generando...",
+    "official": "Oficial",
+    "community": "Comunidad",
+    "created": "Creado",
+    "updated": "Actualizado",
+    "back_to_my_creations": "Volver a Mis Creaciones",
+    "basic_info": "Información Básica",
+    "image": "Imagen (opcional)",
+    "image_url": "URL de Imagen",
+    "image_position": "Posición de imagen",
+    "feature": "Característica",
+    "feature_name": "Nombre del Rasgo",
+    "feature_name_placeholder": "Ingresa el nombre del rasgo",
+    "feature_description": "Descripción del Rasgo",
+    "feature_description_placeholder": "Describe lo que hace este rasgo...",
+    "markdown_hint": "Soporta markdown: **negrita**, *cursiva*, y más",
+    "add_modifier": "Añadir Efecto Mecánico (Opcional)",
+    "name_too_long": "El nombre es demasiado largo (máximo 100 caracteres)",
+    "description_required": "La descripción es requerida",
+    "feature_name_required": "El nombre del rasgo es requerido",
+    "feature_description_required": "La descripción del rasgo es requerida",
+    "make_public": "Hacer público",
+    "make_public_hint": "Hacer público para permitir descargas",
+    "public_hint": "El contenido público es visible en el navegador y utilizable por otros jugadores.",
+    "private_hint": "El contenido privado solo es visible para ti.",
+    "upload_image": "Subir Imagen",
+    "use_url": "Usar URL",
+    "click_to_upload": "Haz clic para subir o arrastra y suelta",
+    "file_requirements": "JPG, PNG o WebP hasta 5MB",
+    "invalid_file_type": "Tipo de archivo inválido. Solo se permiten imágenes JPG, PNG y WebP.",
+    "file_too_large": "El archivo es demasiado grande. El tamaño máximo es 5MB.",
+    "image_load_error": "Error al cargar la imagen",
+    "image_url_placeholder": "https://ejemplo.com/imagen.png",
+    "image_url_hint": "Ingresa la URL de una imagen",
+    "save_error": "Error al guardar. Por favor, inténtalo de nuevo.",
+    "tier": "Nivel",
+    "tier_foundation": "Fundación",
+    "tier_specialization": "Especialización",
+    "tier_mastery": "Maestría",
+    "select_tier": "Seleccionar nivel",
+    "order": "Orden",
+    "order_placeholder": "Ingresa el orden",
+    "level": "Nivel",
+    "difficulty": "Dificultad",
+    "add_feature": "Añadir Rasgo",
+    "no_features": "No se han añadido rasgos todavía",
+    "feature_type": "Tipo de Rasgo",
+    "all_types": "Todos los Tipos",
+    "customize_feature_descriptions": "Personalizar Descripciones de Rasgos (Opcional)",
+    "default_description": "Por defecto",
+    "custom_flavor_text_placeholder": "Ingresa texto personalizado para {name} (deja vacío para usar el predeterminado)",
+    "no_features_available": "No hay rasgos oficiales disponibles",
+    "create_new_feature": "Crear Nuevo Rasgo",
+    "custom": "Personalizado",
+    "select_feature_type": "Seleccionar tipo de rasgo",
+    "failed_to_create_feature": "Error al crear el rasgo. Por favor, inténtalo de nuevo.",
+    "stat": "Estadística",
+    "modifier": "Modificador",
+    "fear_cost": "Coste de Miedo",
+    "fear_features_only": "Solo rasgos de miedo",
+    "visibility_label": "Visibilidad",
+    "select_class": "Seleccionar una clase",
+    "name_placeholder": "Ingresa el nombre",
+    "description_placeholder": "Ingresa la descripción",
+    "default_values": "Valores Predeterminados",
+    "default_values_hint": "Aplicar estadísticas predeterminadas recomendadas basadas en el nivel y tipo seleccionados, derivadas del contenido oficial.",
+    "apply_defaults": "Aplicar Predeterminados",
+    "types": {
+      "weapon": "arma",
+      "weapons": "armas",
+      "armor": "armadura",
+      "item": "objeto",
+      "items": "objetos",
+      "class": "clase",
+      "classes": "clases",
+      "subclass": "subclase",
+      "subclasses": "subclases",
+      "ancestry": "ascendencia",
+      "ancestries": "ascendencias",
+      "community": "comunidad",
+      "communities": "comunidades",
+      "transformation": "transformación",
+      "transformations": "transformaciones",
+      "adversary": "adversario",
+      "adversaries": "adversarios",
+      "environment": "entorno",
+      "environments": "entornos",
+      "domain": "dominio",
+      "domains": "dominios",
+      "domain_card": "carta de dominio",
+      "domain_cards": "cartas de dominio",
+      "campaign": "campaña",
+      "campaigns": "campañas",
+      "campaign_frame": "marco de campaña",
+      "campaign_frames": "marcos de campaña",
+      "character": "personaje",
+      "characters": "personajes",
+      "share": "compartido",
+      "shares": "compartidos",
+      "api_key": "clave API",
+      "api_keys": "claves API",
+      "invitation": "invitación",
+      "invitations": "invitaciones",
+      "content": "contenido",
+      "equipment": "equipo"
+    },
     "navigation": {
       "menu": "Menú",
       "home": "Inicio",
@@ -97,6 +255,8 @@
       "notifications": "Notificaciones",
       "my_shares": "Mis Compartidos",
       "integrations": "Integraciones",
+      "themes": "Temas",
+      "preferences": "Preferencias",
       "account": "Cuenta"
     },
     "errors": {
@@ -108,18 +268,24 @@
       "failed_to_remove_weapon": "Error al remover arma del inventario. Por favor, inténtalo de nuevo.",
       "failed_to_equip_weapon": "Error al equipar arma. Por favor, inténtalo de nuevo.",
       "failed_to_unequip_weapon": "Error al desequipar arma. Por favor, inténtalo de nuevo.",
+      "failed_to_attach": "Error al adjuntar objeto. Por favor, inténtalo de nuevo.",
       "two_handed_secondary_error": "Las armas secundarias de dos manos no se pueden equipar.",
-      "secondary_weapon_blocked": "No puedes equipar armas secundarias mientras empuñas un arma de dos manos (a menos que tengas Entrenamiento en Combate)."
+      "secondary_weapon_blocked": "No puedes equipar armas secundarias mientras empuñas un arma de dos manos (a menos que tengas Entrenamiento en Combate).",
+      "relic_already_exists": "Ya tienes una reliquia",
+      "relic_already_exists_description": "Solo puedes llevar una reliquia a la vez. Elimina tu reliquia actual antes de agregar una nueva."
     },
     "actions": {
-        "show_details": "Mostrar detalles",
+      "show_details": "Mostrar detalles",
       "save": "Guardar",
       "cancel": "Cancelar",
       "delete": "Eliminar",
       "deleting": "Eliminando",
       "edit": "Editar",
       "add": "Añadir",
+      "adding": "Añadiendo...",
+      "attach": "Adjuntar",
       "remove": "Quitar",
+      "removing": "Eliminando...",
       "accept": "Aceptar",
       "use": "Usar",
       "equip": "Equipar",
@@ -127,11 +293,16 @@
       "create": "Crear",
       "manage": "Gestionar",
       "select": "Seleccionar",
+      "selected": "Seleccionada",
+      "search": "Buscar",
       "confirm": "Confirmar",
       "close": "Cerrar",
       "reset": "Reiniciar",
       "back": "Atrás",
       "next": "Siguiente",
+      "view": "Ver",
+      "update": "Actualizar",
+      "print": "Imprimir",
       "previous": "Anterior",
       "continue": "Continuar",
       "finish": "Finalizar",
@@ -139,10 +310,16 @@
       "sign_up": "Registrarse",
       "sign_out": "Cerrar Sesión",
       "try_again": "Intentar de Nuevo",
+      "clear": "Limpiar",
+      "customize": "Personalizar",
       "create_character": "Crear Personaje",
       "change": "Cambiar",
       "click_to_add": "Haz clic para agregar",
-      "create_new_character": "Crear Nuevo Personaje"
+      "create_new_character": "Crear Nuevo Personaje",
+      "hide": "Ocultar",
+      "show": "Mostrar",
+      "expand": "Expandir",
+      "collapse": "Contraer"
     },
     "states": {
       "loading": "Cargando...",
@@ -151,9 +328,55 @@
       "deleting": "Eliminando...",
       "creating": "Creando...",
       "updating": "Actualizando...",
+      "uploading": "Subiendo",
       "error": "Ocurrió un error inesperado",
       "success": "Éxito",
-      "beta": "BETA"
+      "beta": "BETA",
+      "active": "Activo",
+      "expired": "Expirado",
+      "attached": "Adjuntado"
+    },
+    "visibility": {
+      "public": "Público",
+      "private": "Privado"
+    },
+    "columns": {
+      "actions": "Acciones",
+      "visibility": "Visibilidad",
+      "status": "Estado",
+      "category": "Categoría",
+      "info": "Información",
+      "activity": "Actividad"
+    },
+    "filters": {
+      "all_tiers": "Todos los Niveles",
+      "all_types": "Todos los Tipos",
+      "all_categories": "Todas las Categorías",
+      "all_content": "Todo el Contenido",
+      "all_features": "Todas las Características",
+      "official_only": "Solo Oficial",
+      "community_only": "Solo Comunidad",
+      "filter_by_tier": "Filtrar por nivel",
+      "filter_by_type": "Filtrar por tipo",
+      "filter_by_category": "Filtrar por categoría",
+      "filter_by_domain": "Filtrar por dominio",
+      "filter_by_feature": "Filtrar por característica",
+      "content_type": "Tipo de Contenido",
+      "clear_filters": "Limpiar Filtros"
+    },
+    "sort": {
+      "sort_by": "Ordenar por",
+      "most_recent": "Más Recientes",
+      "most_popular": "Más Populares",
+      "oldest": "Más Antiguos",
+      "name_az": "Nombre (A-Z)",
+      "name_za": "Nombre (Z-A)",
+      "recently_added": "Agregados Recientemente",
+      "recently_updated": "Actualizados Recientemente",
+      "recently_created": "Creados Recientemente"
+    },
+    "confirmations": {
+      "delete": "¿Estás seguro de que quieres eliminar {name}? Esta acción no se puede deshacer."
     },
     "fields": {
       "character_name": {
@@ -214,7 +437,7 @@
       "placeholder": "Introduce tu búsqueda..."
     },
     "wizard_header": {
-      "step_progress": "Paso {current} de {total}",
+      "step_of": "Paso {current} de {total}",
       "completion": "{percentage}% Completado"
     },
     "beta": "BETA",
@@ -225,7 +448,10 @@
     "betaContentToggle": "Mostrar Contenido Beta",
     "voidContentWarning": "Este contenido es de la expansión El Vacío y puede tener balance o mecánicas diferentes.",
     "voidContentToggle": "Mostrar Contenido del Vacío",
-    "theVoid": "El Vacío"
+    "theVoid": "El Vacío",
+    "by": "por",
+    "sortBy": "Ordenar por",
+    "clear": "Limpiar"
   },
   "auth": {
     "logged_in": "Conectado",
@@ -298,23 +524,24 @@
       "game_master": "Director de Juego",
       "player": "Jugador"
     },
+    "characters": {
+      "gm_view": "Vista del Director de Juego"
+    },
     "list": {
-      "loading": "Cargando campañas...",
       "error_title": "Algo salió mal",
       "no_campaigns_title": "No se encontraron campañas",
       "no_campaigns_description": "Comienza creando tu primera campaña o únete a una existente.",
       "create_first": "Crea tu Primera Campaña",
       "owned_title": "Mis Campañas ({count})",
       "create_button": "Crear Campaña",
-      "no_description": "No hay descripción disponible",
       "joined_title": "Campañas en las que Participas ({count})",
       "delete_campaign_confirm": "¿Estás seguro de que quieres eliminar '{name}'? Esta acción no se puede deshacer y eliminará todos los datos de la campaña, personajes y notas.",
       "delete_confirm_text": "Eliminar Campaña",
       "delete_cancel_text": "Cancelar",
-      "delete_loading_text": "Eliminando..."
+      "delete_loading_text": "Eliminando...",
+      "limit_reached": "Puedes tener hasta 5 personajes y campañas en total. Elimina un personaje o campaña para crear más, o únete a campañas ilimitadas como jugador."
     },
     "detail": {
-      "loading": "Cargando campaña...",
       "not_found_title": "Campaña no encontrada",
       "header_alt": "Encabezado de {name}",
       "edit_title": "Editar Campaña",
@@ -322,6 +549,8 @@
       "title_label": "Título",
       "title_placeholder": "Título de la campaña",
       "description_placeholder": "Describe tu campaña",
+      "public_toggle_label": "Compartir Marco de Campaña Públicamente",
+      "public_toggle_description": "Permitir que otros descubran y usen este marco de campaña como plantilla en el taller",
       "invite_player": "Invitar Jugador",
       "leave_campaign": "Abandonar Campaña",
       "show_details": "Mostrar Detalles",
@@ -332,14 +561,12 @@
       "playing_as": "Jugando como",
       "select_character_placeholder": "Selecciona un personaje",
       "delete_campaign": "Eliminar Campaña",
-      "delete_campaign_confirm": "¿Estás seguro de que quieres eliminar '{name}'? Esta acción no se puede deshacer y eliminará todos los datos de la campaña, personajes y notas.",
+      "delete_warning": "Una vez eliminada, esta campaña no se puede recuperar.",
+      "not_authorized": "No tienes autorización para editar esta campaña.",
       "notes_title": "Notas de Campaña",
       "add_note": "Añadir Nota",
       "view_character": "Ver",
       "add_display_name": "Añadir un nombre para mostrar",
-      "delete_confirm_text": "Eliminar Campaña",
-      "delete_cancel_text": "Cancelar",
-      "delete_loading_text": "Eliminando...",
       "leave_confirm": "¿Estás seguro de que quieres abandonar esta campaña? Esta acción no se puede deshacer.",
       "session_expired": "Tu sesión ha expirado. Por favor, inicia sesión de nuevo e inténtalo de nuevo.",
       "upload_image_failed": "Error al subir la imagen",
@@ -350,11 +577,9 @@
       "equipment_add_failed": "Error al añadir equipamiento al personaje",
       "shared_equipment": {
         "title": "Equipamiento Compartido",
-        "loading": "Cargando equipamiento...",
         "empty": "Aún no hay equipamiento compartido",
         "empty_description": "Comparte equipamiento personalizado desde tu Taller",
         "weapons": "Armas",
-        "armor": "Armaduras",
         "items": "Objetos",
         "remove_from_campaign": "Eliminar de la campaña",
         "add": "Añadir",
@@ -364,7 +589,237 @@
         "remove_armor": "Eliminar armadura de la campaña",
         "remove_item": "Eliminar objeto de la campaña",
         "auth_required": "Autenticación requerida",
-        "load_failed": "Error al cargar el equipamiento"
+        "load_failed": "Error al cargar el equipamiento",
+        "hidden": "Oculto",
+        "toggle_failed": "Error al cambiar la visibilidad",
+        "add_equipment": "Añadir Equipamiento"
+      },
+      "share_equipment_modal": {
+        "title": "Compartir Equipamiento con la Campaña",
+        "description": "Selecciona equipamiento para compartir con esta campaña. Los jugadores podrán añadir el equipamiento compartido a sus personajes.",
+        "content_source": "Fuente de Contenido",
+        "search_placeholder": "Buscar tu equipamiento...",
+        "empty": "Aún no tienes equipamiento de este tipo.",
+        "create_in_workshop": "Crear en el Taller →",
+        "share_button": "Compartir con la Campaña",
+        "share_failed": "Error al compartir equipamiento. Por favor, inténtalo de nuevo."
+      },
+      "loot_generator": {
+        "title": "Generador de Botín Aleatorio",
+        "type_loot": "Botín",
+        "type_consumable": "Consumible",
+        "rarity": "Rareza",
+        "rarity_common": "Común",
+        "rarity_uncommon": "Poco Común",
+        "rarity_rare": "Raro",
+        "rarity_legendary": "Legendario",
+        "dice_option": "Opción de Dados",
+        "quantity": "Cantidad",
+        "items_range": "objetos (1-20)",
+        "generating": "Generando...",
+        "generate_loot": "Generar Botín",
+        "generated_items": "Objetos Generados ({count})",
+        "add_all_to_character": "Agregar Todo al Personaje",
+        "add_all_to_shared_equipment": "Agregar Todo al Equipamiento Compartido",
+        "add_to_character": "Agregar al Personaje",
+        "add_to_shared": "Agregar a Compartido",
+        "added": "Agregado",
+        "added_to_shared_tooltip": "Agregado al equipamiento compartido",
+        "roll": "Tirada",
+        "generation_mode": "Modo de Generación",
+        "mode_roll": "Tirar",
+        "mode_manual": "Selección Manual",
+        "manual_pick": "Seleccionar Objetos",
+        "empty_state": "Selecciona una rareza y haz clic en \"Generar Botín\" para crear objetos aleatorios.",
+        "empty_state_results": "Los objetos generados aparecerán aquí",
+        "manual_pick_modal": {
+          "title": "Seleccionar Objetos de Botín",
+          "search_placeholder": "Buscar objetos...",
+          "add_selected": "Añadir {count} Objeto(s)"
+        }
+      }
+    },
+    "tabs": {
+      "information": "Información",
+      "session": "Sesión",
+      "encounters": "Encuentros",
+      "files": "Archivos Compartidos",
+      "loot": "Generador de Botín"
+    },
+    "info": {
+      "about": "Acerca de",
+      "campaign_frame": "Marco de Campaña",
+      "members": "Miembros",
+      "playing": "Jugando",
+      "remove_member": "Eliminar Jugador",
+      "remove_member_title": "Eliminar Jugador de la Campaña",
+      "remove_member_confirm": "¿Estás seguro de que deseas eliminar a {name} de esta campaña? Perderá acceso a la campaña y su personaje será desvinculado.",
+      "pregen_characters": {
+        "title": "Personajes Pre-generados",
+        "subtitle": "Personajes disponibles para que los jugadores reclamen al unirse",
+        "no_pregen_characters": "No hay personajes pregen disponibles",
+        "no_pregen_characters_description": "Agrega personajes que los jugadores puedan elegir al unirse a esta campaña.",
+        "claim": "Reclamar Personaje",
+        "claim_description": "Este personaje será tuyo",
+        "remove": "Eliminar de la Campaña",
+        "remove_confirm": "¿Estás seguro de que deseas eliminar este personaje pregen de la campaña?",
+        "add_success": "Personaje agregado como pregen",
+        "remove_success": "Personaje pregen eliminado",
+        "claim_success": "Personaje reclamado exitosamente",
+        "select_character_to_add": "Selecciona un personaje de tu colección para agregarlo como personaje pregen para esta campaña.",
+        "select_character_first": "Por favor selecciona un personaje primero",
+        "no_characters_available": "No tienes personajes disponibles para agregar como pregen.",
+        "claiming": "Reclamando...",
+        "load_failed": "Error al cargar personajes pregen",
+        "add_failed": "Error al agregar personaje como pregen",
+        "claim_failed": "Error al reclamar personaje",
+        "remove_failed": "Error al eliminar personaje pregen"
+      }
+    },
+    "files": {
+      "title": "Archivos compartidos",
+      "description": "Archivos compartidos por el Director de Juego con la campaña. Haz clic en una imagen para verla a tamaño completo.",
+      "upload": "Subir archivo",
+      "upload_hint": "Imágenes (JPEG, PNG, WebP, GIF) y PDF, máx. 10MB",
+      "uploading": "Subiendo…",
+      "upload_success": "Archivo subido",
+      "upload_error": "Error al subir el archivo",
+      "no_files": "Aún no hay archivos compartidos",
+      "no_files_description": "El Director de Juego puede subir imágenes y PDF para compartir con el grupo.",
+      "delete": "Eliminar",
+      "delete_confirm": "¿Eliminar este archivo de la campaña?",
+      "delete_success": "Archivo eliminado",
+      "delete_error": "Error al eliminar el archivo",
+      "download": "Descargar",
+      "view_full": "Ver tamaño completo",
+      "rename": "Renombrar",
+      "rename_title": "Nombre de este archivo",
+      "rename_placeholder": "Introduce un nombre para mostrar",
+      "rename_success": "Archivo renombrado",
+      "rename_error": "Error al renombrar el archivo"
+    },
+    "session": {
+      "fear": "Miedo",
+      "fear_description": "Rastrea la tensión y el peligro creciente a lo largo de tu campaña. El DJ ajusta este valor según los eventos narrativos.",
+      "fear_table": {
+        "title": "Tabla de Miedo",
+        "category": "Categoría",
+        "description": "Descripción",
+        "fear": "Miedo",
+        "incidental": "Incidental",
+        "incidental_desc": "Una charla entre PJs después de una escena emocionalmente intensa; recopilar información; reabastecerse en un mercado local; descansar durante el tiempo muerto.",
+        "minor": "Menor",
+        "minor_desc": "Una secuencia de viaje; una escaramuza menor que introduce nuevos enemigos o señala problemas futuros.",
+        "standard": "Estándar",
+        "standard_desc": "Una batalla sustancial con un objetivo notable; viaje peligroso que pone a prueba fuerza e ingenio; un encuentro social tenso buscando información crucial o ayuda.",
+        "major": "Mayor",
+        "major_desc": "Una gran batalla con un adversario Solo o Líder; una escena que define al personaje con un cambio significativo en su historia personal (como revelación, crecimiento y traición).",
+        "climactic": "Climático",
+        "climactic_desc": "Un enfrentamiento importante con el villano de un arco argumental; una batalla épica; un duelo judicial para determinar el destino de un PNJ importante."
+      },
+      "notes": "Notas de Campaña",
+      "add_note": "Agregar Nota",
+      "equipment": "Equipo Compartido",
+      "no_character_selected": "Sin personaje seleccionado",
+      "no_members": "Aún no hay miembros en esta campaña",
+      "playing_as": "Jugando como",
+      "set_display_name": "Establecer nombre para mostrar",
+      "column": "Columna {number}",
+      "remove_column": "Eliminar columna",
+      "add_column": "Agregar Columna",
+      "reset_layout": "Restablecer",
+      "undo": "Deshacer",
+      "done_editing": "Listo",
+      "edit_layout": "Editar Diseño",
+      "notifications": {
+        "fear_updated": "Miedo actualizado a {value}",
+        "countdowns_updated": "Contadores actualizados",
+        "layout_updated": "Diseño actualizado",
+        "session_layout_updated": "Diseño de sesión actualizado",
+        "encounter_layout_updated": "Diseño de encuentro actualizado"
+      },
+      "drop_elements_here": "Suelta elementos aquí",
+      "make_double": "Hacer doble ancho",
+      "make_single": "Hacer ancho simple",
+      "add_section": "Agregar Sección",
+      "layout_elements": "Elementos de Diseño",
+      "core": "Principal",
+      "players": "Jugadores",
+      "no_players": "Ningún jugador se ha unido a esta campaña todavía.",
+      "active_encounter": "Encuentro Activo",
+      "no_active_encounter": "Sin encuentro activo",
+      "no_active_encounter_hint": "Inicia un encuentro desde la pestaña de Encuentros para mostrarlo aquí.",
+      "visibility": {
+        "gm_only": "Solo DJ",
+        "visible_to_players": "Visible para Jugadores"
+      },
+      "click_to_expand": "Clic para expandir",
+      "gm_sections": "Secciones de Referencia del DJ",
+      "countdowns": {
+        "title": "Cuenta Atrás",
+        "add": "Agregar Cuenta Atrás",
+        "create": "Crear Cuenta Atrás",
+        "edit": "Editar Cuenta Atrás",
+        "name_label": "Nombre",
+        "name_placeholder": "ej., Llegan los Guardias de la Ciudad",
+        "type_label": "Tipo",
+        "type_standard": "Estándar",
+        "type_consequence": "Consecuencia",
+        "type_progress": "Progreso",
+        "initial_value_label": "Valor Inicial",
+        "initial_value_placeholder": "Valor inicial de la cuenta atrás",
+        "current_value_label": "Valor Actual",
+        "current_value_placeholder": "Valor actual de la cuenta atrás",
+        "description_label": "Descripción",
+        "description_placeholder": "¿Qué está rastreando esta cuenta atrás?",
+        "effect_label": "Efecto (cuando la cuenta atrás llega a 0)",
+        "effect_placeholder": "¿Qué sucede cuando esta cuenta atrás llega a 0?",
+        "empty": "Aún no hay cuentas atrás. Crea una para rastrear eventos próximos.",
+        "info": {
+          "title": "Acerca de las Cuentas Atrás",
+          "description": "Las cuentas atrás representan un período de tiempo o serie de eventos que preceden a un efecto futuro. Comienzan en un valor específico y se reducen cuando avanzan. Su efecto se activa cuando la cuenta atrás llega a 0."
+        },
+        "fear_table": {
+          "title": "Tabla de Miedo"
+        }
+      },
+      "dice_rolls": {
+        "title": "Registro de Tiradas de Dados",
+        "empty": "Aún no hay tiradas de dados. ¡Tira algunos dados para verlos aquí!",
+        "rolled": "tiró",
+        "with": "con",
+        "visible": "Visible",
+        "hidden": "Oculto"
+      },
+      "connections": {
+        "title": "Conexiones de Personajes",
+        "empty": "Aún no hay conexiones de personajes",
+        "no_connections": "Sin conexiones"
+      }
+    },
+    "actions": {
+      "menu": "Acciones",
+      "leave_campaign": "Abandonar Campaña",
+      "leave_campaign_title": "Abandonar Campaña",
+      "leave_campaign_confirm": "¿Estás seguro de que quieres abandonar \"{name}\"? Perderás acceso a esta campaña y tu personaje será desvinculado."
+    },
+    "create": {
+      "page_title": "Crear Campaña",
+      "title": "Crear Nueva Campaña",
+      "subtitle": "Configura tu nueva campaña de Daggerheart e invita a jugadores a unirse",
+      "name_label": "Nombre de la Campaña",
+      "name_placeholder": "Introduce el nombre de la campaña",
+      "description_label": "Descripción",
+      "description_placeholder": "Describe tu campaña (opcional)",
+      "header_image_label": "Imagen de Encabezado de la Campaña",
+      "campaign_frame_title": "Detalles del Marco de Campaña",
+      "create_button": "Crear Campaña",
+      "errors": {
+        "name_required": "El nombre de la campaña es obligatorio",
+        "name_too_long": "El nombre de la campaña debe tener 100 caracteres o menos",
+        "description_too_long": "La descripción debe tener 1000 caracteres o menos",
+        "image_upload_failed": "Error al subir la imagen. Por favor, inténtalo de nuevo.",
+        "creation_failed": "Error al crear la campaña. Por favor, inténtalo de nuevo."
       }
     },
     "invitations": {
@@ -381,6 +836,8 @@
       "go_home": "Ir al Inicio",
       "accepted_title": "¡Bienvenido a la Campaña!",
       "accepted_message": "Te has unido exitosamente a \"{name}\"",
+      "already_member_title": "Ya eres miembro",
+      "already_member_message": "Ya eres miembro de \"{name}\". Ve a la campaña para gestionar tu personaje.",
       "view_campaign": "Ver Campaña",
       "campaign_invitation_title": "Invitación a la Campaña",
       "invited_subtitle": "¡Has sido invitado a unirte a una campaña!",
@@ -389,9 +846,14 @@
       "sign_in_required": "Debes iniciar sesión para aceptar esta invitación.",
       "sign_in_to_accept": "Iniciar Sesión para Aceptar",
       "join_question": "¿Te gustaría unirte a esta campaña?",
+      "character_selection": "Selección de Personaje",
+      "choose_how_to_join": "Elige cómo quieres unirte a esta campaña",
+      "pick_pregen": "Elegir un Personaje Pre-generado",
+      "create_new": "Crear Tu Propio Personaje",
+      "available_characters": "Personajes Disponibles",
+      "no_pregen_available": "No hay personajes pregen disponibles",
       "accepting": "Aceptando...",
       "declining": "Rechazando...",
-      "loading": "Cargando invitaciones...",
       "subtitle": "Gestiona tus invitaciones de campaña y únete a nuevas aventuras.",
       "pending_section_title": "Invitaciones Pendientes ({count})",
       "accept_all": "Aceptar Todas",
@@ -402,8 +864,7 @@
         "campaign": "Campaña",
         "invited_player": "Jugador Invitado",
         "status": "Estado",
-        "sent": "Enviado",
-        "actions": "Acciones"
+        "sent": "Enviado"
       },
       "empty_title": "Sin invitaciones",
       "empty_description": "No tienes invitaciones pendientes o enviadas en este momento.",
@@ -427,6 +888,166 @@
         "accept_all": "¿Seguro que quieres aceptar las {count} invitaciones pendientes?",
         "decline_all": "¿Seguro que quieres rechazar las {count} invitaciones pendientes?"
       }
+    },
+    "encounters": {
+      "title": "Encuentros",
+      "back_to_list": "Volver a Encuentros",
+      "create_encounter": "Crear Encuentro",
+      "edit_encounter": "Editar Encuentro",
+      "create_content": "Crear Contenido",
+      "create_content_hint": "Crea adversarios y entornos en el Taller para usar en tus encuentros:",
+      "add_content_hint": "Después de crear el encuentro, puedes añadir adversarios y entornos desde sus respectivas páginas de vista en el Taller.",
+      "empty_title": "Aún No Hay Encuentros",
+      "empty_description": "Crea un encuentro para organizar adversarios y entornos para tus sesiones.",
+      "name": "Nombre del Encuentro",
+      "name_placeholder": "ej., Entrada de la Mina Abandonada",
+      "description_placeholder": "Describe la configuración del encuentro...",
+      "environment": "Entorno",
+      "no_environment": "Sin entorno",
+      "environment_hint": "Opcional: Selecciona un entorno para este encuentro.",
+      "features": "características",
+      "adversaries": "Adversarios",
+      "scene": "Escena",
+      "add_adversary": "Añadir Adversario",
+      "add_to_encounter": "Añadir a Encuentro",
+      "select_adversary": "Seleccionar Adversario",
+      "choose_adversary": "Elige un adversario...",
+      "select_campaign": "Seleccionar Campaña",
+      "choose_campaign": "Elige una campaña...",
+      "select_encounter": "Seleccionar Encuentro",
+      "choose_encounter": "Elige un encuentro...",
+      "no_campaigns": "Aún no tienes ninguna campaña.",
+      "go_to_campaigns": "Ir a Campañas",
+      "go_to_encounters": "Ir a Encuentros",
+      "no_encounters_in_campaign": "Esta campaña aún no tiene encuentros.",
+      "create_new_encounter": "Crear Nuevo Encuentro",
+      "adversary_added": "¡Adversario añadido al encuentro!",
+      "environment_added": "¡Entorno añadido al encuentro!",
+      "will_replace_environment": "Esto reemplazará el entorno actual de este encuentro.",
+      "add_failed": "Error al añadir al encuentro.",
+      "quantity": "Cantidad",
+      "add": "Añadir",
+      "active": "Activo",
+      "activate": "Iniciar Encuentro",
+      "deactivate": "Finalizar Encuentro",
+      "start_encounter": "Iniciar Encuentro",
+      "end_encounter": "Finalizar Encuentro",
+      "description": "Descripción",
+      "view_description": "Ver descripción",
+      "hidden": "Oculto",
+      "visible_to_players": "Visible para Jugadores",
+      "hide_from_players": "Ocultar de Jugadores",
+      "show_to_players": "Mostrar a Jugadores",
+      "creatures": "criaturas",
+      "creature": "criatura",
+      "no_adversaries": "No hay adversarios en este encuentro.",
+      "no_environment_set": "Haz clic para añadir entorno",
+      "columns_label": "Columnas",
+      "columns_auto": "Auto",
+      "add_adversary_hint": "Añade adversarios desde el Taller viendo un adversario y haciendo clic en 'Añadir a Encuentro'.",
+      "add_environment_hint": "Añade un entorno desde el Taller viendo un entorno y haciendo clic en 'Añadir a Encuentro'.",
+      "activate_to_track": "Activa el encuentro para rastrear HP y estrés individual de cada adversario.",
+      "view_encounter": "Ver",
+      "add_environment": "Añadir Entorno",
+      "set_environment": "Establecer Entorno",
+      "remove_environment": "Quitar Entorno",
+      "no_adversaries_available": "No hay adversarios disponibles. Crea uno en el Taller primero.",
+      "no_environments_available": "No hay entornos disponibles. Crea uno en el Taller primero.",
+      "all_tiers": "Todos los Niveles",
+      "all_types": "Todos los Tipos",
+      "health_tracking": "Seguimiento de Salud",
+      "defeated": "Derrotado",
+      "defeat": "Derrotar",
+      "revive": "Revivir",
+      "notes_placeholder": "Añade notas para este adversario...",
+      "limit_reached": "Has alcanzado el máximo de {max} encuentros por campaña. Elimina un encuentro para crear más.",
+      "customize_for_encounter": "Personalizar para este encuentro",
+      "overrides_encounter_only": "Estos cambios solo se aplican a este encuentro.",
+      "override_name": "Nombre",
+      "override_hp": "PV",
+      "override_stress": "Estrés",
+      "override_tier": "Nivel",
+      "override_difficulty": "Dificultad",
+      "override_description": "Descripción",
+      "override_thresholds_major": "Umbral Mayor",
+      "override_thresholds_severe": "Umbral Grave",
+      "override_attack_modifier": "Modificador de Ataque",
+      "override_standard_attack": "Ataque Estándar",
+      "override_standard_attack_name": "Nombre del Ataque",
+      "override_standard_attack_range": "Alcance",
+      "override_standard_attack_damage": "Daño",
+      "override_features": "Rasgos",
+      "override_impulses": "Impulsos",
+      "override_potential_adversaries": "Adversarios Potenciales",
+      "customize_adversary": "Personalizar Adversario",
+      "customize_environment": "Personalizar Entorno",
+      "stat_block": "Bloque de Estadísticas",
+      "expand_all": "Expandir Todo",
+      "collapse_all": "Contraer Todo",
+      "damage_amount": "Cantidad",
+      "apply_damage": "Daño",
+      "apply_heal": "Curar"
+    },
+    "frame": {
+      "title": "Marco de Campaña",
+      "create": "Crear Marco de Campaña",
+      "workshopTitle": "Marcos de Campaña",
+      "workshopDescription": "Explora y usa marcos de campaña creados por la comunidad. ¡Encuentra inspiración para tu próxima aventura!",
+      "searchPlaceholder": "Buscar marcos de campaña...",
+      "noFramesFound": "No se encontraron marcos de campaña",
+      "notFound": "Marco de campaña no encontrado",
+      "useAsTemplate": "Usar como Plantilla",
+      "basicInfo": "Información Básica",
+      "pitch": "Presentación",
+      "pitchPlaceholder": "Una breve presentación para los jugadores...",
+      "tone": "Tono y Temas",
+      "tonePlaceholder": "Describe el tono, atmósfera, temas y referencias culturales...",
+      "background": "Trasfondo",
+      "backgroundPlaceholder": "Resumen del trasfondo de la campaña...",
+      "complexity": "Complejidad",
+      "settingElements": "Elementos del Escenario",
+      "communities": "Comunidades",
+      "communitiesEmpty": "Aún no hay comunidades definidas",
+      "ancestries": "Ascendencias",
+      "ancestriesEmpty": "Aún no hay ascendencias definidas",
+      "classes": "Clases",
+      "classesEmpty": "Aún no hay clases definidas",
+      "distinctions": "Distinciones Únicas del Escenario",
+      "distinctionsEmpty": "Aún no hay distinciones definidas",
+      "principles": "Principios Orientadores",
+      "playerPrinciples": "Principios de los Jugadores",
+      "playerPrinciplesEmpty": "Aún no hay principios de jugadores definidos",
+      "gmPrinciples": "Principios del DJ",
+      "gmPrinciplesEmpty": "Aún no hay principios del DJ definidos",
+      "player_principles": "Principios de los Jugadores",
+      "gm_principles": "Principios del DJ",
+      "campaignDetails": "Detalles de la Campaña",
+      "incitingIncident": "Incidente Inicial",
+      "inciting_incident": "Incidente Inicial",
+      "incitingIncidentPlaceholder": "Describe el incidente que inicia la campaña...",
+      "specialMechanics": "Mecánicas Especiales",
+      "special_mechanics": "Mecánicas Especiales",
+      "specialMechanicsPlaceholder": "Describe las mecánicas especiales a usar durante la campaña...",
+      "sessionZeroQuestions": "Preguntas de la Sesión Cero",
+      "session_zero_questions": "Preguntas de la Sesión Cero",
+      "sessionZeroQuestionsPlaceholder": "Preguntas a considerar durante la sesión cero...",
+      "additional_details": "Detalles Adicionales",
+      "noEntries": "Aún no hay entradas",
+      "entryTitle": "Título de la entrada",
+      "entryDescription": "Descripción de la entrada"
+    },
+    "complexity": {
+      "none": "No definida",
+      "low": "Complejidad Baja - Escenario de fantasía familiar",
+      "medium": "Complejidad Media - Algunas mecánicas o elementos únicos",
+      "high": "Complejidad Alta - Mecánicas caseras extensas y únicas"
+    },
+    "name": "Nombre de la Campaña",
+    "namePlaceholder": "Ingresa un nombre para tu campaña..."
+  },
+  "campaign": {
+    "equipment": {
+      "adding": "Añadiendo..."
     }
   },
   "character": {
@@ -445,9 +1066,26 @@
         "placeholder": "Principio {number}"
       }
     },
+    "warlock": {
+      "patron": {
+        "title": "Información del Patrón",
+        "name": "Nombre del Patrón",
+        "name_placeholder": "Ingresa el nombre del patrón",
+        "spheres": "Esferas de Influencia",
+        "sphere_placeholder": "Esfera {number} (ej., Naturaleza y Travesura)",
+        "add_sphere": "Añadir Esfera",
+        "spent_favor": "Favor Gastado"
+      },
+      "favor": {
+        "title": "Favor"
+      }
+    },
     "compact": {
       "toggle_to_compact": "Cambiar a Vista Compacta",
       "toggle_to_regular": "Cambiar a Vista Regular"
+    },
+    "print": {
+      "download_pdf": "Descargar PDF"
     },
     "mixed": "Mixta",
     "transformation": "Transformación",
@@ -544,9 +1182,8 @@
       },
       "saving": "Guardando cambios...",
       "tabs": {
-        "basic": "Básico",
-        "background": "Detalle",
-        "experiences": "Experiencia",
+        "details": "Detalles",
+        "experiences": "Crecimiento",
         "core": "Núcleo"
       },
       "attributes": {
@@ -565,6 +1202,16 @@
           "warning": "Esto reemplazará tus características de subclase. ¿Estás seguro de que quieres continuar?"
         }
       },
+      "domains": {
+        "title": "Editar Dominios",
+        "warning_title": "Opción Avanzada",
+        "warning_content": "Advertencia: Los dominios personalizados no siguen la configuración estándar del juego. Las cartas de dominio de los dominios eliminados se eliminarán automáticamente.",
+        "class_domains": "Dominios Predeterminados de la Clase",
+        "primary_domain": "Dominio Primario {n}",
+        "multiclass_domain": "Dominio de Clase Múltiple",
+        "cards_to_remove": "Cartas de Dominio a Eliminar",
+        "cards_to_remove_description": "{count} carta(s) de dominio se eliminarán de dominios que ya no están disponibles."
+      },
       "heritage": {
         "title": "Editar Herencia",
         "info": {
@@ -572,13 +1219,38 @@
           "content": "Puedes cambiar la ascendencia y comunidad de tu personaje. Esto actualizará tu información de herencia."
         }
       },
+      "scars": {
+        "title": "Editar Cicatrices",
+        "warning_title": "Advertencia",
+        "warning_content": "Las cicatrices reducen permanentemente tu Esperanza máxima. Cada cicatriz tacha un espacio de Esperanza que no puede usarse.",
+        "input_label": "Número de Cicatrices",
+        "input_hint": "Introduce un valor entre 0 y {max}"
+      },
+      "stats": {
+        "title": "Editar Estadísticas",
+        "info": {
+          "title": "Edición de Estadísticas",
+          "content": "Edita las estadísticas base de tu personaje (PV, Estrés, Evasión). Las bonificaciones de avance de espacios de PV, espacios de estrés y aumentos de evasión se aplican automáticamente sobre estos valores base."
+        },
+        "advancement_note": "Base {bonus} + {final} de avances = {final}"
+      },
       "features": {
         "removed": "Características Eliminadas",
         "added": "Características Añadidas"
       },
       "core": {
         "info_title": "Guardado Individual",
-        "info_content": "Cada sección en la pestaña Núcleo del Personaje se guarda inmediatamente cuando haces clic en Editar y confirmas los cambios."
+        "info_content": "Cada sección en la pestaña Núcleo del Personaje se guarda inmediatamente cuando haces clic en Editar y confirmas los cambios.",
+        "jump_to": "Ir a",
+        "sections": {
+          "attributes": "Atributos",
+          "subclass": "Subclase",
+          "heritage": "Herencia",
+          "domain_cards": "Cartas de Dominio",
+          "scars": "Cicatrices",
+          "currency": "Moneda",
+          "massive_damage": "Daño Masivo"
+        }
       },
       "sections": {
         "background": {
@@ -586,7 +1258,8 @@
         },
         "attributes": {
           "title": "Atributos del Personaje",
-          "description": "Edita los modificadores de atributos de tu personaje. Los seis atributos deben asignarse con la distribución estándar: +2, +1, +1, +0, +0, -1."
+          "description": "Edita los modificadores de atributos de tu personaje. Los seis atributos deben asignarse con la distribución estándar: +2, +1, +1, +0, +0, -1.",
+          "no_attributes": "No hay atributos disponibles. Por favor, asegúrate de que tu personaje tenga atributos asignados."
         },
         "subclass": {
           "title": "Subclase",
@@ -596,9 +1269,41 @@
             "content": "Cambiar tu subclase reemplazará las características de tu subclase actual con las características de la nueva subclase. Tus características de clase permanecerán sin cambios."
           }
         },
+        "domains": {
+          "title": "Dominios",
+          "description": "Sobrescribe los dominios de tu personaje. Esta es una opción avanzada que no sigue la configuración estándar del juego.",
+          "current_domains": "Dominios Actuales",
+          "custom_warning": "Los dominios personalizados están activos (no se usan los predeterminados de la clase)",
+          "class_domains": "Dominios Predeterminados de la Clase"
+        },
         "heritage": {
           "title": "Herencia",
           "description": "Edita la ascendencia y comunidad de tu personaje."
+        },
+        "scars": {
+          "title": "Cicatrices",
+          "description": "Las cicatrices son marcas permanentes de salvaciones de muerte fallidas que reducen tu Esperanza máxima.",
+          "current": "Cicatrices Actuales",
+          "effective_hope": "Esperanza Máxima Efectiva"
+        },
+        "currency": {
+          "title": "Configuración de Moneda",
+          "description": "Configura cómo tu personaje rastrea el oro y la moneda.",
+          "use_coins": "Habilitar Monedas",
+          "use_coins_description": "Añadir monedas como la unidad de moneda más pequeña (10 monedas = 1 puñado)",
+          "hierarchy_with_coins": "Moneda: Monedas → Puñados → Bolsas → Cofre",
+          "hierarchy_default": "Moneda: Puñados → Bolsas → Cofre"
+        },
+        "massive_damage": {
+          "title": "Daño Masivo (Regla Opcional)",
+          "description": "Habilita la regla opcional de Daño Masivo para este personaje.",
+          "enable": "Habilitar Daño Masivo",
+          "enable_description": "Si un personaje recibe daño igual al doble de su umbral Mayor, marca 4 PV en lugar de 3.",
+          "rule_explanation": "Cuando está habilitado, aparecerá un cuarto botón de umbral de daño. El daño igual al doble del umbral Mayor marca 4 PV."
+        },
+        "stats": {
+          "title": "Estadísticas del Personaje",
+          "description": "Edita las estadísticas base de tu personaje (PV, Estrés, Evasión). Las bonificaciones de avance se aplican automáticamente sobre estos valores base."
         },
         "personality": {
           "title": "Personalidad y Rasgos",
@@ -688,7 +1393,13 @@
       "create": "Crear Personaje"
     },
     "class_selection": {
-      "title": "Elige tu Clase y Características",
+      "title": "Elige tu Clase",
+      "stats": {
+        "base_hp": "PV Base"
+      },
+      "domains": {
+        "title": "Dominios de Clase"
+      },
       "info": {
         "title": "Selección de Clase",
         "content": "Selecciona la clase que define las habilidades de tu personaje y su rol en el grupo. Cada clase ofrece especializaciones y características únicas para personalizar tu estilo de juego."
@@ -702,6 +1413,16 @@
         "subclass_info": {
           "title": "Características de Subclase",
           "content": "Tu especialización {subclass} otorga estas habilidades únicas.{spellcast}"
+        }
+      },
+      "selection_summary": {
+        "complete": {
+          "title": "Selección de Clase Completa",
+          "content": "Todas las características requeridas de clase y subclase han sido seleccionadas. Puedes continuar al siguiente paso."
+        },
+        "incomplete": {
+          "title": "Selección de Clase Incompleta",
+          "content": "Por favor, realiza todas las selecciones requeridas para las características de tu clase y subclase antes de continuar."
         }
       }
     },
@@ -769,7 +1490,8 @@
       "mixed_ancestry": {
         "label": "MIX",
         "description": "Una herencia mixta que combina rasgos de {first} y {second}."
-      }
+      },
+      "personality_traits": "Rasgos de Personalidad"
     },
     "review_step": {
       "title": "Revisar tu Personaje",
@@ -945,6 +1667,9 @@
       "usage": {
         "title": "Usando Experiencias",
         "content": "Durante el juego, puedes gastar 1 Esperanza para añadir +2 a cualquier tirada de acción donde una de tus Experiencias sea relevante. ¡Trabaja con tu GM para determinar cuándo aplica una Experiencia!"
+      },
+      "help": {
+        "title": "Pautas e Inspiración"
       }
     },
     "heritage_confirmation": {
@@ -957,6 +1682,29 @@
       "summary": {
         "title": "Selección de Herencia Completa",
         "content": "¡Tus selecciones de herencia se ven bien! Puedes continuar al siguiente paso o volver atrás para hacer cambios."
+      }
+    },
+    "master_of_the_craft_step": {
+      "title": "Maestro del Oficio",
+      "card_info": {
+        "title": "Maestro del Oficio",
+        "content": "Gana una bonificación permanente de +2 a dos de tus Experiencias o una bonificación permanente de +3 a una de tus Experiencias. Luego coloca esta carta en tu bóveda permanentemente."
+      },
+      "option_selection": {
+        "title": "Elige Tu Bonificación"
+      },
+      "experience_selection": {
+        "title": "Seleccionar Experiencias"
+      }
+    },
+    "vitality_step": {
+      "title": "Vitalidad",
+      "card_info": {
+        "title": "Vitalidad",
+        "content": "Cuando eliges esta carta, gana permanentemente dos de los siguientes beneficios: Una ranura de Estrés, Una ranura de Puntos de Golpe, o +2 de bonificación a tus umbrales de daño. Luego coloca esta carta en tu bóveda permanentemente."
+      },
+      "benefit_selection": {
+        "title": "Elige Dos Beneficios"
       }
     },
       "domain_cards_step": {
@@ -1076,8 +1824,7 @@
       "suggested": {
         "primary_title": "ARMA PRINCIPAL SUGERIDA",
         "secondary_title": "ARMA SECUNDARIA SUGERIDA",
-        "armor_title": "ARMADURA SUGERIDA",
-        "apply": "Usar equipamiento sugerido"
+        "armor_title": "ARMADURA SUGERIDA"
       },
       "inventory": {
         "title": "Inventario Inicial",
@@ -1111,21 +1858,18 @@
     "delete": {
       "title": "Eliminar Personaje",
       "confirm_title": "¿Estás seguro?",
-      "confirm_message": "¿Estás seguro de que quieres eliminar a {name}? Esta acción no se puede deshacer.",
       "this_character": "este personaje",
-      "button": "Eliminar Personaje",
-      "deleting": "Eliminando..."
+      "button": "Eliminar Personaje"
     },
     "sheet_tab": {
       "sections": {
         "health": {
-          "title": "Puntos de Vida y Estrés",
-          "hp": "PV",
-          "stress": "Estrés"
+          "title": "Puntos de Vida y Estrés"
         },
         "hope": {
           "title": "Esperanza",
-          "feature_title": "Característica de Esperanza"
+          "feature_title": "Característica de Esperanza",
+          "custom_counters_hint": "Consejo: Puedes añadir contadores personalizados en la página de Editar, en la pestaña Experiencia."
         },
         "experience": {
           "title": "Experiencia",
@@ -1141,15 +1885,13 @@
         "class_features": {
           "title": "Características de Clase",
           "unknown": "CARACTERÍSTICA DESCONOCIDA",
-          "no_description": "No hay descripción disponible",
           "level": "Nivel {n}",
           "empty": "No hay características de clase disponibles",
           "debug": "Debug: Clase - {class}"
         },
         "subclass_features": {
           "title": "Características de {subclass}",
-          "unknown": "CARACTERÍSTICA DE SUBCLASE DESCONOCIDA",
-          "no_description": "No hay descripción disponible"
+          "unknown": "CARACTERÍSTICA DE SUBCLASE DESCONOCIDA"
         },
         "combo_die": {
           "title": "Dado de Combo",
@@ -1163,7 +1905,21 @@
           "proficiency": "Competencia",
           "primary": "Principal",
           "secondary": "Secundaria",
-          "set_active": "Establecer activa en la sección de equipo"
+          "set_active": "Establecer activa en la sección de equipo",
+          "add_weapon_modal": {
+            "title": "Añadir Arma al Inventario"
+          },
+          "filters": {
+            "all_types": "Todos los Tipos",
+            "all_burdens": "Todas las Cargas",
+            "all_categories": "Todas las Categorías",
+            "physical": "Física",
+            "magic": "Mágica",
+            "wheelchair": "Silla de Ruedas/Movilidad",
+            "filter_by_type": "Filtrar por tipo",
+            "filter_by_burden": "Filtrar por carga",
+            "filter_by_category": "Filtrar por categoría"
+          }
         },
         "armor": {
           "title": "Armadura Activa",
@@ -1241,7 +1997,6 @@
         "connections": {
           "default_title": "Conexión",
           "unnamed": "Conexión Sin Nombre",
-          "no_description": "No se proporcionó descripción",
           "empty_title": "Sin Conexiones",
           "empty_description": "Las conexiones aparecerán aquí cuando tu personaje desarrolle relaciones durante el juego"
         },
@@ -1353,6 +2108,9 @@
         "item_discover": "Siempre puedes descubrir y desarrollar relaciones durante el juego",
         "item_focus": "Concéntrate en conexiones que te emocionen y mejoren la historia"
       },
+      "help": {
+        "title": "Ideas Rápidas y Recordatorios"
+      },
       "fields": {
         "name": {
           "label": "Nombre del Personaje Conectado",
@@ -1397,8 +2155,7 @@
       "armor_card": {
         "score_label": "Puntuación: {value}",
         "tier_label": "N{value}",
-        "base_score": "Puntuación Base",
-        "thresholds": "Umbrales"
+        "base_score": "Puntuación Base"
       }
     },
     "damage_thresholds": {
@@ -1407,6 +2164,20 @@
         "description": "Marcar 1 PV"
       },
       "major": {
+        "title": "Daño Mayor",
+        "description": "Marcar 2 PV"
+      },
+      "severe": {
+        "title": "Daño Severo",
+        "description": "Marcar 3 PV"
+      },
+      "massive": {
+        "title": "Daño Masivo",
+        "description": "Marcar 4 PV"
+      }
+    },
+    "damage_thresholds_old": {
+      "minor": {
         "title": "Daño Mayor",
         "description": "Marcar 2 PV"
       }
@@ -1420,17 +2191,15 @@
       },
       "resources": {
         "hope": "Esperanza",
-        "defense": "Defensa",
         "armor_score": "Puntuación de Armadura",
-        "hit_points": "Puntos de Vida",
-        "stress": "Estrés",
         "experience": "Experiencia",
         "gold": "Oro"
       },
       "damage_thresholds": {
         "minor": "Menor",
         "major": "Mayor",
-        "severe": "Severo"
+        "severe": "Severo",
+        "massive": "Masivo"
       }
     },
     "conditions": {
@@ -1457,6 +2226,11 @@
         }
       }
     },
+    "active_effects": {
+      "title": "Efectos Activos",
+      "none": "No hay efectos activos",
+      "remove": "Remover efecto"
+    },
     "settings": {
       "title": "Configuración del Personaje"
     },
@@ -1481,9 +2255,7 @@
     },
     "domain_cards": {
       "title": "Cartas de Dominio",
-      "loadout": "Equipamiento",
       "loadout_count": "{current} de {max} espacios",
-      "vault": "Bóveda",
       "no_loadout_cards": "No hay cartas en el equipamiento",
       "no_vault_cards": "No hay cartas en la bóveda",
       "no_cards": "No hay cartas de dominio disponibles",
@@ -1499,7 +2271,12 @@
       "replace_this": "Reemplazar esta carta",
       "exchange_with": "Intercambiar con",
       "select_source_first": "Selecciona una carta para reemplazar primero",
-      "no_available_cards": "No se encontraron cartas disponibles"
+      "no_available_cards": "No se encontraron cartas disponibles",
+      "swap_modal": {
+        "title": "Intercambiar Carta de Dominio",
+        "description": "Tu equipamiento está lleno (5/5 cartas). Elige una carta de tu equipamiento para reemplazar con",
+        "instruction": "Haz clic en una carta a continuación para intercambiarla."
+      }
     },
     "rest": {
       "title": "Descanso",
@@ -1548,6 +2325,10 @@
         "work_on_project": {
           "name": "Trabajar en un Proyecto",
           "effect": "Con aprobación del DJ, hacer progreso en un proyecto a largo plazo o artesanía. Cada vez que un PJ hace el movimiento Trabajar en un Proyecto, o avanzan automáticamente la cuenta regresiva de su proyecto o hacen una tirada de acción para avanzarlo (elección del DJ)."
+        },
+        "tithe_to_patron": {
+          "name": "Diezmar a Tu Patrón",
+          "effect": "Gana Favor igual a tu Presencia"
         }
       },
       "domain_cards": {
@@ -1628,6 +2409,10 @@
           "title": "Efectos de Descanso a Aplicar"
         }
       }
+    },
+    "errors": {
+      "relic_already_exists": "Ya tienes una reliquia",
+      "relic_already_exists_description": "Solo puedes llevar una reliquia a la vez. Elimina tu reliquia actual antes de agregar una nueva."
     }
   },
   "features": {
@@ -1646,6 +2431,11 @@
       "versatile_short": "VER",
       "requirement": "Requisito",
       "requirement_short": "REQ",
+      "damage_reduction": "Reducción de Daño",
+      "defensive_reaction": "Reacción Defensiva",
+      "healing": "Curación",
+      "spell_focus": "Foco de Hechizo",
+      "consumable": "Consumible",
       "multi": "Tipos Múltiples",
       "multi_short": "MLT",
       "multi_stat_modifier": "Estadísticas Múltiples",
@@ -1672,34 +2462,52 @@
           "label": "Tipo de Contenido",
           "placeholder": "Filtrar por tipo de contenido"
         }
+      },
+      "no_results": "No se encontraron objetos que coincidan con tus criterios",
+      "pagination": {
+        "showing": "Mostrando {start} - {end} de {total} objetos"
+      },
+      "errors": {
+        "create_failed": "Error al crear objeto personalizado. Por favor, inténtalo de nuevo."
       }
     },
     "stats": {
-      "defense": "Defensa", 
-      "armor": "Armadura",
-      "evasion": "Evasión",
-      "hp": "PV",
-      "stress": "Estrés",
       "hope": "Esperanza"
     },
     "sections": {
       "gold": "Oro",
-      "weapons": "Armas", 
-      "armor": "Armadura",
+      "weapons": "Armas",
       "other_equipment": "Otro Equipamiento"
     },
     "gold": {
+      "coins": "Monedas",
       "handfuls": "Puñados",
       "bags": "Bolsas", 
       "chest": "Cofre",
       "add_chest": "Añadir cofre",
+      "remove_chest": "Quitar cofre",
       "convert_chest_to_bags": "Convertir cofre a 12 bolsas"
     },
     "weapons": {
       "store_description": "Almacena armas que no están equipadas actualmente",
       "add_weapon": "+ Añadir Arma",
       "no_weapons": "No hay armas en el inventario",
-      "no_weapons_description": "Añade armas para almacenarlas cuando no estén equipadas"
+      "no_weapons_description": "Añade armas para almacenarlas cuando no estén equipadas",
+      "inventory": "Inventario",
+      "add_weapon_modal": {
+        "title": "Añadir"
+      },
+      "filters": {
+        "all_types": "Todos los Tipos",
+        "all_burdens": "Todas las Cargas",
+        "all_categories": "Todas las Categorías",
+        "physical": "Física",
+        "magic": "Mágica",
+        "wheelchair": "Silla de Ruedas/Movilidad",
+        "filter_by_type": "Filtrar por tipo",
+        "filter_by_burden": "Filtrar por carga",
+        "filter_by_category": "Filtrar por categoría"
+      }
     },
     "armor": {
       "store_description": "Almacena armadura que no está equipada actualmente", 
@@ -1710,7 +2518,10 @@
     "items": {
       "store_description": "Almacena equipamiento general y objetos",
       "no_items": "No Hay Objetos de Equipamiento",
-      "no_items_description": "La mochila de este personaje está vacía. Los objetos pueden añadirse durante la creación del personaje o adquirirse durante el juego."
+      "no_items_description": "La mochila de este personaje está vacía. Los objetos pueden añadirse durante la creación del personaje o adquirirse durante el juego.",
+      "attach_to_weapon_title": "Adjuntar a Arma",
+      "attach_to_weapon_description": "Selecciona un arma para adjuntar {itemName}.",
+      "no_weapons_available": "No hay armas disponibles para adjuntar este objeto."
     },
     "consumables": {
       "use_modal": {
@@ -1723,7 +2534,8 @@
       "badges": {
         "consumable": "consumible",
         "expended": "agotado",
-        "custom": "personalizado"
+        "custom": "personalizado",
+        "equipped": "equipado"
       },
       "effects": {
         "heal_hp": "Cura {amount} Puntos de Vida",
@@ -1751,11 +2563,9 @@
     "namePlaceholder": "Introduce el nombre del compañero",
     "descriptionPlaceholder": "Describe a tu compañero",
     "experiencePlaceholder": "Introduce el nombre de la experiencia",
-    "evasion": "Evasión",
     "damageDie": "Dado de Daño",
     "range": "Alcance",
     "hitPoints": "Puntos de Vida",
-    "stress": "Estrés",
     "available": "Disponible",
     "unavailable": "No Disponible",
     "rollAttack": "Tirar Ataque",
@@ -1822,6 +2632,10 @@
           "description": "La presencia de tu compañero te otorga un slot adicional de Esperanza.",
           "summary": "Ganará 1 slot de Esperanza",
           "badgeText": "Otorga Slot de Esperanza"
+        },
+        "resilient": {
+          "stressSlot": "Slot de Estrés",
+          "thickHide": "Piel Gruesa (+2 Umbrales de Daño)"
         }
       }
     }
@@ -1864,7 +2678,7 @@
       "title": "Movimiento de Muerte",
       "title_icon": "",
       "description": "Tu personaje ha marcado su último Punto de Vida. Debes elegir uno de los siguientes movimientos de muerte:",
-      "cancel": "Cancelar",
+      "ephemeral_notice": "Tu transformación Efímera requiere que elijas Gloria Ardiente.",
       "execute": "Ejecutar Movimiento de Muerte"
     },
     "options": {
@@ -1905,10 +2719,6 @@
         "hope_wins": "¡El Dado de Esperanza gana! ¡Mantente en pie!",
         "fear_wins": "El Dado de Miedo gana... Cruza a través del velo de la muerte."
       }
-    },
-    "resource_labels": {
-      "hp": "PV",
-      "stress": "Estrés"
     }
   },
   "dice": {
@@ -1923,13 +2733,19 @@
     "advantage": "VENT",
     "disadvantage": "DESV",
     "modifier_short": "MOD",
+    "roll_type": {
+      "regular": "Normal",
+      "reaction": "Reacción"
+    },
     "mode": {
       "daggerheart": "Dualidad",
       "standard": "Estándar"
     },
     "standard": {
       "no_dice": "Añade dados para tirar",
-      "clear": "Limpiar"
+      "clear": "Limpiar",
+      "drop_lowest": "Descartar el Más Bajo",
+      "drop_lowest_tooltip": "Tira un dado extra y descarta el resultado más bajo (como Brutal/Masivo)"
     },
     "drawer": {
       "panel_title": "Lanzador de Dados",
@@ -2017,8 +2833,6 @@
       "ready_to_continue_description": "Los beneficios de tu logro de nivel se aplicarán cuando completes el proceso de subida de nivel."
     },
     "domain_cards": {
-      "loadout": "Equipamiento",
-      "vault": "Bóveda",
       "available": "Disponibles",
       "loadout_full": "Equipamiento Lleno",
       "loadout_full_description": "Tu equipamiento está lleno. Las nuevas cartas se añadirán a tu bóveda. Puedes reorganizar tus cartas después de subir de nivel.",
@@ -2066,6 +2880,10 @@
       "setup_incomplete_description": "Por favor completa lo siguiente para continuar:",
       "setup_complete": "Configuración de Multiclase Completa",
       "setup_complete_description": "Todas las selecciones de multiclase han sido realizadas. Ahora puedes continuar al siguiente paso."
+    },
+    "errors": {
+      "relic_already_exists": "Ya tienes una reliquia",
+      "relic_already_exists_description": "Solo puedes llevar una reliquia a la vez. Elimina tu reliquia actual antes de agregar una nueva."
     }
   },
   "share": {
@@ -2073,8 +2891,6 @@
     "title_short": "Compartir",
     "create_new": "Crear Nuevo Compartido",
     "share_type": "Tipo de Compartido",
-    "private": "Privado",
-    "public": "Público",
     "private_description": "Los compartidos privados solo se pueden acceder con el enlace directo.",
     "public_description": "Los compartidos públicos pueden ser descubiertos por cualquiera.",
     "expiration": "Expiración (Opcional)",
@@ -2107,10 +2923,8 @@
     "private_link_description": "Este es un enlace de compartido privado.",
     "no_expiration": "Sin fecha de expiración.",
     "anyone_can_view": "Cualquiera con este enlace puede ver tu hoja de personaje.",
-    "creating": "Creando Compartido...",
     "create_link": "Crear Enlace de Compartido",
     "done": "Hecho",
-    "deleting": "Eliminando Compartido...",
     "errors": {
       "load_failed": "Error al cargar los compartidos existentes",
       "create_failed": "Error al crear el enlace de compartido",
@@ -2127,7 +2941,6 @@
       "my_shares": "Mis Compartidos",
       "saved_shares": "Compartidos Guardados"
     },
-    "loading": "Cargando tus compartidos...",
     "error_title": "Error al Cargar Compartidos",
     "try_again": "Intentar de Nuevo",
     "empty": {
@@ -2143,20 +2956,15 @@
       "active_shares": "Compartidos Activos"
     },
     "filters": {
-      "search_placeholder": "Buscar por nombre de personaje...",
-      "all": "Todos",
-      "active": "Activos",
-      "expired": "Expirados"
+      "search_placeholder": "Buscar por nombre de personaje..."
     },
     "table": {
       "character": "Personaje",
-      "type": "Tipo",
       "shared_by": "Compartido Por",
       "status": "Estado",
       "views": "Visualizaciones",
       "created": "Creado",
-      "saved": "Guardado",
-      "actions": "Acciones"
+      "saved": "Guardado"
     },
     "character": {
       "unnamed": "Personaje Sin Nombre",
@@ -2164,14 +2972,8 @@
       "unknown_class": "Clase Desconocida",
       "note": "Nota:"
     },
-    "types": {
-      "public": "Público",
-      "private": "Privado"
-    },
     "status": {
-      "expired": "Expirado",
-      "expires": "Expira",
-      "active": "Activo"
+      "expires": "Expira"
     },
     "shared_by_user": "Compartido por usuario",
     "actions": {
@@ -2190,7 +2992,6 @@
     },
     "errors": {
       "load_failed": "Error al cargar tus compartidos",
-      "delete_failed": "Error al eliminar el compartido",
       "remove_failed": "Error al eliminar el compartido guardado"
     }
   },
@@ -2200,8 +3001,31 @@
     "sections": {
       "profile": "Información del Perfil",
       "security": "Seguridad",
+      "membership": "Membresía",
       "preferences": "Preferencias",
       "danger_zone": "Zona de Peligro"
+    },
+    "preferences": {
+      "subtitle": "Personaliza tu experiencia en la aplicación",
+      "homebrew_content_toggle": "Mostrar contenido homebrew por defecto",
+      "homebrew_content_description": "Cuando está activado, el contenido creado por la comunidad del Taller se incluirá en la creación de personajes y la selección de equipo."
+    },
+    "membership": {
+      "current_tier": "Nivel Actual",
+      "tiers": {
+        "free": "Gratis",
+        "tier1": "Suscriptor"
+      },
+      "usage": "Uso",
+      "characters_and_campaigns": "Personajes y Campañas",
+      "limit_reached": "Has alcanzado tu límite. ¡Mejora tu membresía para crear más!",
+      "upgrade_title": "Mejora Tu Membresía",
+      "upgrade_description": "¡Apoya a Duality Codex y desbloquea más personajes y campañas! Los miembros suscriptores pueden crear hasta 25 personajes y campañas combinados.",
+      "email_notice": "Importante: Usa el mismo correo ({email}) al suscribirte en Ko-fi para vincular automáticamente tu membresía a esta cuenta.",
+      "subscribe_button": "Suscribirse en Ko-fi",
+      "active_subscription": "Suscripción Activa",
+      "thank_you": "¡Gracias por apoyar a Duality Codex! Tu membresía ayuda a mantener el proyecto funcionando.",
+      "member_since": "Miembro desde {date}"
     },
     "profile": {
       "email": "Correo Electrónico",
@@ -2210,8 +3034,7 @@
       "not_set": "No establecido",
       "edit": "Editar",
       "save_changes": "Guardar Cambios",
-      "saving": "Guardando...",
-      "cancel": "Cancelar"
+      "saving": "Guardando..."
     },
     "security": {
       "password": "Contraseña",
@@ -2221,6 +3044,11 @@
       "current_password": "Contraseña Actual",
       "new_password": "Nueva Contraseña",
       "confirm_password": "Confirmar Nueva Contraseña"
+    },
+    "theme": {
+      "title": "Tema",
+      "subtitle": "Elige un tema de color para la aplicación",
+      "selected": "Seleccionado"
     },
     "delete_account": {
       "title": "Eliminar Cuenta",
@@ -2260,7 +3088,6 @@
       "title": "Claves API",
       "description": "Las claves API permiten que aplicaciones externas accedan a los datos de tus personajes. Cada clave puede ser utilizada por una aplicación.",
       "create": "Crear Clave API",
-      "creating": "Creando...",
       "name": "Nombre de la Clave",
       "name_placeholder": "ej., Integración Owlbear Rodeo",
       "name_required": "El nombre de la clave es obligatorio",
@@ -2276,7 +3103,6 @@
       "never": "Nunca",
       "delete": "Eliminar",
       "delete_confirm": "¿Estás seguro de que quieres eliminar esta clave API? Esta acción no se puede deshacer y cualquier aplicación que la use dejará de funcionar.",
-      "deleting": "Eliminando...",
       "expires": "Expira",
       "never_expires": "Nunca expira"
     },
@@ -2298,24 +3124,46 @@
   "workshop": {
     "title": "El Taller",
     "subtitle": "Crea y gestiona equipamiento personalizado para tus juegos",
+    "favorites": {
+      "title": "Mis Favoritos",
+      "subtitle": "Elementos que has guardado para más tarde",
+      "empty": {
+        "title": "Aún no hay favoritos",
+        "description": "Explora el taller y haz clic en el icono de corazón para guardar elementos aquí."
+      },
+      "button": "Mis Favoritos",
+      "add": "Añadir a favoritos",
+      "remove": "Quitar de favoritos",
+      "added": "Añadido a favoritos",
+      "removed": "Quitado de favoritos",
+      "login_required": "Inicia sesión para guardar favoritos",
+      "groups": {
+        "title": "Grupos",
+        "create": "Crear grupo",
+        "create_placeholder": "Nombre del grupo (ej. PNJ de campaña)",
+        "description_placeholder": "Descripción opcional",
+        "ungrouped": "Sin grupo",
+        "view_list": "Lista",
+        "view_by_group": "Por grupo",
+        "assign_to_group": "Añadir a grupo",
+        "remove_from_group": "Quitar del grupo",
+        "edit_group": "Editar grupo",
+        "delete_group": "Eliminar grupo",
+        "delete_confirm": "¿Eliminar el grupo \"{name}\"? Los favoritos quedarán sin grupo."
+      }
+    },
     "weapons": {
       "title": "Armas",
       "manage": "Gestionar Armas",
       "create": "+ Arma",
-      "create_new": "Crear Nueva Arma",
       "edit": "Editar Arma",
       "update": "Actualizar Arma",
       "delete": "Eliminar Arma",
       "delete_confirm": "¿Estás seguro de que quieres eliminar {name}? Esta acción no se puede deshacer. Los personajes que usen esta arma conservarán sus copias.",
       "my_weapons": "Mis Armas",
       "manage_description": "Gestiona tus creaciones de armas personalizadas",
-      "search_placeholder": "Buscar armas...",
       "filter_tier": "Filtrar por nivel",
       "all_tiers": "Todos los Niveles",
-      "loading": "Cargando tus armas...",
-      "no_weapons": "Aún No Hay Armas",
-      "no_weapons_description": "Crea tu primera arma personalizada usando el botón de arriba",
-      "back_to_workshop": "← Volver al Taller",
       "name": "Nombre",
       "name_placeholder": "Introduce el nombre del arma",
       "trait": "Rasgo",
@@ -2337,31 +3185,20 @@
       "features_title": "Características de Arma (Opcional)",
       "public_weapon": "Arma Pública",
       "private_weapon": "Arma Privada",
-      "public_description": "Esta arma será visible en el navegador de la comunidad y puede ser usada por otros jugadores.",
-      "private_description": "Esta arma es privada y solo tú puedes verla y usarla.",
-      "name_required": "El nombre es obligatorio",
-      "name_too_long": "El nombre es demasiado largo (máx. 100 caracteres)",
-      "damage_dice_required": "Los dados de daño son obligatorios",
-      "save_failed": "Error al guardar el arma"
+      "damage_dice_required": "Los dados de daño son obligatorios"
     },
     "armor": {
       "title": "Armadura",
       "manage": "Gestionar Armadura",
       "create": "+ Armadura",
-      "create_new": "Crear Nueva Armadura",
       "edit": "Editar Armadura",
       "update": "Actualizar Armadura",
       "delete": "Eliminar Armadura",
       "delete_confirm": "¿Estás seguro de que quieres eliminar {name}? Esta acción no se puede deshacer. Los personajes que usen esta armadura conservarán sus copias.",
       "my_armor": "Mis Armaduras",
       "manage_description": "Gestiona tus creaciones de armaduras personalizadas",
-      "search_placeholder": "Buscar armaduras...",
       "filter_tier": "Filtrar por nivel",
       "all_tiers": "Todos los Niveles",
-      "loading": "Cargando tus armaduras...",
-      "no_armor": "Aún No Hay Armaduras",
-      "no_armor_description": "Crea tu primera armadura personalizada usando el botón de arriba",
-      "back_to_workshop": "← Volver al Taller",
       "name": "Nombre",
       "name_placeholder": "Introduce el nombre de la armadura",
       "base_score": "Puntuación Base de Armadura",
@@ -2377,21 +3214,15 @@
       "features_title": "Características de Armadura (Opcional)",
       "public_armor": "Armadura Pública",
       "private_armor": "Armadura Privada",
-      "public_description": "Esta armadura será visible en el navegador de la comunidad y puede ser usada por otros jugadores.",
-      "private_description": "Esta armadura es privada y solo tú puedes verla y usarla.",
-      "name_required": "El nombre es obligatorio",
-      "name_too_long": "El nombre es demasiado largo (máx. 100 caracteres)",
       "base_score_invalid": "La puntuación base debe estar entre 0 y 20",
       "minor_threshold_invalid": "El umbral menor debe ser al menos 1",
       "major_threshold_invalid": "El umbral mayor debe ser al menos 1",
-      "major_threshold_too_low": "El umbral mayor debe ser mayor que el umbral menor",
-      "save_failed": "Error al guardar la armadura"
+      "major_threshold_too_low": "El umbral mayor debe ser mayor que el umbral menor"
     },
     "items": {
       "title": "Objetos",
       "manage": "Gestionar Objetos",
       "create": "+ Objeto",
-      "create_new": "Crear Nuevo Objeto",
       "edit": "Editar Objeto",
       "update": "Actualizar Objeto",
       "delete": "Eliminar Objeto",
@@ -2413,41 +3244,60 @@
       "non_consumable_description": "Este objeto es un equipamiento o herramienta permanente.",
       "public_item": "Objeto Público",
       "private_item": "Objeto Privado",
-      "public_description": "Este objeto será visible en el navegador de la comunidad y puede ser usado por otros jugadores.",
-      "private_description": "Este objeto es privado y solo tú puedes verlo y usarlo.",
-      "name_required": "El nombre es obligatorio",
-      "name_too_long": "El nombre es demasiado largo (máx. 100 caracteres)",
-      "description_required": "La descripción es obligatoria",
-      "description_too_long": "La descripción es demasiado larga (máx. 1000 caracteres)",
-      "save_failed": "Error al guardar el objeto",
-      "search_placeholder": "Buscar objetos...",
+      "features": "Características del Objeto",
+      "features_title": "Características del Objeto (Opcional)",
+      "effects": "Efectos",
+      "add_effect": "Añadir Efecto",
+      "effect": "Efecto",
+      "effects_hint": "Añade efectos modificadores que este objeto proporciona cuando se usa o se equipa.",
+      "no_effects": "Aún no se han añadido efectos. Haz clic en 'Añadir Efecto' para crear uno.",
       "filter_category": "Filtrar por categoría",
       "sort_by": "Ordenar por",
       "all_categories": "Todas las Categorías",
       "clear_filters": "✕ Limpiar Filtros",
-      "loading": "Cargando tus objetos...",
-      "no_items": "Aún No Hay Objetos",
-      "no_items_description": "Crea tu primer objeto personalizado usando el botón de arriba",
       "updated": "Actualizado",
-      "share_with_campaigns": "📤 Compartir con Campañas",
-      "back_to_workshop": "← Volver al Taller"
+      "share_with_campaigns": "📤 Compartir con Campañas"
     },
     "quick_actions": {
       "title": "Acciones Rápidas",
+      "my_creations": "Mis Creaciones",
       "browse_community": "Explorar Comunidad"
+    },
+    "my_creations": {
+      "title": "Mis Creaciones",
+      "subtitle": "Ver y gestionar todo tu contenido personalizado",
+      "back_to_workshop": "Volver al Taller",
+      "search_placeholder": "Buscar tus creaciones...",
+      "items": "elementos",
+      "today": "Hoy",
+      "yesterday": "Ayer",
+      "delete_confirm": "¿Estás seguro de que quieres eliminar \"{name}\"? Esta acción no se puede deshacer.",
+      "create_description": "Elige qué tipo de contenido quieres crear",
+      "tabs": {
+        "classes": "Clases",
+        "subclasses": "Subclases",
+        "ancestries": "Ascendencias",
+        "communities": "Comunidades",
+        "transformations": "Transformaciones",
+        "adversaries": "Adversarios",
+        "environments": "Entornos",
+        "weapons": "Armas",
+        "armor": "Armaduras",
+        "items": "Objetos",
+        "campaign_frames": "Marcos de Campaña",
+        "domains": "Dominios",
+        "domain_cards": "Cartas de Dominio"
+      },
+      "empty": {
+        "title": "Aún no hay creaciones",
+        "description": "Comienza a crear contenido personalizado usando los botones de arriba"
+      }
     },
     "recent_creations": {
       "title": "Creaciones Recientes",
-      "loading": "Cargando creaciones recientes...",
       "empty": "Aún no has creado ningún equipamiento. Usa las acciones rápidas de arriba para comenzar.",
       "updated": "Actualizado",
-      "view": "Ver",
-      "public": "Público",
-      "private": "Privado"
-    },
-    "stats": {
-      "public": "público",
-      "private": "privado"
+      "view": "Ver"
     },
     "time": {
       "just_now": "ahora mismo",
@@ -2455,51 +3305,358 @@
       "hours_ago": "hace {count} hora{plural}",
       "days_ago": "hace {count} día{plural}"
     },
-    "pagination": {
-      "previous": "Anterior",
-      "next": "Siguiente",
-      "page": "Página {current} de {total}"
+    "vault": {
+      "search_placeholder": "Buscar en el taller...",
+      "author_placeholder": "Autor homebrew...",
+      "results": "resultados",
+      "tabs": {
+        "all": "Portada",
+        "classes": "Clases",
+        "subclasses": "Subclases",
+        "ancestries": "Ascendencias",
+        "communities": "Comunidades",
+        "adversaries": "Adversarios",
+        "environments": "Entornos",
+        "armor": "Armaduras",
+        "weapons": "Armas",
+        "items": "Objetos",
+        "campaign_frames": "Marcos",
+        "domains": "Dominios",
+        "domain_cards": "Cartas de Dominio"
+      },
+      "empty": {
+        "title": "No se encontraron elementos",
+        "description": "Intenta ajustar tu búsqueda o filtros"
+      },
+      "latest": "Últimos",
+      "view_all": "Ver Todo",
+      "no_items_in_category": "No hay elementos disponibles aún"
     },
-    "common": {
-      "cancel": "Cancelar",
-      "delete": "Eliminar",
-      "edit": "Editar",
-      "create": "Crear",
-      "update": "Actualizar"
+    "pagination": {
+      "page": "Página",
+      "page_of_total": "Página {current} de {total}",
+      "of": "de",
+      "per_page": "Por página",
+      "previous": "Anterior",
+      "prev": "Ant",
+      "next": "Sig",
+      "first": "Primera",
+      "last": "Última",
+      "showing": "Mostrando"
+    },
+    "homebrew": "Homebrew",
+    "ancestries": {
+      "title": "Ascendencias",
+      "create_button": "+ Ascendencia",
+      "edit_title": "Editar Ascendencia",
+      "delete_title": "Eliminar Ascendencia",
+      "my_ancestries": "Mis Ascendencias",
+      "manage_description": "Crea y gestiona ascendencias personalizadas para tus juegos",
+      "browse_public": "Explorar Bóveda",
+      "browse": "Explorar Taller",
+      "browse_title": "Explorar Ascendencias del Taller",
+      "no_results": "No se encontraron ascendencias que coincidan con tu búsqueda",
+      "name_label": "Nombre de la Ascendencia",
+      "name_placeholder": "ej., Zorrillos, Ribbet",
+      "description_placeholder": "Describe la apariencia, rasgos y trasfondo de la ascendencia...",
+      "image_url_placeholder": "https://ejemplo.com/imagen-ascendencia.png",
+      "image_url_hint": "Introduce una URL de una imagen que represente esta ascendencia",
+      "first_feature": "Primer Rasgo de Ascendencia",
+      "second_feature": "Segundo Rasgo de Ascendencia",
+      "feature_name_placeholder": "ej., Anfibio, Piel Gruesa",
+      "public_label": "Ascendencia Pública",
+      "private_label": "Ascendencia Privada",
+      "print_title": "Imprimir hoja de ascendencia",
+      "card_title": "Descargar como carta",
+      "print_sheet": "Imprimir Hoja",
+      "download_png": "Descargar como PNG",
+      "back_to_ancestries": "Volver a Ascendencias",
+      "features_title": "Rasgos"
+    },
+    "communities": {
+      "title": "Comunidades",
+      "create_button": "+ Comunidad",
+      "edit_title": "Editar Comunidad",
+      "delete_title": "Eliminar Comunidad",
+      "my_communities": "Mis Comunidades",
+      "manage_description": "Crea y gestiona comunidades personalizadas para tus juegos",
+      "browse": "Explorar Taller",
+      "browse_title": "Explorar Comunidades del Taller",
+      "no_results": "No se encontraron comunidades que coincidan con tu búsqueda",
+      "name_label": "Nombre de la Comunidad",
+      "name_placeholder": "ej., Celestiales, Valleprofundo",
+      "description_placeholder": "Describe la cultura, valores y características de la comunidad...",
+      "image_url_placeholder": "https://ejemplo.com/imagen-comunidad.png",
+      "image_url_hint": "Introduce una URL de una imagen que represente esta comunidad",
+      "adjectives": "Adjetivos de Personalidad",
+      "adjectives_hint": "Añade adjetivos que describan a los miembros de esta comunidad (hasta 10)",
+      "adjective_placeholder": "ej., amable, ingenioso",
+      "max_adjectives": "Máximo 10 adjetivos",
+      "feature_title": "Rasgo de Comunidad",
+      "feature_name_placeholder": "ej., Ingenioso, Bien Conectado",
+      "public_label": "Comunidad Pública",
+      "private_label": "Comunidad Privada",
+      "click_to_upload": "Haz clic para subir o arrastra y suelta",
+      "file_requirements": "JPG, PNG o WebP hasta 5MB",
+      "uploading": "Subiendo...",
+      "invalid_file_type": "Tipo de archivo no válido. Solo se permiten imágenes JPG, PNG y WebP",
+      "file_too_large": "El tamaño del archivo supera el límite de 5MB",
+      "image_load_error": "Error al cargar la imagen"
+    },
+    "transformations": {
+      "title": "Transformaciones",
+      "badge": "Transformación",
+      "name_label": "Nombre de la Transformación",
+      "name_placeholder": "ej., Vampiro, Hombre Lobo",
+      "description_placeholder": "Describe la naturaleza y efectos de la transformación...",
+      "image_url_placeholder": "https://ejemplo.com/imagen-transformacion.png",
+      "image_url_hint": "Introduce una URL de una imagen que represente esta transformación",
+      "first_feature": "Primer Rasgo",
+      "second_feature": "Segundo Rasgo",
+      "feature_name_placeholder": "ej., Forma Espiritual, Forma de Lobo",
+      "has_ephemeral_label": "Tiene Mecánica Efímera",
+      "has_ephemeral_description": "Activa si la transformación tacha casillas de PV al crear el personaje y al subir de rango (como Fantasma).",
+      "public_label": "Pública",
+      "private_label": "Privada",
+      "features_title": "Rasgos"
+    },
+    "classes": {
+      "title": "Clases",
+      "create_button": "+ Clase",
+      "edit_title": "Editar Clase",
+      "delete_title": "Eliminar Clase",
+      "my_classes": "Mis Clases",
+      "manage_description": "Crea y gestiona clases personalizadas para tus juegos",
+      "name_label": "Nombre de la Clase",
+      "name_placeholder": "ej., Místico, Guardián",
+      "description_placeholder": "Describe el rol, habilidades y estilo de juego de la clase...",
+      "domains_label": "Dominios",
+      "domains_hint": "Selecciona exactamente 2 dominios",
+      "primary_domain": "Dominio Primario",
+      "secondary_domain": "Dominio Secundario",
+      "base_stats": "Estadísticas Base",
+      "base_hp": "PV Base",
+      "base_stress": "Estrés Base",
+      "base_evasion": "Evasión Base",
+      "suggested_traits": "Rasgos Sugeridos",
+      "suggested_traits_hint": "Asigna un valor de bonificación (-3 a +3) para cada rasgo. El total debería sumar idealmente 3.",
+      "traits_sum_warning": "Suma actual: {sum} (recomendado: 3)",
+      "suggested_weapons": "Armas Sugeridas",
+      "suggested_weapons_optional": "Armas Sugeridas (Opcional)",
+      "suggested_weapons_hint": "Selecciona hasta 2 armas iniciales para esta clase.",
+      "suggested_armor": "Armadura Sugerida",
+      "suggested_armor_optional": "Armadura Sugerida (Opcional)",
+      "suggested_armor_hint": "Selecciona la armadura inicial para esta clase.",
+      "selected_items": "Seleccionados: {items}",
+      "equipment_filter": "Filtro de Equipamiento",
+      "equipment_filter_hint": "Filtra las opciones de equipamiento para armas, armaduras y objetos iniciales",
+      "filter_official": "Solo Contenido Oficial",
+      "filter_custom": "Creaciones Personalizadas",
+      "filter_own": "Solo Mis Creaciones",
+      "filter_all": "Todas las Creaciones",
+      "hope_feature": "Rasgo de Esperanza",
+      "hope_feature_hint": "Cada clase tiene un Rasgo de Esperanza único que cuesta 3 Esperanza usar.",
+      "hope_feature_name": "Nombre del Rasgo",
+      "hope_feature_name_placeholder": "ej., Hacer una Escena, Evolución",
+      "hope_feature_description": "Descripción del Rasgo",
+      "hope_feature_description_placeholder": "Gasta 3 Esperanza para...",
+      "hope_feature_name_required": "El nombre del rasgo de esperanza es obligatorio",
+      "hope_feature_description_required": "La descripción del rasgo de esperanza es obligatoria",
+      "class_features": "Rasgos de Clase",
+      "feature_index": "Rasgo {index}",
+      "display_order": "Orden de Visualización",
+      "modifier_index": "Modificador {index}",
+      "modifiers_count": "Modificadores ({count})",
+      "select_modifier": "Seleccionar Modificador",
+      "select_modifier_placeholder": "Selecciona una plantilla de modificador",
+      "select_modifier_error": "Por favor selecciona un modificador",
+      "no_features_hint": "No hay rasgos añadidos aún. Los rasgos de clase son opcionales.",
+      "public_label": "Pública",
+      "private_label": "Privada",
+      "domains_required": "Ambos dominios son obligatorios",
+      "domains_different": "Los dominios deben ser diferentes",
+      "feature_name_required": "El nombre del rasgo {index} es obligatorio",
+      "feature_description_required": "La descripción del rasgo {index} es obligatoria",
+      "back_to_classes": "Volver a Clases",
+      "load_error": "Error al cargar la clase",
+      "delete_error": "Error al eliminar la clase",
+      "suggested_equipment": "Equipo Sugerido",
+      "features_title": "Rasgos de Clase",
+      "hope_feature_cost": "3 Esperanza"
+    },
+    "subclasses": {
+      "title": "Subclases",
+      "create_button": "+ Subclase",
+      "edit_title": "Editar Subclase",
+      "delete_title": "Eliminar Subclase",
+      "my_subclasses": "Mis Subclases",
+      "manage_description": "Crea y gestiona subclases personalizadas para tus juegos",
+      "class_label": "Clase",
+      "class_placeholder": "Selecciona una clase",
+      "name_label": "Nombre de la Subclase",
+      "name_placeholder": "ej., Hojaluz, Sombracántico",
+      "description_placeholder": "Describe el enfoque y habilidades de la subclase...",
+      "spellcast_trait": "Rasgo de Lanzamiento",
+      "spellcast_trait_optional": "Rasgo de Lanzamiento (Opcional)",
+      "spellcast_trait_placeholder": "Selecciona rasgo de lanzamiento (opcional)",
+      "tier_label": "Rango",
+      "tier_placeholder": "Selecciona rango",
+      "feature_order": "Orden del Rasgo",
+      "public_label": "Pública",
+      "private_label": "Privada",
+      "class_required": "La clase es obligatoria",
+      "back_to_subclasses": "Volver a Subclases"
+    },
+    "adversaries": {
+      "title": "Adversarios",
+      "badge": "Adversario",
+      "create": "+ Adversario",
+      "name_label": "Nombre del Adversario",
+      "name_placeholder": "ej., Limo Verde, Caballero Esqueleto",
+      "description_placeholder": "Describe la apariencia y naturaleza del adversario...",
+      "stats": "Estadísticas de Combate",
+      "attack_modifier": "Modificador de Ataque",
+      "major_threshold": "Umbral Mayor",
+      "severe_threshold": "Umbral Severo",
+      "standard_attack": "Ataque Estándar",
+      "attack_name": "Nombre del Ataque",
+      "attack_name_placeholder": "ej., Golpe, Mordisco",
+      "attack_range": "Alcance",
+      "attack_damage": "Daño",
+      "attack_damage_placeholder": "ej., 1d6+2",
+      "optional_info": "Información Adicional",
+      "motives_and_tactics": "Motivos y Tácticas",
+      "motives_placeholder": "¿Cómo se comporta este adversario en combate?",
+      "experience": "Experiencia",
+      "experience_placeholder": "ej., 1 por jugador",
+      "feature_name_placeholder": "ej., Toque Ácido, Tácticas de Manada",
+      "select_defaults": "Seleccionar Valores por Defecto",
+      "select_defaults_hint": "Elige qué valores por defecto aplicar según el rango y tipo. Cada opción incluye estadísticas y rasgos recomendados.",
+      "more_features": "rasgos más",
+      "no_default_features": "Sin rasgos por defecto"
+    },
+    "environments": {
+      "title": "Entornos",
+      "badge": "Entorno",
+      "create": "+ Entorno",
+      "name_label": "Nombre del Entorno",
+      "name_placeholder": "ej., Bosque Abandonado, Mazmorra Oscura",
+      "description_placeholder": "Describe la atmósfera y características del entorno...",
+      "stats": "Estadísticas del Entorno",
+      "impulses": "Impulsos",
+      "impulses_placeholder": "ej., Consumir, Corromper",
+      "potential_adversaries": "Adversarios Potenciales",
+      "potential_adversaries_placeholder": "Lista de adversarios comúnmente encontrados aquí...",
+      "feature_questions": "Preguntas de Rasgos",
+      "feature_questions_placeholder": "Añade pistas para ganchos de trama y conexiones narrativas...",
+      "feature_questions_hint": "Pistas para ganchos de trama, motores narrativos y conexiones con otros elementos de la historia",
+      "feature_name_placeholder": "ej., Enredaderas Vivientes, Esporas Tóxicas"
     },
     "community": {
       "title": "Explorar Equipamiento",
       "subtitle": "Descubre y usa equipamiento del juego oficial y creaciones personalizadas de otros jugadores",
-      "back_to_workshop": "← Volver al Taller",
       "tabs": {
         "weapons": "Armas",
         "armor": "Armaduras",
         "items": "Objetos"
       },
-      "filters": {
-        "content_type": "Filtrar por tipo de contenido",
-        "tier": "Filtrar por nivel",
-        "feature": "Filtrar por característica",
-        "category": "Filtrar por categoría",
-        "sort_by": "Ordenar por",
-        "all_content": "Todo el Contenido",
-        "official_only": "Solo Oficial",
-        "community_only": "Solo Comunidad",
-        "all_tiers": "Todos los Niveles",
-        "all_features": "Todas las Características",
-        "all_categories": "Todas las Categorías",
-        "name_az": "Nombre (A-Z)",
-        "recently_added": "Recientemente Añadido"
-      },
-      "loading": {
-        "weapons": "Cargando armas...",
-        "armor": "Cargando armaduras...",
-        "items": "Cargando objetos..."
-      },
       "empty": {
         "weapons": "No se encontraron armas que coincidan con tus criterios",
         "armor": "No se encontraron armaduras que coincidan con tus criterios",
         "items": "No se encontraron objetos que coincidan con tus criterios"
+      }
+    },
+    "campaign_frames": {
+      "import_to_campaign": "Importar Marco",
+      "import_title": "Importar Marco de Campaña",
+      "import_description": "Selecciona un marco de campaña para importar sus datos a tu campaña",
+      "create_from_frame": "Crear Campaña desde Marco",
+      "create_from_frame_description": "Crear una nueva campaña basada en \"{name}\"",
+      "designed_by": "Diseñado por {name}",
+      "filters": {
+        "all_complexity": "Toda la Complejidad"
+      },
+      "print": {
+        "pitch_instruction": "Lee esta sección a tus jugadores para presentarles la campaña.",
+        "overview_instruction": "Si tu grupo decide jugar esta campaña, da a tus jugadores la siguiente información antes de la creación de personajes.",
+        "ancestries_instruction": "Todas las ascendencias están disponibles, pero algunas tienen aspectos únicos en tu campaña. Según sea necesario, proporciona la siguiente información a tus jugadores.",
+        "classes_instruction": "Todas las clases están disponibles, pero algunas tienen aspectos únicos en tu campaña. Según sea necesario, proporciona la siguiente información a tus jugadores.",
+        "player_principles_instruction": "Si tu grupo decide jugar esta campaña, da a tus jugadores la siguiente información antes de la creación de personajes.",
+        "gm_principles_instruction": "Ten en cuenta esta guía mientras diriges esta campaña.",
+        "optional_rule_note": "Esta es una regla opcional. Úsala para añadir mecánicas especiales o seguimientos a tu campaña.",
+        "gm_notes_note": "Las notas del GM pueden ser útiles para la planificación de la sesión cero y la preparación de la campaña.",
+        "save_pdf": "Guardar como PDF"
+      }
+    },
+    "domains": {
+      "title": "Dominios",
+      "subtitle": "Explorar y descubrir dominios",
+      "browse_domains": "Explorar Dominios",
+      "create_domain": "Crear Dominio",
+      "create_domain_card": "Crear Carta de Dominio",
+      "delete_confirm": "¿Estás seguro de que quieres eliminar \"{name}\"? Esta acción no se puede deshacer.",
+      "official_domain": "Dominio Oficial",
+      "custom_domain": "Dominio Personalizado",
+      "card_count": "{count} carta{plural}",
+      "no_domains": "No se encontraron dominios",
+      "search_placeholder": "Buscar dominios...",
+      "filter_by_domain": "Filtrar por dominio",
+      "form_fields": {
+        "display_name": "Nombre para Mostrar",
+        "display_name_placeholder": "Ingrese el nombre para mostrar",
+        "description_placeholder": "Ingrese la descripción del dominio",
+        "symbol": "Símbolo",
+        "symbol_placeholder": "Emoji o símbolo (ej., 🛡)",
+        "symbol_hint": "Un solo emoji o símbolo para representar este dominio",
+        "icon": "Icono del Dominio",
+        "domain_color": "Color del Dominio",
+        "domain_color_hint": "Color utilizado para elementos de la interfaz y cartas de dominio",
+        "no_color_selected": "No se ha seleccionado color",
+        "clear_color": "Limpiar Color"
+      }
+    },
+    "domain_cards": {
+      "title": "Cartas de Dominio",
+      "subtitle": "Crear y gestionar cartas de dominio personalizadas",
+      "create_domain_card": "Crear Carta de Dominio",
+      "edit_domain_card": "Editar Carta de Dominio",
+      "delete_domain_card": "Eliminar Carta de Dominio",
+      "delete_confirm": "¿Estás seguro de que quieres eliminar \"{name}\"? Esta acción no se puede deshacer.",
+      "no_cards": "No se encontraron cartas de dominio",
+      "details": "Detalles",
+      "filter_by_domain": "Filtrar por dominio",
+      "form_fields": {
+        "domain": "Dominio",
+        "domain_placeholder": "Selecciona dominio",
+        "domain_hint": "Selecciona un dominio existente. Crea un nuevo dominio primero si es necesario.",
+        "title": "Título de Carta",
+        "title_placeholder": "Introduce el título de la carta",
+        "type_ability": "Habilidad",
+        "type_spell": "Hechizo",
+        "type_grimoire": "Grimorio",
+        "feature_placeholder": "Describe qué hace esta carta",
+        "description_placeholder": "Descripción adicional opcional",
+        "card_icon": "Icono de Carta",
+        "recall_cost": "Costo de Recuerdo",
+        "spellcast_roll": "Requiere Tirada de Lanzamiento",
+        "spellcast_difficulty": "Dificultad de Lanzamiento",
+        "spellcast_difficulty_type": "Tipo de Dificultad",
+        "has_tokens": "Usa Fichas",
+        "fixed_place": "Colocación Fija",
+        "fixed_place_loadout": "Siempre en Equipamiento",
+        "fixed_place_vault": "Siempre en Bóveda"
+      },
+      "validation": {
+        "domain_required": "El dominio es obligatorio",
+        "title_required": "El título es obligatorio",
+        "level_required": "El nivel es obligatorio",
+        "type_required": "El tipo es obligatorio",
+        "feature_required": "La característica es obligatoria"
+      },
+      "success": {
+        "created": "Carta de dominio creada exitosamente",
+        "updated": "Carta de dominio actualizada exitosamente",
+        "deleted": "Carta de dominio eliminada exitosamente"
       }
     }
   }
