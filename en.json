@@ -44,6 +44,221 @@
       "discord_button": "Join Us on Discord"
     }
   },
+  "guides": {
+    "title": "Guides",
+    "subtitle": "Learn how to use optional rules and character preferences in the Duality codex Character Manager.",
+    "back_to_guides": "Back to Guides",
+    "items": {
+      "character_creation": {
+        "title": "Character Creation",
+        "description": "Step-by-step wizard to create your character. Choose ancestry, class, heritage, and configure your abilities."
+      },
+      "domain_cards": {
+        "title": "Domain Cards & Loadout",
+        "description": "Manage your spells and domain abilities with the loadout system. Move cards between your active loadout and vault."
+      },
+      "campaigns": {
+        "title": "Campaigns",
+        "description": "Create campaigns to group characters. Invite players and share content within your party."
+      },
+      "workshop": {
+        "title": "The Workshop",
+        "description": "Create custom weapons, armor, and items. Publish to the community or keep them private for your games."
+      },
+      "sharing": {
+        "title": "Sharing Characters",
+        "description": "Share your character sheets with other players. Import shared characters into your account."
+      },
+      "homebrew": {
+        "title": "Homebrew Guidelines",
+        "description": "Guidelines for creating and publishing custom content to the Workshop community."
+      },
+      "cross_domain_cards": {
+        "title": "Cross-Domain Card Advancement",
+        "description": "Learn how to enable the optional Cross-Domain Card advancement to take domain cards from any domain during level-up."
+      },
+      "scars": {
+        "title": "Scars",
+        "description": "Understand how scars from failed death saves affect your character's Hope and how to manage them."
+      },
+      "currency": {
+        "title": "Currency Settings",
+        "description": "Configure how your character tracks gold—default handfuls or the optional coins system."
+      },
+      "massive_damage": {
+        "title": "Massive Damage",
+        "description": "Enable and use the optional Massive Damage rule for devastating hits."
+      }
+    },
+    "cross_domain": {
+      "title": "Cross-Domain Card Advancement",
+      "subtitle": "How to enable and use the optional Cross-Domain Card advancement when leveling up your character.",
+      "what_is": {
+        "title": "What is Cross-Domain Card?",
+        "description": "The Cross-Domain Card advancement lets you take one domain card from any domain outside your class domains when you level up. This optional rule is similar to the Demiplane feature—it expands your character's abilities beyond their class's native domains.",
+        "level_rule": "The card's level cannot exceed half your character level (rounded up). For example, a level 5 character can take cross-domain cards up to level 3."
+      },
+      "how_to_enable": {
+        "title": "How to Enable",
+        "intro": "You must enable Cross-Domain Cards before the option will appear during level-up. You can enable it for your entire account (affects new characters and level-ups) or for individual characters.",
+        "account": {
+          "title": "Account-wide (Recommended)",
+          "description": "Enable Cross-Domain Cards in your account preferences. This applies to all your characters and makes the advancement available when you level up.",
+          "button": "Open Preferences"
+        },
+        "character": {
+          "title": "Per character",
+          "description": "You can also enable Cross-Domain Cards for a specific character in the character edit screen.",
+          "step1": "Open your character and go to the Preferences tab",
+          "step2": "Scroll to the Cross-Domain Cards section",
+          "step3": "Toggle Enable Cross-Domain Cards on"
+        }
+      },
+      "level_up": {
+        "title": "Using it when leveling up",
+        "description": "Once enabled, the Cross-Domain Card advancement will appear as an option in the level-up wizard (Tier 2 and above). Select it as one of your advancements, then choose a domain card from any domain outside your class. You can take at most one cross-domain card per level-up."
+      }
+    },
+    "scars": {
+      "title": "Scars",
+      "subtitle": "How scars affect your character's Hope and how to edit them.",
+      "what_are": {
+        "title": "What are Scars?",
+        "description": "Scars are permanent marks from failed death saves. Each scar represents a lasting wound that reduces your character's maximum Hope.",
+        "effective_hope": "Your effective maximum Hope equals your max Hope minus your scars. For example, with 6 max Hope and 2 scars, you have 4 effective Hope slots."
+      },
+      "how_to": {
+        "title": "How to Edit Scars",
+        "description": "Scars are managed in the character edit screen.",
+        "step1": "Open your character and go to the Preferences tab",
+        "step2": "Scroll to the Scars section",
+        "step3": "Click Edit and set the number of scars (0 to max Hope minus 1)"
+      }
+    },
+    "currency": {
+      "title": "Currency Settings",
+      "subtitle": "Configure how your character tracks gold and currency.",
+      "default": {
+        "title": "Default Currency",
+        "description": "By default, characters track gold using Handfuls, Bags, and Chest. This follows the standard Daggerheart rules."
+      },
+      "coins": {
+        "title": "Optional Coins",
+        "description": "When enabled, Coins are added as the smallest unit: 10 coins equal 1 handful. The currency hierarchy becomes Coins → Handfuls → Bags → Chest."
+      },
+      "how_to": {
+        "title": "How to Configure",
+        "step1": "Open your character and go to the Preferences tab",
+        "step2": "Scroll to the Currency Settings section",
+        "step3": "Toggle Enable Coins on or off"
+      }
+    },
+    "massive_damage": {
+      "title": "Massive Damage (Optional Rule)",
+      "subtitle": "Enable the optional rule for devastating hits that deal extra damage.",
+      "what_is": {
+        "title": "What is Massive Damage?",
+        "description": "Massive Damage is an optional Daggerheart rule for particularly devastating attacks.",
+        "rule": "If a character takes damage equal to twice their Major threshold in a single hit, they mark 4 HP instead of 3. When enabled, a fourth damage threshold button appears on your character sheet for this case."
+      },
+      "how_to": {
+        "title": "How to Enable",
+        "step1": "Open your character and go to the Preferences tab",
+        "step2": "Scroll to the Massive Damage section",
+        "step3": "Toggle Enable Massive Damage on"
+      }
+    }
+  },
+  "homebrew_guidelines": {
+    "meta_title": "Homebrew Content Guidelines - Duality codex Character Manager",
+    "meta_description": "Rules and guidelines for sharing homebrew content with the Duality codex Character Manager community",
+    "title": "Homebrew Content Guidelines",
+    "subtitle": "Rules and guidelines for sharing homebrew content with the community",
+    "intro": {
+      "paragraph1": "The following are the rules and guidelines for sharing homebrew content with the community. You do NOT need to publish your homebrew publicly in order to use or share any of it within your own campaign. In addition, both the Site Rules & Guidelines and the Terms of Service apply to all public homebrew. Any public homebrew content that violates these rules and guidelines will be denied approval and removed.",
+      "paragraph2": "Important: Once you have published a homebrew creation, it cannot be removed. Once published, the creation can only be updated via the \"Create new version\" option."
+    },
+    "unacceptable_title": "Unacceptable Content for Public Homebrew",
+    "unacceptable": {
+      "naming_and_shaming": {
+        "title": "Naming and Shaming",
+        "description": "We don't want to see one-sided accusations or any other form of naming and shaming as part of any homebrew content."
+      },
+      "personal_info": {
+        "title": "Personal Information",
+        "description": "Personal information about yourself or anyone else should not be posted in homebrew content."
+      },
+      "spamming_trolling": {
+        "title": "Spamming and Trolling",
+        "description": "Neither spamming nor trolling is acceptable as part of any homebrew content creation. This includes but isn't limited to:",
+        "list1": "Creating content for the sole purpose of causing unrest",
+        "list2": "Excessively communicating the same phrase, similar phrases, or pure gibberish",
+        "list3": "Posting meme or troll text as part of homebrew content (e.g., \"cool story bro\", \"u mad\", \"10/10\", captioned images, etc.)"
+      },
+      "links": {
+        "title": "Links to Other Websites",
+        "description": "You may not create homebrew and include a link to another website. For example, you may not create a race and include: \"for further information, please visit my website/blog/shop\"."
+      }
+    },
+    "ban_title": "Content That Will Result in a Ban",
+    "ban_items": {
+      "illegal_pdf": "Illegal PDF/download of official content or the websites that create/use them",
+      "keyloggers": "Keyloggers, hoaxes, and/or phishing websites",
+      "illegal_activities": "Activities considered illegal by the content owners",
+      "religious": "Religious opinions/debates (from the real world - fantasy religious principles are generally okay if they are not inflammatory)",
+      "hateful": "Hateful language about race, religion, country, political beliefs, etc.",
+      "explicit": "Sexually explicit content",
+      "illegal_law": "Content that is considered illegal by law",
+      "referral_links": "Referral links for contests, promotions, or anything else",
+      "advertisements": "Advertisements"
+    },
+    "official_title": "For Official Content",
+    "official": {
+      "paragraph1": "Do NOT submit official material to public homebrew. (e.g., submitting official content from published sourcebooks is NOT permitted as part of public homebrew).",
+      "paragraph2": "Please do not submit minor variations to official content (like a changed weapon for a town guard, or a \"warrior\" version of a standard monster). It is acceptable to submit variations provided that they contain significant additional changes."
+    },
+    "ai_title": "AI-Generated Content",
+    "ai": {
+      "paragraph1": "We reserve the right to remove public content that contains AI-generated images and content. While AI tools can be helpful for inspiration and development, publicly shared homebrew should represent original creative work. Content that is primarily or substantially AI-generated may be removed at our discretion.",
+      "paragraph2": "This policy helps maintain the quality and authenticity of the community's shared content. You are welcome to use AI tools for private homebrew content within your own campaigns."
+    },
+    "public_title": "Public Homebrew Guidelines",
+    "public": {
+      "intro": "If you wish to share your homebrew creation with the greater community, it must adhere to the following guidelines:",
+      "rule1": "Do not submit homebrew creations with names that start with either a space, bracket, symbol, or number.",
+      "rule2": "Do not submit homebrew that contains copyrighted material. We can review it again if you remove any and all copyrighted content and any references to it (e.g., content from other games, movies, books, etc.).",
+      "rule3": "Do not submit any content owned by a third party partner.",
+      "rule4": "Images may not be included or embedded in public homebrew.",
+      "rule5": "Please ensure that any public homebrew content you submit contains all of the correct modifiers. Missing modifiers may cause issues with values not appearing properly within the character sheet/character builder.",
+      "rule6": "Please do not submit homebrew that is only designed for personal campaigns. This includes descriptive references to specific PCs/NPCs, as well as places and events.",
+      "rule7": "Do not re-submit previously rejected submissions without making an attempt to resolve the reason why it was rejected.",
+      "rule8": "Do not submit new base or mundane items. If you wish to share your creation of mundane items/weapons, we recommend posting these in the community forums."
+    },
+    "category_title": "Category-Specific Guidelines",
+    "category": {
+      "magic_items": {
+        "title": "Magic Items",
+        "description": "Do not submit magical items that are not actually magical items. This includes items that are meant to replicate/emulate Blessings / Curses / Feats / Class features etc."
+      },
+      "ancestries": {
+        "title": "Races/Ancestries",
+        "description": "You may not create subraces for official races that do not normally have subraces. For example, you would not be able to create subraces for races that don't have them (but would be able to create a Variant, as long as it's sufficiently different from the version found in official material)."
+      }
+    },
+    "reminder": "Remember: You can always use homebrew privately for your own games! Publishing is optional and only required if you want to share with the community."
+  },
+  "guides_meta": {
+    "index_title": "Guides - Duality codex Character Manager",
+    "index_description": "Learn how to use optional rules and character preferences in the Duality codex Character Manager.",
+    "scars_title": "Scars Guide - Duality codex Character Manager",
+    "scars_description": "Learn how scars work in Daggerheart and how to manage them for your character.",
+    "currency_title": "Currency Settings Guide - Duality codex Character Manager",
+    "currency_description": "Learn how to configure currency tracking for your character—default gold or coins.",
+    "massive_damage_title": "Massive Damage Guide - Duality codex Character Manager",
+    "massive_damage_description": "Learn how to enable and use the optional Massive Damage rule for your character.",
+    "cross_domain_title": "Cross-Domain Cards Guide - Duality codex Character Manager",
+    "cross_domain_description": "Learn how to enable the Cross-Domain Card advancement to take domain cards from any domain outside your class during level-up."
+  },
   "templates": {
     "empty_states": {
       "no_items": "No {type} available",
@@ -251,6 +466,7 @@
       "weapons": "Weapons",
       "my_campaigns": "My Campaigns",
       "workshop": "Workshop",
+      "guides": "Guides",
       "notifications": "Notifications",
       "my_shares": "My Shares",
       "integrations": "Integrations",
@@ -1652,6 +1868,35 @@
         "complete": "Complete",
         "cards_selected": "{count} card selected | {count} cards selected"
       },
+      "filters": {
+        "domain": "Filter by domain",
+        "all_domains": "All Domains",
+        "type": "Filter by type",
+        "all_types": "All Types",
+        "type_spell": "Spell",
+        "type_ability": "Ability",
+        "type_grimoire": "Grimoire",
+        "search": "Search",
+        "search_placeholder": "Search by title or ability...",
+        "official_only": "Official cards only",
+        "no_matches": "No Cards Match Your Filters",
+        "no_matches_description": "Try adjusting your search or filter options to see more cards."
+      },
+      "merged_selection": {
+        "title": "Select Your Domain Cards",
+        "description": "Choose from your class domains ({classDomains}) at level {level} or below, plus one card from any other domain at level {maxCrossLevel} or below."
+      },
+      "merged_progress": {
+        "class_cards": "Class: {count} / {max}",
+        "cross_domain": "Cross-domain: {count}"
+      },
+      "cross_domain_badge": "CROSS-DOMAIN",
+      "cross_domain_section": {
+        "title": "Cross-Domain Card",
+        "description": "Select one domain card from any domain outside your class domains. The card's level cannot exceed {maxLevel} (half your character level, rounded up).",
+        "no_cards": "No Cross-Domain Cards Available",
+        "no_cards_description": "There are no domain cards available from other domains at your level."
+      },
       "exchange": {
         "title": "Card Exchange",
         "select_source_first": "Select a source card first",
@@ -2200,7 +2445,11 @@
       "tabs": {
         "details": "Details",
         "experiences": "Growth",
-        "core": "Core"
+        "core": "Core",
+        "preferences": "Preferences"
+      },
+      "preferences": {
+        "jump_to": "Jump to"
       },
       "attributes": {
         "title": "Edit Attributes",
@@ -2380,6 +2629,12 @@
           "enable_description": "If a character takes damage equal to twice their Major threshold, they mark 4 HP instead of 3.",
           "rule_explanation": "When enabled, a fourth damage threshold button will appear. Damage equal to twice the Major threshold marks 4 HP."
         },
+        "cross_domain": {
+          "title": "Cross-Domain Card Advancement",
+          "description": "Enable the optional Cross-Domain Card advancement for this character.",
+          "enable": "Enable Cross-Domain Cards",
+          "enable_description": "Allow taking one domain card from any domain outside your class domains during level-up. The card's level cannot exceed half your character level (rounded up)."
+        },
         "stats": {
           "title": "Character Stats",
           "description": "Edit your character's base stats (HP, Stress, Evasion). Advancement bonuses are applied automatically on top of these base values."
@@ -2400,7 +2655,8 @@
           "domain_cards": "Domain Cards",
           "scars": "Scars",
           "currency": "Currency",
-          "massive_damage": "Massive Damage"
+          "massive_damage": "Massive Damage",
+          "cross_domain": "Cross-Domain Cards"
         }
       }
     },
@@ -2545,6 +2801,10 @@
     }
   },
   "footer": {
+    "links": {
+      "guides": "Guides",
+      "homebrew_guidelines": "Homebrew Guidelines"
+    },
     "copyright": {
       "title": "Copyright & Attribution",
       "srd_content": "This site uses only official Public Game Content from the Darrington Press System Reference Document (SRD), shared under the Community Gaming License. The descriptive text comes straight from the SRD, but all the images here are original creations inspired by those descriptions.",
@@ -2786,7 +3046,8 @@
       "experience_advancement_warning": "Experience advancement can only be taken once per tier. You have selected it {count} times, but only one will be applied.",
       "subclass_advancement_warning": "Subclass feature advancement can only be taken once per tier. You have selected it {count} times, but only one will be applied.",
       "multiclass_advancement_warning": "Multiclass advancement can only be taken once per character. You have selected it {count} times, but only one will be applied.",
-      "not_enough_experiences": "Not enough experiences found for this character. Your character needs at least two existing experiences to use this advancement."
+      "not_enough_experiences": "Not enough experiences found for this character. Your character needs at least two existing experiences to use this advancement.",
+      "cross_domain_card": "Cross-Domain Card"
     },
     "damage_thresholds": {
       "title": "Damage Thresholds",
@@ -3000,7 +3261,9 @@
     "preferences": {
       "subtitle": "Customize your app experience",
       "homebrew_content_toggle": "Show homebrew content by default",
-      "homebrew_content_description": "When enabled, community-created content from the Workshop will be included in character creation and equipment selection."
+      "homebrew_content_description": "When enabled, community-created content from the Workshop will be included in character creation and equipment selection.",
+      "cross_domain_cards_toggle": "Enable Cross-Domain Card advancement",
+      "cross_domain_cards_description": "Allow taking a domain card from another domain during level-up (similar to Demiplane). Requires explicit opt-in per character or account."
     },
     "membership": {
       "current_tier": "Current Tier",

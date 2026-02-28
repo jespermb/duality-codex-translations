@@ -44,6 +44,221 @@
       "discord_button": "Únete a Nosotros en Discord"
     }
   },
+  "guides": {
+    "title": "Guías",
+    "subtitle": "Aprende a usar las reglas opcionales y preferencias de personaje en el Gestor de Personajes de Duality codex.",
+    "back_to_guides": "Volver a Guías",
+    "items": {
+      "character_creation": {
+        "title": "Creación de Personajes",
+        "description": "Asistente paso a paso para crear tu personaje. Elige ascendencia, clase, patrimonio y configura tus habilidades."
+      },
+      "domain_cards": {
+        "title": "Cartas de Dominio y Carga",
+        "description": "Gestiona tus hechizos y habilidades de dominio con el sistema de carga. Mueve cartas entre tu carga activa y la bóveda."
+      },
+      "campaigns": {
+        "title": "Campañas",
+        "description": "Crea campañas para agrupar personajes. Invita jugadores y comparte contenido dentro de tu grupo."
+      },
+      "workshop": {
+        "title": "El Taller",
+        "description": "Crea armas, armaduras y objetos personalizados. Publica en la comunidad o manténlos privados para tus partidas."
+      },
+      "sharing": {
+        "title": "Compartir Personajes",
+        "description": "Comparte tus hojas de personaje con otros jugadores. Importa personajes compartidos a tu cuenta."
+      },
+      "homebrew": {
+        "title": "Directrices de Homebrew",
+        "description": "Directrices para crear y publicar contenido personalizado en la comunidad del Taller."
+      },
+      "cross_domain_cards": {
+        "title": "Avance Carta de Dominio Cruzado",
+        "description": "Aprende a habilitar el avance opcional Carta de Dominio Cruzado para tomar cartas de dominio de cualquier dominio al subir de nivel."
+      },
+      "scars": {
+        "title": "Cicatrices",
+        "description": "Comprende cómo las cicatrices por tiradas de muerte fallidas afectan la Esperanza de tu personaje y cómo gestionarlas."
+      },
+      "currency": {
+        "title": "Configuración de Moneda",
+        "description": "Configura cómo tu personaje rastrea el oro: puñados por defecto o el sistema opcional de monedas."
+      },
+      "massive_damage": {
+        "title": "Daño Masivo",
+        "description": "Habilita y usa la regla opcional de Daño Masivo para golpes devastadores."
+      }
+    },
+    "cross_domain": {
+      "title": "Avance Carta de Dominio Cruzado",
+      "subtitle": "Cómo habilitar y usar el avance opcional Carta de Dominio Cruzado al subir de nivel a tu personaje.",
+      "what_is": {
+        "title": "¿Qué es Carta de Dominio Cruzado?",
+        "description": "El avance Carta de Dominio Cruzado te permite tomar una carta de dominio de cualquier dominio fuera de los dominios de tu clase cuando subes de nivel. Esta regla opcional es similar a la función Demiplane—expande las habilidades de tu personaje más allá de los dominios nativos de su clase.",
+        "level_rule": "El nivel de la carta no puede exceder la mitad del nivel de tu personaje (redondeado hacia arriba). Por ejemplo, un personaje de nivel 5 puede tomar cartas de dominio cruzado de hasta nivel 3."
+      },
+      "how_to_enable": {
+        "title": "Cómo habilitar",
+        "intro": "Debes habilitar Cartas de Dominio Cruzado antes de que la opción aparezca durante el subir de nivel. Puedes habilitarlo para toda tu cuenta (afecta a personajes nuevos y subidas de nivel) o para personajes individuales.",
+        "account": {
+          "title": "Para toda la cuenta (Recomendado)",
+          "description": "Habilita Cartas de Dominio Cruzado en las preferencias de tu cuenta. Esto aplica a todos tus personajes y hace que el avance esté disponible cuando subas de nivel.",
+          "button": "Abrir Preferencias"
+        },
+        "character": {
+          "title": "Por personaje",
+          "description": "También puedes habilitar Cartas de Dominio Cruzado para un personaje específico en la pantalla de edición de personaje.",
+          "step1": "Abre tu personaje y ve a la pestaña Preferencias",
+          "step2": "Desplázate a la sección Cartas de Dominio Cruzado",
+          "step3": "Activa Habilitar Cartas de Dominio Cruzado"
+        }
+      },
+      "level_up": {
+        "title": "Usándolo al subir de nivel",
+        "description": "Una vez habilitado, el avance Carta de Dominio Cruzado aparecerá como opción en el asistente de subir de nivel (Nivel 2 y superior). Selecciónalo como uno de tus avances, luego elige una carta de dominio de cualquier dominio fuera de tu clase. Puedes tomar como máximo una carta de dominio cruzado por subida de nivel."
+      }
+    },
+    "scars": {
+      "title": "Cicatrices",
+      "subtitle": "Cómo las cicatrices afectan la Esperanza de tu personaje y cómo editarlas.",
+      "what_are": {
+        "title": "¿Qué son las cicatrices?",
+        "description": "Las cicatrices son marcas permanentes por tiradas de muerte fallidas. Cada cicatriz representa una herida duradera que reduce la Esperanza máxima de tu personaje.",
+        "effective_hope": "Tu Esperanza máxima efectiva equivale a tu Esperanza máxima menos tus cicatrices. Por ejemplo, con 6 Esperanza máx. y 2 cicatrices, tienes 4 espacios de Esperanza efectivos."
+      },
+      "how_to": {
+        "title": "Cómo editar cicatrices",
+        "description": "Las cicatrices se gestionan en la pantalla de edición de personaje.",
+        "step1": "Abre tu personaje y ve a la pestaña Preferencias",
+        "step2": "Desplázate a la sección Cicatrices",
+        "step3": "Haz clic en Editar y establece el número de cicatrices (0 a Esperanza máx. menos 1)"
+      }
+    },
+    "currency": {
+      "title": "Configuración de Moneda",
+      "subtitle": "Configura cómo tu personaje rastrea el oro y la moneda.",
+      "default": {
+        "title": "Moneda por defecto",
+        "description": "Por defecto, los personajes rastrean el oro usando Puñados, Bolsas y Cofres. Esto sigue las reglas estándar de Daggerheart."
+      },
+      "coins": {
+        "title": "Monedas opcionales",
+        "description": "Cuando está habilitado, las Monedas se añaden como la unidad más pequeña: 10 monedas equivalen a 1 puñado. La jerarquía de moneda pasa a ser: Monedas → Puñados → Bolsas → Cofre."
+      },
+      "how_to": {
+        "title": "Cómo configurar",
+        "step1": "Abre tu personaje y ve a la pestaña Preferencias",
+        "step2": "Desplázate a la sección Configuración de Moneda",
+        "step3": "Activa o desactiva Habilitar Monedas"
+      }
+    },
+    "massive_damage": {
+      "title": "Daño Masivo (Regla Opcional)",
+      "subtitle": "Habilita la regla opcional para golpes devastadores que infligen daño extra.",
+      "what_is": {
+        "title": "¿Qué es el Daño Masivo?",
+        "description": "El Daño Masivo es una regla opcional de Daggerheart para ataques particularmente devastadores.",
+        "rule": "Si un personaje recibe daño igual al doble de su umbral Mayor en un solo golpe, marca 4 PG en lugar de 3. Cuando está habilitado, aparece un cuarto botón de umbral de daño en tu hoja de personaje para este caso."
+      },
+      "how_to": {
+        "title": "Cómo habilitar",
+        "step1": "Abre tu personaje y ve a la pestaña Preferencias",
+        "step2": "Desplázate a la sección Daño Masivo",
+        "step3": "Activa Habilitar Daño Masivo"
+      }
+    }
+  },
+  "homebrew_guidelines": {
+    "meta_title": "Directrices de Contenido Homebrew - Gestor de Personajes Duality codex",
+    "meta_description": "Reglas y directrices para compartir contenido homebrew con la comunidad del Gestor de Personajes Duality codex",
+    "title": "Directrices de Contenido Homebrew",
+    "subtitle": "Reglas y directrices para compartir contenido homebrew con la comunidad",
+    "intro": {
+      "paragraph1": "Las siguientes son las reglas y directrices para compartir contenido homebrew con la comunidad. NO necesitas publicar tu homebrew públicamente para usar o compartir cualquiera de ello dentro de tu propia campaña. Además, tanto las Reglas y Directrices del Sitio como los Términos de Servicio aplican a todo el homebrew público. Cualquier contenido homebrew público que viole estas reglas y directrices será denegado y eliminado.",
+      "paragraph2": "Importante: Una vez que hayas publicado una creación homebrew, no se puede eliminar. Una vez publicada, la creación solo puede actualizarse mediante la opción \"Crear nueva versión\"."
+    },
+    "unacceptable_title": "Contenido Inaceptable para Homebrew Público",
+    "unacceptable": {
+      "naming_and_shaming": {
+        "title": "Acoso y Denuncia Pública",
+        "description": "No queremos ver acusaciones unilaterales ni ninguna otra forma de acoso o denuncia pública como parte de ningún contenido homebrew."
+      },
+      "personal_info": {
+        "title": "Información Personal",
+        "description": "La información personal sobre ti o cualquier otra persona no debe publicarse en contenido homebrew."
+      },
+      "spamming_trolling": {
+        "title": "Spam y Trolls",
+        "description": "Ni el spam ni los trolls son aceptables como parte de ninguna creación de contenido homebrew. Esto incluye pero no se limita a:",
+        "list1": "Crear contenido con el único propósito de causar disturbios",
+        "list2": "Comunicar excesivamente la misma frase, frases similares o puro galimatías",
+        "list3": "Publicar texto de meme o troll como parte del contenido homebrew (ej., \"cool story bro\", \"u mad\", \"10/10\", imágenes con subtítulos, etc.)"
+      },
+      "links": {
+        "title": "Enlaces a Otros Sitios Web",
+        "description": "No puedes crear homebrew e incluir un enlace a otro sitio web. Por ejemplo, no puedes crear una raza e incluir: \"para más información, visita mi sitio web/blog/tienda\"."
+      }
+    },
+    "ban_title": "Contenido Que Resultará en un Baneo",
+    "ban_items": {
+      "illegal_pdf": "PDF ilegal/descarga de contenido oficial o los sitios web que los crean/usan",
+      "keyloggers": "Keyloggers, engaños y/o sitios de phishing",
+      "illegal_activities": "Actividades consideradas ilegales por los propietarios del contenido",
+      "religious": "Opiniones/debates religiosos (del mundo real - los principios religiosos de fantasía generalmente están bien si no son inflamatorios)",
+      "hateful": "Lenguaje odioso sobre raza, religión, país, creencias políticas, etc.",
+      "explicit": "Contenido sexualmente explícito",
+      "illegal_law": "Contenido considerado ilegal por la ley",
+      "referral_links": "Enlaces de referencia para concursos, promociones o cualquier otra cosa",
+      "advertisements": "Anuncios"
+    },
+    "official_title": "Para Contenido Oficial",
+    "official": {
+      "paragraph1": "NO envíes material oficial a homebrew público. (ej., enviar contenido oficial de libros de origen publicados NO está permitido como parte del homebrew público).",
+      "paragraph2": "Por favor no envíes variaciones menores al contenido oficial (como un arma modificada para un guardia de ciudad, o una versión \"guerrero\" de un monstruo estándar). Es aceptable enviar variaciones siempre que contengan cambios adicionales significativos."
+    },
+    "ai_title": "Contenido Generado por IA",
+    "ai": {
+      "paragraph1": "Nos reservamos el derecho de eliminar contenido público que contenga imágenes y contenido generado por IA. Aunque las herramientas de IA pueden ser útiles para inspiración y desarrollo, el homebrew compartido públicamente debe representar trabajo creativo original. El contenido que sea principalmente o sustancialmente generado por IA puede ser eliminado a nuestra discreción.",
+      "paragraph2": "Esta política ayuda a mantener la calidad y autenticidad del contenido compartido por la comunidad. Eres bienvenido a usar herramientas de IA para contenido homebrew privado dentro de tus propias campañas."
+    },
+    "public_title": "Directrices de Homebrew Público",
+    "public": {
+      "intro": "Si deseas compartir tu creación homebrew con la comunidad en general, debe cumplir con las siguientes directrices:",
+      "rule1": "No envíes creaciones homebrew con nombres que comiencen con un espacio, corchete, símbolo o número.",
+      "rule2": "No envíes homebrew que contenga material con derechos de autor. Podemos revisarlo nuevamente si eliminas todo el contenido con derechos de autor y cualquier referencia a él (ej., contenido de otros juegos, películas, libros, etc.).",
+      "rule3": "No envíes ningún contenido propiedad de un socio tercero.",
+      "rule4": "Las imágenes no pueden incluirse o incrustarse en homebrew público.",
+      "rule5": "Por favor asegúrate de que cualquier contenido homebrew público que envíes contenga todos los modificadores correctos. Los modificadores faltantes pueden causar problemas con los valores que no aparecen correctamente en la hoja de personaje/creador de personajes.",
+      "rule6": "Por favor no envíes homebrew diseñado solo para campañas personales. Esto incluye referencias descriptivas a PCs/NPCs específicos, así como lugares y eventos.",
+      "rule7": "No reenvíes envíos previamente rechazados sin intentar resolver la razón del rechazo.",
+      "rule8": "No envíes nuevos objetos base o mundanos. Si deseas compartir tu creación de objetos/armas mundanos, recomendamos publicarlos en los foros de la comunidad."
+    },
+    "category_title": "Directrices Específicas por Categoría",
+    "category": {
+      "magic_items": {
+        "title": "Objetos Mágicos",
+        "description": "No envíes objetos mágicos que no sean realmente objetos mágicos. Esto incluye objetos destinados a replicar/emular Bendiciones/Maldiciones/Dotes/Características de clase, etc."
+      },
+      "ancestries": {
+        "title": "Razas/Ascendencias",
+        "description": "No puedes crear subrazas para razas oficiales que normalmente no tienen subrazas. Por ejemplo, no podrías crear subrazas para razas que no las tienen (pero sí podrías crear una Variante, siempre que sea suficientemente diferente de la versión encontrada en material oficial)."
+      }
+    },
+    "reminder": "¡Recuerda: Siempre puedes usar homebrew en privado para tus propios juegos! Publicar es opcional y solo es necesario si quieres compartir con la comunidad."
+  },
+  "guides_meta": {
+    "index_title": "Guías - Gestor de Personajes Duality codex",
+    "index_description": "Aprende a usar reglas opcionales y preferencias de personaje en el Gestor de Personajes Duality codex.",
+    "scars_title": "Guía de Cicatrices - Gestor de Personajes Duality codex",
+    "scars_description": "Aprende cómo funcionan las cicatrices en Daggerheart y cómo gestionarlas para tu personaje.",
+    "currency_title": "Guía de Configuración de Moneda - Gestor de Personajes Duality codex",
+    "currency_description": "Aprende a configurar el seguimiento de moneda para tu personaje: oro por defecto o monedas.",
+    "massive_damage_title": "Guía de Daño Masivo - Gestor de Personajes Duality codex",
+    "massive_damage_description": "Aprende a habilitar y usar la regla opcional de Daño Masivo para tu personaje.",
+    "cross_domain_title": "Guía de Cartas de Dominio Cruzado - Gestor de Personajes Duality codex",
+    "cross_domain_description": "Aprende a habilitar el avance Carta de Dominio Cruzado para tomar cartas de dominio de cualquier dominio fuera de tu clase al subir de nivel."
+  },
   "templates": {
     "empty_states": {
       "no_items": "No hay {type} disponibles",
@@ -252,6 +467,7 @@
       "weapons": "Armas",
       "my_campaigns": "Mis Campañas",
       "workshop": "Taller",
+      "guides": "Guías",
       "notifications": "Notificaciones",
       "my_shares": "Mis Compartidos",
       "integrations": "Integraciones",
@@ -1184,7 +1400,11 @@
       "tabs": {
         "details": "Detalles",
         "experiences": "Crecimiento",
-        "core": "Núcleo"
+        "core": "Núcleo",
+        "preferences": "Preferencias"
+      },
+      "preferences": {
+        "jump_to": "Ir a"
       },
       "attributes": {
         "title": "Editar Atributos",
@@ -1249,7 +1469,8 @@
           "domain_cards": "Cartas de Dominio",
           "scars": "Cicatrices",
           "currency": "Moneda",
-          "massive_damage": "Daño Masivo"
+          "massive_damage": "Daño Masivo",
+          "cross_domain": "Cartas de Dominio Cruzado"
         }
       },
       "sections": {
@@ -1300,6 +1521,12 @@
           "enable": "Habilitar Daño Masivo",
           "enable_description": "Si un personaje recibe daño igual al doble de su umbral Mayor, marca 4 PV en lugar de 3.",
           "rule_explanation": "Cuando está habilitado, aparecerá un cuarto botón de umbral de daño. El daño igual al doble del umbral Mayor marca 4 PV."
+        },
+        "cross_domain": {
+          "title": "Avance Carta de Dominio Cruzado",
+          "description": "Habilita el avance opcional de Carta de Dominio Cruzado para este personaje.",
+          "enable": "Habilitar Cartas de Dominio Cruzado",
+          "enable_description": "Permitir tomar una carta de dominio de cualquier dominio fuera de los dominios de tu clase al subir de nivel. El nivel de la carta no puede exceder la mitad del nivel de tu personaje (redondeado hacia arriba)."
         },
         "stats": {
           "title": "Estadísticas del Personaje",
@@ -1755,6 +1982,35 @@
       "completion": {
         "complete": "Completo",
         "cards_selected": "{count} carta seleccionada | {count} cartas seleccionadas"
+      },
+      "filters": {
+        "domain": "Filtrar por dominio",
+        "all_domains": "Todos los dominios",
+        "type": "Filtrar por tipo",
+        "all_types": "Todos los tipos",
+        "type_spell": "Hechizo",
+        "type_ability": "Habilidad",
+        "type_grimoire": "Grimorio",
+        "search": "Buscar",
+        "search_placeholder": "Buscar por título o habilidad...",
+        "official_only": "Solo cartas oficiales",
+        "no_matches": "Ninguna carta coincide con tus filtros",
+        "no_matches_description": "Intenta ajustar tu búsqueda o opciones de filtro para ver más cartas."
+      },
+      "merged_selection": {
+        "title": "Selecciona tus cartas de dominio",
+        "description": "Elige de tus dominios de clase ({classDomains}) a nivel {level} o inferior, más una carta de cualquier otro dominio a nivel {maxCrossLevel} o inferior."
+      },
+      "merged_progress": {
+        "class_cards": "Clase: {count} / {max}",
+        "cross_domain": "Dominio cruzado: {count}"
+      },
+      "cross_domain_badge": "DOMINIO CRUZADO",
+      "cross_domain_section": {
+        "title": "Carta de Dominio Cruzado",
+        "description": "Selecciona una carta de dominio de cualquier dominio fuera de los dominios de tu clase. El nivel de la carta no puede exceder {maxLevel} (mitad del nivel de tu personaje, redondeado hacia arriba).",
+        "no_cards": "No Hay Cartas de Dominio Cruzado Disponibles",
+        "no_cards_description": "No hay cartas de dominio disponibles de otros dominios a tu nivel."
       },
       "exchange": {
         "title": "Intercambio de Cartas",
@@ -2656,6 +2912,10 @@
     }
   },
   "footer": {
+    "links": {
+      "guides": "Guías",
+      "homebrew_guidelines": "Directrices de Contenido Homebrew"
+    },
     "copyright": {
       "title": "Derechos de Autor y Atribución",
       "srd_content": "Este sitio utiliza solo Contenido de Juego Público oficial del Documento de Referencia del Sistema (SRD) de Darrington Press, compartido bajo la Licencia de Juego Comunitario. El texto descriptivo proviene directamente del SRD, pero todas las imágenes aquí son creaciones originales inspiradas en esas descripciones.",
@@ -2791,7 +3051,8 @@
       "experience_advancement_warning": "El avance de experiencia solo puede tomarse una vez por nivel. Lo has seleccionado {count} veces, pero solo se aplicará uno.",
       "subclass_advancement_warning": "El avance de característica de subclase solo puede tomarse una vez por nivel. Lo has seleccionado {count} veces, pero solo se aplicará uno.",
       "multiclass_advancement_warning": "El avance de multiclase solo puede tomarse una vez por personaje. Lo has seleccionado {count} veces, pero solo se aplicará uno.",
-      "not_enough_experiences": "No se encontraron suficientes experiencias para este personaje. Tu personaje necesita al menos dos experiencias existentes para usar este avance."
+      "not_enough_experiences": "No se encontraron suficientes experiencias para este personaje. Tu personaje necesita al menos dos experiencias existentes para usar este avance.",
+      "cross_domain_card": "Carta de Dominio Cruzado"
     },
     "damage_thresholds": {
       "title": "Umbrales de Daño",
@@ -3008,7 +3269,9 @@
     "preferences": {
       "subtitle": "Personaliza tu experiencia en la aplicación",
       "homebrew_content_toggle": "Mostrar contenido homebrew por defecto",
-      "homebrew_content_description": "Cuando está activado, el contenido creado por la comunidad del Taller se incluirá en la creación de personajes y la selección de equipo."
+      "homebrew_content_description": "Cuando está activado, el contenido creado por la comunidad del Taller se incluirá en la creación de personajes y la selección de equipo.",
+      "cross_domain_cards_toggle": "Habilitar avance Carta de Dominio Cruzado",
+      "cross_domain_cards_description": "Permitir tomar una carta de dominio de otro dominio al subir de nivel (similar a Demiplane). Requiere habilitación explícita por personaje o cuenta."
     },
     "membership": {
       "current_tier": "Nivel Actual",
